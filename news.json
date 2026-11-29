@@ -1,118 +1,125 @@
 {
-  "updated_at": "2026-11-28T20:53:18.222112+00:00",
-  "local_date": "2026-11-28",
+  "updated_at": "2026-11-29T01:54:06.987710+00:00",
+  "local_date": "2026-11-29",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Inter",
-      "away": "Genoa",
-      "time": "20:45",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 3,
-      "away_score": 0,
-      "is_live": true,
-      "local_date": "2026-11-28"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Ligue 1",
-      "home": "PSG",
-      "away": "Lorient",
-      "time": "20:45",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 1,
-      "away_score": 0,
-      "is_live": true,
-      "local_date": "2026-11-28"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Real Madrid",
-      "away": "Alavés",
-      "time": "21:00",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 1,
-      "is_live": true,
-      "local_date": "2026-11-28"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Frosinone",
-      "away": "Parma",
-      "time": "15:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 3,
-      "away_score": 0,
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "time": "12:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-11-28"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Bundesliga",
-      "home": "HSV",
-      "away": "Bayern",
-      "time": "15:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 0,
-      "is_live": false,
-      "local_date": "2026-11-28"
+      "local_date": "2026-11-29"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Man United",
-      "away": "Brentford",
-      "time": "16:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 4,
+      "home": "Everton",
+      "away": "Liverpool",
+      "time": "13:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-11-28"
+      "local_date": "2026-11-29"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Eredivisie",
+      "home": "Feyenoord",
+      "away": "Ajax",
+      "time": "14:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-11-29"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Torino",
-      "away": "Lazio",
-      "time": "18:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 2,
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "time": "15:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-11-28"
+      "local_date": "2026-11-29"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Ligue 1",
+      "home": "Auxerre",
+      "away": "Marseille",
+      "time": "15:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-11-29"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Sunderland",
+      "away": "Tottenham",
+      "time": "15:05",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-11-29"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Primera Division",
-      "home": "Elche",
-      "away": "Atleti",
-      "time": "18:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 2,
-      "away_score": 3,
+      "home": "Deportivo",
+      "away": "Barça",
+      "time": "16:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-11-28"
+      "local_date": "2026-11-29"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Arsenal",
+      "away": "Man City",
+      "time": "17:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-11-29"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Torino, Adams: \"Crediamo in Abate, poteva starci un rigore rigore su di me. Rinnovo? Ne parliamo\" - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-11-28T19:41:00+00:00"
     },
     {
       "type": "news",
@@ -137,64 +144,57 @@
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma: si continua a monitorare Pascini. Ci sono stati già dei colloqui con gli agenti. Anche la Juventus sul brasiliano - LaRoma24",
-      "source": "LaRoma24",
-      "published": "2026-11-28T18:47:00+00:00"
+      "category": "CALCIO",
+      "title": "Pronostico Everton-Liverpool: analisi e probabili formazioni 29/11/2026 Premier League - Calcio.com",
+      "source": "Calcio.com",
+      "published": "2026-11-29T00:55:06+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Como-Juventus: dove vedere la partita in TV e in streaming, orario e canale - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-11-28T19:45:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Serie A, vincono Lazio e Frosinone. Ora Inter-Genoa: 0-0. LIVE - Sky TG24",
-      "source": "Sky TG24",
-      "published": "2026-11-28T19:43:05+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Inter-Genoa, formazioni ufficiali: le scelte di Chivu su Barella, Diouf e Lautaro - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-11-28T17:45:00+00:00"
+      "title": "Como-Juventus: dove vederla in diretta tv e streaming, probabili formazioni - la Repubblica",
+      "source": "la Repubblica",
+      "published": "2026-11-29T00:00:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
       "title": "United, altro disastro e crisi infinita: ko 0-4 col Brentford - Eurosport.it",
       "source": "Eurosport.it",
-      "published": "2026-11-28T17:05:52+00:00"
+      "published": "2026-11-28T23:01:53+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Manchester City, Maresca cerca alibi contro l'altro allievo di Guardiola: \"Sette anni contro quattro mesi\" - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-11-28T22:32:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Jannik Sinner salta gli Australian Open 2027: decisivo l’intervento al ginocchio destro - Italia Report USA",
-      "source": "Italia Report USA",
-      "published": "2026-11-28T20:06:47+00:00"
+      "title": "Next Gen ATP Finals a Reggio Calabria: chi sono i due italiani e come funzionano i set a quattro - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-11-29T01:18:45+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Bologna capitale del tennis con la Davis. Con indotto record - RaiNews",
-      "source": "RaiNews",
-      "published": "2026-11-28T19:48:00+00:00"
+      "title": "Musetti e Alcaraz: spettacolo Davis - Il Messaggero",
+      "source": "Il Messaggero",
+      "published": "2026-11-28T23:40:04+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Contro Alcaraz a caccia del poker Davis - RaiNews",
-      "source": "RaiNews",
-      "published": "2026-11-28T19:37:00+00:00"
+      "title": "Italia contro Alcaraz, faccia a faccia. Musetti. “Erano spariti tutti, ora la Davis” - la Repubblica",
+      "source": "la Repubblica",
+      "published": "2026-11-28T23:01:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Finali CUPRA FIP 2026 – Una formazione eccezionale a Tarragona con Sánchez/Ustero, Nieto/Sanz e Collombon/Goallier riuniti per questa fase finale - Padel Magazine",
+      "title": "Finali CUPRA FIP 2026 – Una formazione eccezionale a Tarragona con Sánchez/Ustero, Nieto/Sanz e Collombon/Godallier riuniti per questa fase finale del torneo - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-11-28T13:16:41+00:00"
     },
