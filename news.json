@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:54:06.987710+00:00",
+  "updated_at": "2026-11-29T10:00:00.976465+00:00",
   "local_date": "2026-11-29",
   "articles": [
     {
@@ -47,9 +47,9 @@
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Sassuolo",
-      "away": "Napoli",
+      "competition": "Ligue 1",
+      "home": "Auxerre",
+      "away": "Marseille",
       "time": "15:00",
       "status": "TIMED",
       "status_label": "In programma",
@@ -61,9 +61,9 @@
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Ligue 1",
-      "home": "Auxerre",
-      "away": "Marseille",
+      "competition": "Serie A",
+      "home": "Sassuolo",
+      "away": "Napoli",
       "time": "15:00",
       "status": "TIMED",
       "status_label": "In programma",
@@ -117,79 +117,79 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
+      "title": "Inter, cifre e bonus di Carlos Augusto dopo il rinnovo - SetteCalcio",
+      "source": "SetteCalcio",
+      "published": "2026-11-29T09:19:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Juventus, Romano: “La priorità è…” - Tifo Juventus",
+      "source": "Tifo Juventus",
+      "published": "2026-11-29T08:30:11+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 28 novembre - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-11-29T00:00:06+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
       "title": "Torino, Adams: \"Crediamo in Abate, poteva starci un rigore rigore su di me. Rinnovo? Ne parliamo\" - TUTTOmercatoWEB",
       "source": "TUTTOmercatoWEB",
       "published": "2026-11-28T19:41:00+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Lucca verso la cessione! Moretto: \"Al 99,9% andrà via a gennaio: i dettagli\" - Tutto Napoli",
-      "source": "Tutto Napoli",
-      "published": "2026-11-28T19:20:51+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Serie A, Torino-Lazio LIVE alle 18: le ultime sulle formazioni - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-11-28T18:53:39+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato, sfida a tre per Ioannidis: la Juventus rompe gli indugi - Blasting News",
-      "source": "Blasting News",
-      "published": "2026-11-28T18:52:35+00:00"
-    },
-    {
-      "type": "news",
       "category": "CALCIO",
-      "title": "Pronostico Everton-Liverpool: analisi e probabili formazioni 29/11/2026 Premier League - Calcio.com",
-      "source": "Calcio.com",
-      "published": "2026-11-29T00:55:06+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Como-Juventus: dove vederla in diretta tv e streaming, probabili formazioni - la Repubblica",
-      "source": "la Repubblica",
-      "published": "2026-11-29T00:00:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "United, altro disastro e crisi infinita: ko 0-4 col Brentford - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-11-28T23:01:53+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Manchester City, Maresca cerca alibi contro l'altro allievo di Guardiola: \"Sette anni contro quattro mesi\" - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-11-28T22:32:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Next Gen ATP Finals a Reggio Calabria: chi sono i due italiani e come funzionano i set a quattro - DiariodelWeb.it",
+      "title": "Mancini: l’addio all’Italia fu un errore - DiariodelWeb.it",
       "source": "DiariodelWeb.it",
-      "published": "2026-11-29T01:18:45+00:00"
+      "published": "2026-11-29T09:35:35+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Dove vedere tutte le partite dell'Inter in Serie A, Champions League e Coppa Italia in tv e in streaming: programmazione e costi degli abbonamenti - Goal.com",
+      "source": "Goal.com",
+      "published": "2026-11-29T08:05:15+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Como-Juve: Sky, Dazn o NOW? Dove vederla in tv e in streaming - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-11-29T07:17:53+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Serie A, le partite di oggi: dove vedere Udinese-Fiorentina, Sassuolo-Napoli, Roma-Monza e Como-Juventus - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-11-29T07:00:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Musetti e Alcaraz: spettacolo Davis - Il Messaggero",
-      "source": "Il Messaggero",
-      "published": "2026-11-28T23:40:04+00:00"
+      "title": "Finale Coppa Davis, la stampa italiana: \"Musetti-Jodar la sfida decisiva\" - Ubitennis",
+      "source": "Ubitennis",
+      "published": "2026-11-29T09:56:41+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Italia contro Alcaraz, faccia a faccia. Musetti. “Erano spariti tutti, ora la Davis” - la Repubblica",
-      "source": "la Repubblica",
-      "published": "2026-11-28T23:01:00+00:00"
+      "title": "Stan Wawrinka: le parole su Carlos Alcaraz e l’applauso dello svizzero a Bologna - TennisTalker Magazine",
+      "source": "TennisTalker Magazine",
+      "published": "2026-11-29T09:39:09+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Dall'era Sinner agli azzurri di oggi: Italia, cosa c'è dietro a una generazione dorata - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-11-29T09:27:34+00:00"
     },
     {
       "type": "news",
