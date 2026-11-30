@@ -1,195 +1,139 @@
 {
-  "updated_at": "2026-11-29T18:39:32.286798+00:00",
-  "local_date": "2026-11-29",
+  "updated_at": "2026-11-30T00:50:05.604342+00:00",
+  "local_date": "2026-11-30",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Roma",
-      "away": "Monza",
-      "time": "18:00",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 3,
-      "away_score": 0,
-      "is_live": true,
-      "local_date": "2026-11-29"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Bundesliga",
-      "home": "Dortmund",
-      "away": "Leverkusen",
-      "time": "19:30",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 0,
-      "is_live": true,
-      "local_date": "2026-11-29"
+      "home": "Lecce",
+      "away": "Atalanta",
+      "time": "18:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-11-30"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Udinese",
-      "away": "Fiorentina",
-      "time": "12:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 0,
+      "home": "Cagliari",
+      "away": "Milan",
+      "time": "20:45",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-11-29"
+      "local_date": "2026-11-30"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Everton",
-      "away": "Liverpool",
-      "time": "13:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 1,
+      "competition": "Primera Division",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-11-29"
+      "local_date": "2026-11-30"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Eredivisie",
-      "home": "Feyenoord",
-      "away": "Ajax",
-      "time": "14:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 1,
+      "competition": "Primeira Liga",
+      "home": "SL Benfica",
+      "away": "Famalicão",
+      "time": "21:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-11-29"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Ligue 1",
-      "home": "Auxerre",
-      "away": "Marseille",
-      "time": "15:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 2,
-      "is_live": false,
-      "local_date": "2026-11-29"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Sassuolo",
-      "away": "Napoli",
-      "time": "15:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 0,
-      "is_live": false,
-      "local_date": "2026-11-29"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Sunderland",
-      "away": "Tottenham",
-      "time": "15:05",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 2,
-      "is_live": false,
-      "local_date": "2026-11-29"
+      "local_date": "2026-11-30"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma-Hermoso big di serie A prova lo scippo a parametro zero - Lookman torna a gennaio in Italia? La situazione - Zazoom Social News",
-      "source": "Zazoom Social News",
-      "published": "2026-11-29T17:39:02+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «INTER, LA ROMA FA MURO PER HERMOSO: LE PAROLE DEL DS D'AMICO SUL RINNOVO - agenzia giornalistica opinione",
-      "source": "agenzia giornalistica opinione",
-      "published": "2026-11-29T17:30:38+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma-Hermoso, big di serie A prova lo scippo a parametro zero - Lookman torna a gennaio in Italia? La situazione - Il Giornale d'Italia",
-      "source": "Il Giornale d'Italia",
-      "published": "2026-11-29T17:17:45+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "D'Amico e il rinnovo di Hermoso: \"Ci auguriamo di chiuderlo a breve\" - Corriere dello Sport",
-      "source": "Corriere dello Sport",
-      "published": "2026-11-29T17:10:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Una papera di Donnarumma condanna il City! Finisce 2-2 all'Emirates - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-11-29T18:34:07+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Diretta Flavio Cobolli - Carlos Alcaraz - Men National_Team - Davis Cup Finals 2026 - la Repubblica",
-      "source": "la Repubblica",
-      "published": "2026-11-29T17:40:02+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Lecce-Atalanta: dove vederla in TV e streaming, orario e formazioni - Calciomercato",
+      "title": "Ambrosini: \"Nella Juventus ci sono giocatori limitati\" - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-11-29T17:30:00+00:00"
+      "published": "2026-11-29T22:42:25+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Milan, sondaggio per Kalimuendo: la formula conta più del nome - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-11-29T22:21:39+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Como-Juventus, le pagelle: follia di Kolo Muani, magie di Nico Paz - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-11-29T21:42:01+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Roma, rispunta Oosterwolde per la difesa: così può tornare in Serie A - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-11-29T19:07:23+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Dove vedere Como - Juventus in Diretta Tv e Streaming Live - StadioSport.it",
-      "source": "StadioSport.it",
-      "published": "2026-11-29T17:00:00+00:00"
+      "title": "Le partite di oggi, lunedì 30 novembre 2026 | Calciomagazine - Calciomagazine",
+      "source": "Calciomagazine",
+      "published": "2026-11-30T00:10:15+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Como-Juventus (3-0), Fabregas: \"È un anno importante per noi\" - 11contro11",
+      "source": "11contro11",
+      "published": "2026-11-30T00:06:32+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Follia di Kolo Muani, la Juve resta in dieci e il Como ringrazia: Nico Paz e doppio Douvikas, 3-0 - la Repubblica",
+      "source": "la Repubblica",
+      "published": "2026-11-29T22:14:53+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Partite oggi, stasera e domani: guida alla Diretta TV - Calcio News 24",
+      "source": "Calcio News 24",
+      "published": "2026-11-29T22:07:01+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Binaghi chiama Sinner per la prossima Coppa Davis: perché deve giocarla per andare alle Olimpiadi, e le deroghe al regolamento - Corriere dello Sport",
-      "source": "Corriere dello Sport",
-      "published": "2026-11-29T18:31:00+00:00"
+      "title": "Alcaraz mastica amaro dopo la sconfitta contro l'Italia in finale di Coppa Davis: \"Sento di aver deluso tutti gli spagnoli\" - Eurosport.it",
+      "source": "Eurosport.it",
+      "published": "2026-11-30T00:41:06+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Coppa Davis a Bologna: 56mila spettatori e impatto da 149 milioni - Il Sole 24 ORE",
-      "source": "Il Sole 24 ORE",
-      "published": "2026-11-29T18:17:23+00:00"
+      "title": "Darderi: \"Vincere è un sogno, in futuro voglio aiutare anche sul campo\" - SuperTennis",
+      "source": "SuperTennis",
+      "published": "2026-11-30T00:33:49+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Binaghi 'chiama' Sinner per la Davis 2027: il regolamento verso Los Angeles 2028, ma occhio all'eccezioni - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-11-29T18:13:38+00:00"
+      "title": "Il Tc Milano conquista la promozione in Serie A1 maschile - FITP",
+      "source": "FITP",
+      "published": "2026-11-30T00:29:29+00:00"
     },
     {
       "type": "news",
