@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:50:05.604342+00:00",
+  "updated_at": "2026-11-30T09:19:20.731137+00:00",
   "local_date": "2026-11-30",
   "articles": [
     {
@@ -61,79 +61,65 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Ambrosini: \"Nella Juventus ci sono giocatori limitati\" - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-11-29T22:42:25+00:00"
+      "title": "Panchina a Tudor in Serie A, il croato pronto a tornare - Calciomercato.it",
+      "source": "Calciomercato.it",
+      "published": "2026-11-30T08:02:35+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Milan, sondaggio per Kalimuendo: la formula conta più del nome - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-11-29T22:21:39+00:00"
+      "title": "Friedkin a Roma, vertice con Gasperini: dal rinnovo del tecnico ai due rinforzi di gennaio - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-11-30T08:00:02+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Como-Juventus, le pagelle: follia di Kolo Muani, magie di Nico Paz - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-11-29T21:42:01+00:00"
+      "title": "Calciomercato, Kvernadze lascia il Frosinone a gennaio? Le quote spingono sul trasferimento - Chiamarsi Bomber",
+      "source": "Chiamarsi Bomber",
+      "published": "2026-11-30T07:52:03+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Roma, rispunta Oosterwolde per la difesa: così può tornare in Serie A - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-11-29T19:07:23+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Le partite di oggi, lunedì 30 novembre 2026 | Calciomagazine - Calciomagazine",
-      "source": "Calciomagazine",
-      "published": "2026-11-30T00:10:15+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Como-Juventus (3-0), Fabregas: \"È un anno importante per noi\" - 11contro11",
-      "source": "11contro11",
-      "published": "2026-11-30T00:06:32+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Follia di Kolo Muani, la Juve resta in dieci e il Como ringrazia: Nico Paz e doppio Douvikas, 3-0 - la Repubblica",
-      "source": "la Repubblica",
-      "published": "2026-11-29T22:14:53+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Partite oggi, stasera e domani: guida alla Diretta TV - Calcio News 24",
-      "source": "Calcio News 24",
-      "published": "2026-11-29T22:07:01+00:00"
+      "title": "I terzini sinistri che ha messo nel mirino la Juventus per il calciomercato di gennaio - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-11-30T07:08:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Alcaraz mastica amaro dopo la sconfitta contro l'Italia in finale di Coppa Davis: \"Sento di aver deluso tutti gli spagnoli\" - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-11-30T00:41:06+00:00"
+      "title": "Tennis, l’Italia ha vinto la quarta Coppa Davis consecutiva - Askanews",
+      "source": "Askanews",
+      "published": "2026-11-30T09:11:15+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Darderi: \"Vincere è un sogno, in futuro voglio aiutare anche sul campo\" - SuperTennis",
-      "source": "SuperTennis",
-      "published": "2026-11-30T00:33:49+00:00"
+      "title": "Tennis, il fondatore di H-Farm Donandon: «Ospiteremo i tornei Atp 250 e l'Academy la più innovativa d'Europa». Il progetto - Il Gazzettino",
+      "source": "Il Gazzettino",
+      "published": "2026-11-30T09:03:57+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Il Tc Milano conquista la promozione in Serie A1 maschile - FITP",
-      "source": "FITP",
-      "published": "2026-11-30T00:29:29+00:00"
+      "title": "Tennis, l'Italia ha vinto la quarta Coppa Davis consecutiva - L'Unione Sarda",
+      "source": "L'Unione Sarda",
+      "published": "2026-11-30T09:02:02+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Mexico Major – Josemaría/González eliminano Sánchez/Ustero, Calvo/Fernández surclassano i numeri uno del mondo, si piazzano in finale - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-11-30T08:17:16+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "FIP Silver Roeselare – Guy de Chamisso / Lasgoity perdono in finale, ma chiudono la stagione internazionale in bellezza - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-11-30T07:53:03+00:00"
     },
     {
       "type": "news",
@@ -141,23 +127,11 @@
       "title": "Guy de Chamisso e Lasgoity impressionano e si assicurano un posto in finale al FIP Silver Roeselare - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-11-29T12:44:06+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Finali CUPRA FIP 2026 – Una formazione eccezionale a Tarragona con Sánchez/Ustero, Nieto/Sanz e Collombon/Godallier riuniti per questa fase finale del torneo - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-11-28T13:16:41+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Salvata da Triay/Brea, Salazar giocherà effettivamente la finale di Barcellona, ​​Virseda la accompagnerà per l'addio - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-11-28T08:57:30+00:00"
     }
   ],
-  "sources_ok": 5,
+  "sources_ok": 4,
   "sources_total": 5,
-  "warnings": []
+  "warnings": [
+    "CALCIO: HTTP Error 429: Too Many Requests"
+  ]
 }
