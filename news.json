@@ -1,139 +1,90 @@
 {
-  "updated_at": "2026-11-30T22:46:29.563999+00:00",
-  "local_date": "2026-11-30",
+  "updated_at": "2026-12-01T11:15:56.051878+00:00",
+  "local_date": "2026-12-01",
   "articles": [
     {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Lecce",
-      "away": "Atalanta",
-      "time": "18:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 2,
-      "is_live": false,
-      "local_date": "2026-11-30"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Cagliari",
-      "away": "Milan",
-      "time": "20:45",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 1,
-      "is_live": false,
-      "local_date": "2026-11-30"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Espanyol",
-      "away": "Getafe",
-      "time": "21:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 0,
-      "is_live": false,
-      "local_date": "2026-11-30"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "SL Benfica",
-      "away": "Famalicão",
-      "time": "21:15",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 4,
-      "away_score": 0,
-      "is_live": false,
-      "local_date": "2026-11-30"
-    },
-    {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Milan, Ruben Amorim: \"Siamo stati intelligenti. Ramos deve tornare a fare le cose semplici. In Serie A non esiste più il catenaccio\" - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-11-30T22:19:07+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: idea sull’asse Milan-Cagliari, il Napoli ha trovato il nuovo Anguissa - gazzettaGranata",
-      "source": "gazzettaGranata",
-      "published": "2026-11-30T21:19:30+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Atalanta ok, la Roma pensa al rinnovo di Malen. Lazio, Lotito parla di mercato: le top news delle 22 - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-11-30T21:00:27+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: idea sull'asse Milan-Cagliari, il Napoli ha trovato il nuovo Anguissa - Toro News",
-      "source": "Toro News",
-      "published": "2026-11-30T21:00:14+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "La Juve può sperare solo nell'Europa League? Il Milan vince ancora: il 4° posto è già a distanza siderale - Tribuna.com",
-      "source": "Tribuna.com",
-      "published": "2026-11-30T22:23:33+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Como-Cremonese 2/12: Pronostici e Quote | Coppa Italia - Forza Football",
-      "source": "Forza Football",
-      "published": "2026-11-30T21:36:02+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Roma, i Friedkin pronti a blindare Gasperini ma l’allenatore ha altre priorità: le richieste del tecnico e la strategia di D’Amico - Virgilio",
+      "title": "Calciomercato, le grandi manovre sono già iniziate: il Napoli prepara l’epurazione, le richieste di Gasp a Roma - Virgilio",
       "source": "Virgilio",
-      "published": "2026-11-30T21:16:00+00:00"
+      "published": "2026-12-01T10:30:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "La rivelazione sul mercato Inter: “Scorso weekend scout nerazzurro a vedere questa gara di Serie A per…” - FC Inter 1908",
+      "source": "FC Inter 1908",
+      "published": "2026-12-01T09:30:14+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Il rinnovo di Gasperini con la Roma dipenderà anche dal mercato di gennaio - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-01T09:10:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Apre il calciomercato di Serie D - Piacenza: Panaioli può salutare, Mencagli lascia il Nibbiano. Il Fiorenzuola è a posto - SportPiacenza",
+      "source": "SportPiacenza",
+      "published": "2026-12-01T08:51:15+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Inter-Genoa Coppa Italia: dove vederla in TV e streaming, orario e canale - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-11-30T20:00:00+00:00"
+      "title": "Roma, la macchina da gol di Gasperini: numeri da grande squadra e sogno scudetto - www.football-magazine.it",
+      "source": "www.football-magazine.it",
+      "published": "2026-12-01T11:03:39+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Antonio Cassano: \"Juventus scarsa, Spalletti va esonerato\" - Sportal.it",
+      "source": "Sportal.it",
+      "published": "2026-12-01T10:43:56+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Serie A. Milan, ecco il nuovo direttore generale: di chi si tratta - Tuttocampo",
+      "source": "Tuttocampo",
+      "published": "2026-12-01T10:34:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Serie A, zero gol italiani nell’ultima giornata: Pio Esposito (1,80) in pole per interrompere il digiuno, in quota spunta il primo centro di Ekhator - Agipronews",
+      "source": "Agipronews",
+      "published": "2026-12-01T10:30:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Rusedski elogia Sinner: “Dal punto di vista mentale è il più forte, tornerà quando sarà pronto a vincere” - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-11-30T22:13:17+00:00"
+      "title": "L’Italia balla ancora sul mondo. Quando le emozioni…parlano! - SuperTennis",
+      "source": "SuperTennis",
+      "published": "2026-12-01T11:04:49+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Coppa Davis, Italia-Spagna al 22,98% di share tra Rai 1 e SuperTennis - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-11-30T21:56:15+00:00"
+      "title": "Tennis & Friends arriva a Reggio Calabria: sabato 5 e domenica 6 dicembre visite e screening gratuiti sul Lungomare · ilreggino.it - Il Reggino",
+      "source": "Il Reggino",
+      "published": "2026-12-01T10:56:35+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Copa Davis, Volandri: \"Un risultato da squadra\". Poi parla di Sinner - Planetwin365 news",
-      "source": "Planetwin365 news",
-      "published": "2026-11-30T21:55:48+00:00"
+      "title": "Papa Leone XIV riceve in dono la racchetta di Zverev (FOTO) - Il Tennis Italiano",
+      "source": "Il Tennis Italiano",
+      "published": "2026-12-01T10:48:42+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Padel: due sangiovannesi conquistano il campionato TPRA a Bologna - SanGiovanniRotondoNET.it",
+      "source": "SanGiovanniRotondoNET.it",
+      "published": "2026-11-30T15:17:47+00:00"
     },
     {
       "type": "news",
@@ -145,16 +96,9 @@
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Mexico Major: Esbri/Jofre minacciano Tapia/Coello. Che tonfo di Triay/Brea! - Padel Magazine",
+      "title": "Mexico Major: Esbrí/Jofre minacciano Tapia/Coello. Che tonfo di Triay/Brea! - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-11-30T14:05:13+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Mexico Major – “Non ci crediamo ancora”: Jofre ed Esbrí si godono la loro prima finale di un Major. - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-11-30T13:52:46+00:00"
     }
   ],
   "sources_ok": 5,
