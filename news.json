@@ -1,104 +1,202 @@
 {
-  "updated_at": "2026-12-01T11:15:56.051878+00:00",
-  "local_date": "2026-12-01",
+  "updated_at": "2026-12-02T09:09:05.873747+00:00",
+  "local_date": "2026-12-02",
   "articles": [
     {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato, le grandi manovre sono già iniziate: il Napoli prepara l’epurazione, le richieste di Gasp a Roma - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-01T10:30:00+00:00"
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "time": "19:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-02"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "time": "20:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-02"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Man City",
+      "away": "Leeds United",
+      "time": "20:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-02"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "time": "20:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-02"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Newcastle",
+      "away": "Man United",
+      "time": "21:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-02"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "time": "21:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-02"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Barça",
+      "away": "Atleti",
+      "time": "21:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-02"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "La rivelazione sul mercato Inter: “Scorso weekend scout nerazzurro a vedere questa gara di Serie A per…” - FC Inter 1908",
-      "source": "FC Inter 1908",
-      "published": "2026-12-01T09:30:14+00:00"
+      "title": "Calciomercato Milan Krosche punta Udogie per la fascia sinistra! Due rivali di Serie A sul terzino | tutti i dettagli - Zazoom Social News",
+      "source": "Zazoom Social News",
+      "published": "2026-12-02T08:18:05+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Il rinnovo di Gasperini con la Roma dipenderà anche dal mercato di gennaio - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-01T09:10:00+00:00"
+      "title": "Calciomercato Milan, Krosche punta Udogie per la fascia sinistra! Due rivali di Serie A sul terzino: tutti i dettagli - Calcio News 24",
+      "source": "Calcio News 24",
+      "published": "2026-12-02T08:09:57+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Apre il calciomercato di Serie D - Piacenza: Panaioli può salutare, Mencagli lascia il Nibbiano. Il Fiorenzuola è a posto - SportPiacenza",
+      "title": "Calciomercato Serie D - Mencagli va a Derthona, il Nibbiano è pronto ad accogliere Davide Arras - SportPiacenza",
       "source": "SportPiacenza",
-      "published": "2026-12-01T08:51:15+00:00"
+      "published": "2026-12-02T07:30:27+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena dell'1 dicembre - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-02T00:00:01+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Roma, la macchina da gol di Gasperini: numeri da grande squadra e sogno scudetto - www.football-magazine.it",
-      "source": "www.football-magazine.it",
-      "published": "2026-12-01T11:03:39+00:00"
+      "title": "Repubblica - Il Bayern Monaco punta a Pio Esposito dell'Inter per sostituire l'infortunato Kane: pronta un'offerta da 60 milioni di euro più bonus - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-02T08:30:14+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Antonio Cassano: \"Juventus scarsa, Spalletti va esonerato\" - Sportal.it",
-      "source": "Sportal.it",
-      "published": "2026-12-01T10:43:56+00:00"
+      "title": "Neymar attacca Ancelotti: \"Prima del Mondiale mai chiaro con me\" - Eurosport.it",
+      "source": "Eurosport.it",
+      "published": "2026-12-02T08:27:02+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Serie A. Milan, ecco il nuovo direttore generale: di chi si tratta - Tuttocampo",
+      "title": "Trasferta in Serbia per la seconda di Champions League. Giovedì la sfida al TENT - Lega Volley Femminile",
+      "source": "Lega Volley Femminile",
+      "published": "2026-12-02T08:03:37+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Calciomercato Adriese, i rossoblù riportano a casa il giovane talento del vivaio Bedeschi - Tuttocampo",
       "source": "Tuttocampo",
-      "published": "2026-12-01T10:34:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Serie A, zero gol italiani nell’ultima giornata: Pio Esposito (1,80) in pole per interrompere il digiuno, in quota spunta il primo centro di Ekhator - Agipronews",
-      "source": "Agipronews",
-      "published": "2026-12-01T10:30:00+00:00"
+      "published": "2026-12-02T07:58:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "L’Italia balla ancora sul mondo. Quando le emozioni…parlano! - SuperTennis",
-      "source": "SuperTennis",
-      "published": "2026-12-01T11:04:49+00:00"
+      "title": "Tennis: Cobolli cambia coach assistant e preparatore - ANSA",
+      "source": "ANSA",
+      "published": "2026-12-02T09:03:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis & Friends arriva a Reggio Calabria: sabato 5 e domenica 6 dicembre visite e screening gratuiti sul Lungomare · ilreggino.it - Il Reggino",
-      "source": "Il Reggino",
-      "published": "2026-12-01T10:56:35+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Papa Leone XIV riceve in dono la racchetta di Zverev (FOTO) - Il Tennis Italiano",
+      "title": "Federica Pellegrini torna su Sinner: “Non ho detto chissà cosa, ma si è scatenato l’inferno” - Il Tennis Italiano",
       "source": "Il Tennis Italiano",
-      "published": "2026-12-01T10:48:42+00:00"
+      "published": "2026-12-02T09:01:56+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Volandri svela di aver chiesto aiuto a Sinner prima della finale Italia-Spagna: “Parlavamo di Alcaraz” - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-02T08:53:27+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Padel: due sangiovannesi conquistano il campionato TPRA a Bologna - SanGiovanniRotondoNET.it",
-      "source": "SanGiovanniRotondoNET.it",
-      "published": "2026-11-30T15:17:47+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Mexico Major – Josemaría e González si godono la qualificazione alla finale: “Paula è una delle migliori partner che abbia mai avuto” - Padel Magazine",
+      "title": "Finale di Barcellona: Tapia/Coello su un altro pianeta, e che dire di chi è rimasto indietro? - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-11-30T15:04:52+00:00"
+      "published": "2026-12-02T08:24:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Mexico Major: Esbrí/Jofre minacciano Tapia/Coello. Che tonfo di Triay/Brea! - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-11-30T14:05:13+00:00"
+      "title": "Tino Libaak, il fenomeno argentino che non ha ancora finito di sorprenderci. - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-02T08:06:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Indonesia: Un incredibile campo da padel nel cuore della giungla - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-02T07:37:00+00:00"
     }
   ],
   "sources_ok": 5,
