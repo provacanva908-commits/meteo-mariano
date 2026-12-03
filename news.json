@@ -1,202 +1,118 @@
 {
-  "updated_at": "2026-12-02T09:09:05.873747+00:00",
-  "local_date": "2026-12-02",
+  "updated_at": "2026-12-03T11:38:19.627251+00:00",
+  "local_date": "2026-12-03",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "time": "19:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-02"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "time": "20:30",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "time": "21:00",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-02"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Man City",
-      "away": "Leeds United",
-      "time": "20:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-02"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "time": "20:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-02"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Newcastle",
-      "away": "Man United",
-      "time": "21:15",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-02"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "time": "21:15",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-02"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Barça",
-      "away": "Atleti",
-      "time": "21:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-02"
+      "local_date": "2026-12-03"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Milan Krosche punta Udogie per la fascia sinistra! Due rivali di Serie A sul terzino | tutti i dettagli - Zazoom Social News",
-      "source": "Zazoom Social News",
-      "published": "2026-12-02T08:18:05+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Milan, Krosche punta Udogie per la fascia sinistra! Due rivali di Serie A sul terzino: tutti i dettagli - Calcio News 24",
-      "source": "Calcio News 24",
-      "published": "2026-12-02T08:09:57+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie D - Mencagli va a Derthona, il Nibbiano è pronto ad accogliere Davide Arras - SportPiacenza",
-      "source": "SportPiacenza",
-      "published": "2026-12-02T07:30:27+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena dell'1 dicembre - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-02T00:00:01+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Repubblica - Il Bayern Monaco punta a Pio Esposito dell'Inter per sostituire l'infortunato Kane: pronta un'offerta da 60 milioni di euro più bonus - Calciomercato",
+      "title": "Bologna-Roma pronostico e quote: altra vittoria per Gasperini? - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-02T08:30:14+00:00"
+      "published": "2026-12-03T11:28:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Milan, rinnovo Rabiot: l’obiettivo del club, le cifre e i dettagli - SNAI sportnews",
+      "source": "SNAI sportnews",
+      "published": "2026-12-03T11:13:43+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Frosinone-Inter, dove vederla in tv e streaming: canale, orario, formazioni - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-03T10:47:54+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "TRIBUNA.COM * SERIE A: «RINNOVO RABIOT-MILAN, NUOVA DURATA DEL CONTRATTO E CIFRE! E IL FRANCESE VA A CACCIA DI 2 RECORD CLAMOROSI - agenzia giornalistica opinione",
+      "source": "agenzia giornalistica opinione",
+      "published": "2026-12-03T10:31:06+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Neymar attacca Ancelotti: \"Prima del Mondiale mai chiaro con me\" - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-12-02T08:27:02+00:00"
+      "title": "Stankovic in crescita, ma il futuro all'Inter resta ancora da scrivere: piace ad un club della Serie A - Tribuna.com",
+      "source": "Tribuna.com",
+      "published": "2026-12-03T11:17:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Trasferta in Serbia per la seconda di Champions League. Giovedì la sfida al TENT - Lega Volley Femminile",
-      "source": "Lega Volley Femminile",
-      "published": "2026-12-02T08:03:37+00:00"
+      "title": "Asteras Tripoli: statistiche gol Coppa di Grecia 2026/27 – almeno 3 gol, entrambe a segno e porte inviolate | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-03T11:01:35+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Calciomercato Adriese, i rossoblù riportano a casa il giovane talento del vivaio Bedeschi - Tuttocampo",
+      "title": "Aris: statistiche gol Coppa di Grecia 2026/27 – almeno 3 gol, entrambe a segno e porte inviolate | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-03T11:01:31+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Seconda Categoria. Big match Longano Calcio-Fossaltese nel girone B - Tuttocampo",
       "source": "Tuttocampo",
-      "published": "2026-12-02T07:58:00+00:00"
+      "published": "2026-12-03T10:50:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis: Cobolli cambia coach assistant e preparatore - ANSA",
-      "source": "ANSA",
-      "published": "2026-12-02T09:03:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Federica Pellegrini torna su Sinner: “Non ho detto chissà cosa, ma si è scatenato l’inferno” - Il Tennis Italiano",
+      "title": "Svitolina choc su Sabalenka: \"È una donna? Non lo so\" - Il Tennis Italiano",
       "source": "Il Tennis Italiano",
-      "published": "2026-12-02T09:01:56+00:00"
+      "published": "2026-12-03T11:32:04+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Volandri svela di aver chiesto aiuto a Sinner prima della finale Italia-Spagna: “Parlavamo di Alcaraz” - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-02T08:53:27+00:00"
+      "title": "Gavettoni mondiali col Trentodoc per il trionfo della nazionale di tennis in Coppa Davis - Gambero Rosso",
+      "source": "Gambero Rosso",
+      "published": "2026-12-03T11:09:19+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Il direttore degli AO rivela: “Serena e Kyrgios vogliono giocare\". In arrivo wild card? - www.eurosport.it",
+      "source": "www.eurosport.it",
+      "published": "2026-12-03T11:03:26+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Finale di Barcellona: Tapia/Coello su un altro pianeta, e che dire di chi è rimasto indietro? - Padel Magazine",
+      "title": "Aimar Goni, l'ascesa fulminea del nuovo prodigio spagnolo - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-02T08:24:00+00:00"
+      "published": "2026-12-03T08:40:11+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Tino Libaak, il fenomeno argentino che non ha ancora finito di sorprenderci. - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-02T08:06:00+00:00"
+      "title": "Finali CUPRA FIP – Guichard e Geens vogliono chiudere il 2026 in grande stile a Tarragona - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-03T07:14:06+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Indonesia: Un incredibile campo da padel nel cuore della giungla - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-02T07:37:00+00:00"
+      "title": "Pablo Lima entra a far parte della squadra di Galán: una scelta tutt'altro che insignificante di fronte ad Arturo Coello - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-02T18:03:00+00:00"
     }
   ],
   "sources_ok": 5,
