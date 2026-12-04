@@ -1,118 +1,174 @@
 {
-  "updated_at": "2026-12-03T11:38:19.627251+00:00",
-  "local_date": "2026-12-03",
+  "updated_at": "2026-12-04T07:24:14.074870+00:00",
+  "local_date": "2026-12-04",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Tottenham",
-      "away": "Fulham",
+      "competition": "Bundesliga",
+      "home": "Bayern",
+      "away": "SC Paderborn",
+      "time": "20:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-04"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Ligue 1",
+      "home": "Toulouse",
+      "away": "PSG",
+      "time": "20:45",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-04"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Bologna",
+      "away": "Roma",
+      "time": "20:45",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-04"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Alavés",
+      "away": "Espanyol",
       "time": "21:00",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-03"
+      "local_date": "2026-12-04"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primeira Liga",
+      "home": "Sporting CP",
+      "away": "Marítimo",
+      "time": "21:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-04"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Bologna-Roma pronostico e quote: altra vittoria per Gasperini? - Calciomercato",
+      "title": "L'Aston Villa apre alla cessione di Abraham a gennaio, Emery pronto a lasciarlo partire: \"Ci aspettavamo di più\". Occasione per la Serie A? - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-03T11:28:00+00:00"
+      "published": "2026-12-04T07:00:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Milan, rinnovo Rabiot: l’obiettivo del club, le cifre e i dettagli - SNAI sportnews",
-      "source": "SNAI sportnews",
-      "published": "2026-12-03T11:13:43+00:00"
+      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 3 dicembre - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-04T00:00:42+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Frosinone-Inter, dove vederla in tv e streaming: canale, orario, formazioni - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-03T10:47:54+00:00"
+      "title": "CALCIOMERCATO NAPOLI, TRE CLUB DI SERIE A INTERESSATI A LORENZO LUCCA - NapoliCalcioNews.it",
+      "source": "NapoliCalcioNews.it",
+      "published": "2026-12-03T20:55:26+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «RINNOVO RABIOT-MILAN, NUOVA DURATA DEL CONTRATTO E CIFRE! E IL FRANCESE VA A CACCIA DI 2 RECORD CLAMOROSI - agenzia giornalistica opinione",
-      "source": "agenzia giornalistica opinione",
-      "published": "2026-12-03T10:31:06+00:00"
+      "title": "Calciomercato Serie A: Endrick vuole il Milan. Vanoli a pezzi, ai saluti... - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-03T20:30:22+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Stankovic in crescita, ma il futuro all'Inter resta ancora da scrivere: piace ad un club della Serie A - Tribuna.com",
-      "source": "Tribuna.com",
-      "published": "2026-12-03T11:17:00+00:00"
+      "title": "Sport oggi in tv, la programmazione di venerdì 4 dicembre: anticipi serie A e B, sci alpino e pallanuoto - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-04T06:55:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Asteras Tripoli: statistiche gol Coppa di Grecia 2026/27 – almeno 3 gol, entrambe a segno e porte inviolate | All Football - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-03T11:01:35+00:00"
+      "title": "Serie A, le partite di oggi: dove vedere Bologna-Roma, orari e programma - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-04T06:45:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Aris: statistiche gol Coppa di Grecia 2026/27 – almeno 3 gol, entrambe a segno e porte inviolate | All Football - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-03T11:01:31+00:00"
+      "title": "Tévez sceglie la Juventus del 2015: perché a Torino si sentiva più decisivo che allo United - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-04T05:52:52+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Seconda Categoria. Big match Longano Calcio-Fossaltese nel girone B - Tuttocampo",
-      "source": "Tuttocampo",
-      "published": "2026-12-03T10:50:00+00:00"
+      "title": "Marsiglia-Levski Sofia, scene di ordinaria follia in Europa League: scontri, calci, pugni e vola persino un estintore - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-04T02:26:15+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Svitolina choc su Sabalenka: \"È una donna? Non lo so\" - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-03T11:32:04+00:00"
+      "title": "Il lodigiano Martire campione italiano degli sport di racchetta a Bologna nei giorni della Davis - Il Cittadino di Lodi",
+      "source": "Il Cittadino di Lodi",
+      "published": "2026-12-04T06:37:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Gavettoni mondiali col Trentodoc per il trionfo della nazionale di tennis in Coppa Davis - Gambero Rosso",
-      "source": "Gambero Rosso",
-      "published": "2026-12-03T11:09:19+00:00"
+      "title": "Tutti i novembre del mondo | Soshiro Matsubara da Martina Simeti, Milano - atp diary",
+      "source": "atp diary",
+      "published": "2026-12-04T06:32:09+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Il direttore degli AO rivela: “Serena e Kyrgios vogliono giocare\". In arrivo wild card? - www.eurosport.it",
-      "source": "www.eurosport.it",
-      "published": "2026-12-03T11:03:26+00:00"
+      "title": "Sinner torna sui social dopo l'intervento al ginocchio ma la data del rientro resta un'incognita - Torino Cronaca",
+      "source": "Torino Cronaca",
+      "published": "2026-12-04T06:18:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Aimar Goni, l'ascesa fulminea del nuovo prodigio spagnolo - Padel Magazine",
+      "title": "Premier Padel Finals, sorteggiati i tabelloni: dal ritorno di Galan ad un’attesissima reunion - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-03T08:40:11+00:00"
+      "published": "2026-12-03T17:03:41+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Finali CUPRA FIP – Guichard e Geens vogliono chiudere il 2026 in grande stile a Tarragona - Padel Magazine",
+      "title": "Juan Lebrón mantiene la promessa: El Lobo si tinge i capelli di biondo platino dopo i Mondiali. - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-03T07:14:06+00:00"
+      "published": "2026-12-03T16:15:15+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Pablo Lima entra a far parte della squadra di Galán: una scelta tutt'altro che insignificante di fronte ad Arturo Coello - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-02T18:03:00+00:00"
+      "title": "CUPRA FIP Finals, i big in campo a Tarragona - Mr Padel Paddle",
+      "source": "Mr Padel Paddle",
+      "published": "2026-12-03T12:27:23+00:00"
     }
   ],
   "sources_ok": 5,
