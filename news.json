@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:22:54.058583+00:00",
+  "updated_at": "2026-12-05T04:37:42.100691+00:00",
   "local_date": "2026-12-05",
   "articles": [
     {
@@ -47,9 +47,9 @@
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "CD Nacional",
-      "away": "SL Benfica",
+      "competition": "Eredivisie",
+      "home": "Willem II",
+      "away": "Feyenoord",
       "time": "16:30",
       "status": "TIMED",
       "status_label": "In programma",
@@ -61,9 +61,9 @@
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Eredivisie",
-      "home": "Willem II",
-      "away": "Feyenoord",
+      "competition": "Primeira Liga",
+      "home": "CD Nacional",
+      "away": "SL Benfica",
       "time": "16:30",
       "status": "TIMED",
       "status_label": "In programma",
@@ -117,6 +117,13 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
+      "title": "PAZZA idea Giampaolo, Biasci COLPACCIO di gennaio, CESSIONE in cadetteria per Berenbruch? Le news del venerdì di Serie B - Pianeta Serie B",
+      "source": "Pianeta Serie B",
+      "published": "2026-12-04T21:30:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
       "title": "Calciomercato Serie A: intrigo Ricci, può andare alla Juve? Muro Mou su Endrick. Como… - gazzettaGranata",
       "source": "gazzettaGranata",
       "published": "2026-12-04T21:06:52+00:00"
@@ -137,59 +144,52 @@
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Frosinone, cosa dice il bilancio in rosso - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-04T20:03:45+00:00"
+      "category": "CALCIO",
+      "title": "Etoile Carouge FC vs Stade Nyonnais Pronostico, Risultato Esatto e Schedina | Challenge League - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-05T03:55:27+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Ronaldo fa 988, l’obiettivo è a un passo ma la scena se la prende il figlio: capolavoro di Cristiano Jr - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-04T22:11:00+00:00"
+      "title": "AZ vs Sturm Graz Pronostico, Risultato Esatto e Schedina | Europa League - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-05T03:53:21+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Partite oggi, stasera e domani: guida alla Diretta TV - Calcio News 24",
-      "source": "Calcio News 24",
-      "published": "2026-12-04T21:21:14+00:00"
+      "title": "Leicester vs Sheffield Wednesday Pronostico, Risultato Esatto e Schedina | League One - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-05T03:53:20+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Napoli, il paradosso di Allegri: c'è un dato europeo che fa riflettere - Calcio Napoli 1926",
-      "source": "Calcio Napoli 1926",
-      "published": "2026-12-04T20:52:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Coppa Italia Women, ufficializzate le variazioni del secondo turno: date, orari e campi delle gare - Tuttocampo",
-      "source": "Tuttocampo",
-      "published": "2026-12-04T20:36:00+00:00"
+      "title": "Al-Ittihad Club vs Al Taawoun Pronostico, Risultato Esatto e Schedina | Saudi Pro League - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-05T03:53:19+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Morta Camilla Ritelli mascotte con Sinner - Il Fatto Quotidiano",
-      "source": "Il Fatto Quotidiano",
-      "published": "2026-12-04T23:01:00+00:00"
+      "title": "TBA - Lorenzo Musetti Video correlati: Live Tennis Aggiornamenti - eurosport.it",
+      "source": "eurosport.it",
+      "published": "2026-12-05T02:12:47+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Zverev vuole sfruttare l’infortunio di Sinner, la mossa per il 2027. L’annuncio a sorpresa di Jannik e l’invito argentino - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-04T23:00:00+00:00"
+      "title": "L'Italia del tennis è forte, ma se è arrivata a quattro Davis consecutive è perché è più squadra di tutte le altre: intervista a Filippo Volandri - Rivista Undici",
+      "source": "Rivista Undici",
+      "published": "2026-12-05T01:49:25+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Addio Camilla, la 14enne di Chieti malata di tumore che aveva accompagnato Sinner in campo - Abruzzo Speciale",
-      "source": "Abruzzo Speciale",
-      "published": "2026-12-04T22:41:06+00:00"
+      "title": "Notizie Carlos Alcaraz - Jannik Sinner: Montecarlo Singolo maschile - - Tennis - www.eurosport.it",
+      "source": "www.eurosport.it",
+      "published": "2026-12-05T01:01:32+00:00"
     },
     {
       "type": "news",
