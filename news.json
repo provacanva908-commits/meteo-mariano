@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-05T13:46:59.935951+00:00",
+  "updated_at": "2026-12-05T21:35:52.513992+00:00",
   "local_date": "2026-12-05",
   "articles": [
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Napoli",
+      "away": "Lecce",
+      "time": "20:45",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 0,
+      "away_score": 1,
+      "is_live": true,
+      "local_date": "2026-12-05"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Brentford",
+      "away": "Man City",
+      "time": "21:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 0,
+      "away_score": 1,
+      "is_live": true,
+      "local_date": "2026-12-05"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Barça",
+      "away": "Celta",
+      "time": "21:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 2,
+      "away_score": 0,
+      "is_live": true,
+      "local_date": "2026-12-05"
+    },
     {
       "type": "match",
       "category": "CALCIO",
@@ -9,11 +51,11 @@
       "home": "Chelsea",
       "away": "Liverpool",
       "time": "13:30",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 1,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 3,
       "away_score": 0,
-      "is_live": true,
+      "is_live": false,
       "local_date": "2026-12-05"
     },
     {
@@ -23,38 +65,10 @@
       "home": "Monza",
       "away": "Como 1907",
       "time": "15:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Man United",
-      "away": "Coventry City",
-      "time": "16:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Eredivisie",
-      "home": "Willem II",
-      "away": "Feyenoord",
-      "time": "16:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 2,
+      "away_score": 0,
       "is_live": false,
       "local_date": "2026-12-05"
     },
@@ -65,38 +79,10 @@
       "home": "CD Nacional",
       "away": "SL Benfica",
       "time": "16:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Frosinone",
-      "away": "Inter",
-      "time": "18:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "Santa Clara",
-      "away": "Porto",
-      "time": "19:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 0,
+      "away_score": 4,
       "is_live": false,
       "local_date": "2026-12-05"
     },
@@ -104,92 +90,120 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "Eredivisie",
-      "home": "AZ",
-      "away": "PSV",
-      "time": "20:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "home": "Willem II",
+      "away": "Feyenoord",
+      "time": "16:30",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 0,
+      "is_live": false,
+      "local_date": "2026-12-05"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Man United",
+      "away": "Coventry City",
+      "time": "17:35",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 3,
+      "away_score": 1,
       "is_live": false,
       "local_date": "2026-12-05"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Oltrepò - I biancorossi rinforzano l'attacco. Il nome - Tuttocampo",
-      "source": "Tuttocampo",
-      "published": "2026-12-05T13:22:00+00:00"
+      "title": "Calciomercato Serie A: il Milan cerca due colpi, intrigo Varela per le big - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-05T21:30:06+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Torino, Cairo prepara la cessione: due fondi esteri interessati al club - Gonfia la Rete",
-      "source": "Gonfia la Rete",
-      "published": "2026-12-05T13:11:07+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Inter, per Thuram il rinnovo si annuncia complesso: non c'è accordo sulle cifre - TUTTOmercatoWEB",
+      "title": "Sarri: \"Gila era forte, ma non evoluto tatticamente. Fui io a oppormi alla sua cessione\" - TUTTOmercatoWEB",
       "source": "TUTTOmercatoWEB",
-      "published": "2026-12-05T12:53:16+00:00"
+      "published": "2026-12-05T20:30:53+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Serie D, gir. A. La Fezzanese ufficializza una cessione al Canaletto - Tuttocampo",
+      "title": "Frosinone-Inter, le pagelle: Akanji e Spence, che disastro. Pio Esposito il salvatore di Chivu. Alvini il vero Loco, Zerbin imprendibile - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-05T19:15:27+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Napoli, Esposito: trattativa complicata con Cagliari e Sassuolo - https://tuttonapolicalcio.it/",
+      "source": "https://tuttonapolicalcio.it/",
+      "published": "2026-12-05T18:36:20+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Promozione A. Botta e risposta nel derby tra Pontelungo e Albingaunia: la gara si accende nel finale - Tuttocampo",
       "source": "Tuttocampo",
-      "published": "2026-12-05T11:43:00+00:00"
+      "published": "2026-12-05T21:00:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Sagan Tosu vs Yokohama FC: analisi e approfondimento pre-partita, precedenti, forma e statistiche - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-05T13:33:10+00:00"
+      "title": "Milan-Parma: dove vedere la partita in TV e in streaming - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-05T19:45:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Stade Lausanne-Ouchy vs Aarau: analisi e approfondimento pre-partita, precedenti, forma e statistiche - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-05T13:31:05+00:00"
+      "title": "Qualificazioni mondiali femminili. Italia vs Finlandia, le formazioni ufficiali - Tuttocampo",
+      "source": "Tuttocampo",
+      "published": "2026-12-05T19:45:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Fabio Ravezzani dice addio in anticipo a Telelombardia e spiega cosa è successo su youtube - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-05T13:19:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Quote SK Slovan Bratislava vs Shakhtar: 1X2 (4,75 / 4,02 / 1,61), Handicap Asiatico & Over/Under | Champions League - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-05T13:13:27+00:00"
+      "title": "Serie A. Ancora pazza Inter, sotto di tre gol a Frosinone riesce a pareggiare al 91 - Tuttocampo",
+      "source": "Tuttocampo",
+      "published": "2026-12-05T19:38:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Rei Sakamoto alle Next Gen ATP Finals 2026: la scheda della stagione - SuperTennis",
-      "source": "SuperTennis",
-      "published": "2026-12-05T13:20:03+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Next Gen ATP Finals: sorteggio dei gironi e calendario, tutto quello che c’è da sapere - TennisTalker Magazine",
+      "title": "Andrea Gaudenzi: “Ai miei tempi meno tornei. Sinner? Preservano la sua salute” - TennisTalker Magazine",
       "source": "TennisTalker Magazine",
-      "published": "2026-12-05T13:12:10+00:00"
+      "published": "2026-12-05T20:47:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Al via Tennis & Friends a Reggio Calabria, visite e screening gratuiti sul Lungomare - ANSA",
-      "source": "ANSA",
-      "published": "2026-12-05T13:12:00+00:00"
+      "title": "Quanti soldi guadagnano i tennisti alle Next Gen ATP Finals? Il succulento montepremi - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-05T20:42:31+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Nessun titolo - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-05T20:42:31+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Galan gela i tifosi: \"Con Lebron non c'è più alcun rapporto. Siamo colleghi, rivali e nient'altro\" - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-05T16:02:32+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Finali CUPRA FIP – Gli argentini Mouriño/Sánchez Blasco superano il TS2 González/Alonso e si assicurano una finale a Tarragona - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-05T15:42:36+00:00"
     },
     {
       "type": "news",
@@ -197,20 +211,6 @@
       "title": "Coppa Esagonale 2027 – AD/Vantage Padel La squadra di Andy Murray punta sulla continuità con Brea, Calvo, Di Nenno e Tello per difendere il titolo. - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-05T08:48:11+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Paquito Navarro annuncia il suo ritiro dalla nazionale con una lettera alla madre: \"Non ho mai dimenticato da dove vengo\" - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-05T08:32:04+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Ale Galán riflette sul suo rapporto con Juan Lebrón: \"Non abbiamo ancora alcun rapporto, ed è un peccato.\" - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-05T08:20:42+00:00"
     }
   ],
   "sources_ok": 5,
