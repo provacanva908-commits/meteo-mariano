@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:37:42.100691+00:00",
+  "updated_at": "2026-12-05T13:46:59.935951+00:00",
   "local_date": "2026-12-05",
   "articles": [
     {
@@ -9,11 +9,11 @@
       "home": "Chelsea",
       "away": "Liverpool",
       "time": "13:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 0,
+      "is_live": true,
       "local_date": "2026-12-05"
     },
     {
@@ -117,100 +117,100 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "PAZZA idea Giampaolo, Biasci COLPACCIO di gennaio, CESSIONE in cadetteria per Berenbruch? Le news del venerdì di Serie B - Pianeta Serie B",
-      "source": "Pianeta Serie B",
-      "published": "2026-12-04T21:30:00+00:00"
+      "title": "Calciomercato Oltrepò - I biancorossi rinforzano l'attacco. Il nome - Tuttocampo",
+      "source": "Tuttocampo",
+      "published": "2026-12-05T13:22:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: intrigo Ricci, può andare alla Juve? Muro Mou su Endrick. Como… - gazzettaGranata",
-      "source": "gazzettaGranata",
-      "published": "2026-12-04T21:06:52+00:00"
+      "title": "Torino, Cairo prepara la cessione: due fondi esteri interessati al club - Gonfia la Rete",
+      "source": "Gonfia la Rete",
+      "published": "2026-12-05T13:11:07+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: intrigo Ricci, può andare alla Juve? Muro Mou su Endrick. Como... - Toro News",
-      "source": "Toro News",
-      "published": "2026-12-04T20:57:22+00:00"
+      "title": "Inter, per Thuram il rinnovo si annuncia complesso: non c'è accordo sulle cifre - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-05T12:53:16+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato: a gennaio Lookman torna in Serie A, è asta - Sportface.it",
-      "source": "Sportface.it",
-      "published": "2026-12-04T20:30:22+00:00"
+      "title": "Serie D, gir. A. La Fezzanese ufficializza una cessione al Canaletto - Tuttocampo",
+      "source": "Tuttocampo",
+      "published": "2026-12-05T11:43:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Etoile Carouge FC vs Stade Nyonnais Pronostico, Risultato Esatto e Schedina | Challenge League - 懂球帝",
+      "title": "Sagan Tosu vs Yokohama FC: analisi e approfondimento pre-partita, precedenti, forma e statistiche - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-05T03:55:27+00:00"
+      "published": "2026-12-05T13:33:10+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "AZ vs Sturm Graz Pronostico, Risultato Esatto e Schedina | Europa League - 懂球帝",
+      "title": "Stade Lausanne-Ouchy vs Aarau: analisi e approfondimento pre-partita, precedenti, forma e statistiche - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-05T03:53:21+00:00"
+      "published": "2026-12-05T13:31:05+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Leicester vs Sheffield Wednesday Pronostico, Risultato Esatto e Schedina | League One - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-05T03:53:20+00:00"
+      "title": "Fabio Ravezzani dice addio in anticipo a Telelombardia e spiega cosa è successo su youtube - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-05T13:19:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Al-Ittihad Club vs Al Taawoun Pronostico, Risultato Esatto e Schedina | Saudi Pro League - 懂球帝",
+      "title": "Quote SK Slovan Bratislava vs Shakhtar: 1X2 (4,75 / 4,02 / 1,61), Handicap Asiatico & Over/Under | Champions League - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-05T03:53:19+00:00"
+      "published": "2026-12-05T13:13:27+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "TBA - Lorenzo Musetti Video correlati: Live Tennis Aggiornamenti - eurosport.it",
-      "source": "eurosport.it",
-      "published": "2026-12-05T02:12:47+00:00"
+      "title": "Rei Sakamoto alle Next Gen ATP Finals 2026: la scheda della stagione - SuperTennis",
+      "source": "SuperTennis",
+      "published": "2026-12-05T13:20:03+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "L'Italia del tennis è forte, ma se è arrivata a quattro Davis consecutive è perché è più squadra di tutte le altre: intervista a Filippo Volandri - Rivista Undici",
-      "source": "Rivista Undici",
-      "published": "2026-12-05T01:49:25+00:00"
+      "title": "Next Gen ATP Finals: sorteggio dei gironi e calendario, tutto quello che c’è da sapere - TennisTalker Magazine",
+      "source": "TennisTalker Magazine",
+      "published": "2026-12-05T13:12:10+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Notizie Carlos Alcaraz - Jannik Sinner: Montecarlo Singolo maschile - - Tennis - www.eurosport.it",
-      "source": "www.eurosport.it",
-      "published": "2026-12-05T01:01:32+00:00"
+      "title": "Al via Tennis & Friends a Reggio Calabria, visite e screening gratuiti sul Lungomare - ANSA",
+      "source": "ANSA",
+      "published": "2026-12-05T13:12:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "RCC Padel Lega: Il circuito russo vuole fare scalpore nel 2027 con bonus XXL fino a 200.000 euro e auto di lusso – I giocatori approvano nonostante il contesto internazionale… - Padel Magazine",
+      "title": "Coppa Esagonale 2027 – AD/Vantage Padel La squadra di Andy Murray punta sulla continuità con Brea, Calvo, Di Nenno e Tello per difendere il titolo. - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-04T14:25:10+00:00"
+      "published": "2026-12-05T08:48:11+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Finali Cupra FIP: Guichard e Geens sfidano Alonso e González prima di uscire ai quarti di finale - Padel Magazine",
+      "title": "Paquito Navarro annuncia il suo ritiro dalla nazionale con una lettera alla madre: \"Non ho mai dimenticato da dove vengo\" - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-04T12:37:32+00:00"
+      "published": "2026-12-05T08:32:04+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Fernando Belasteguín e Lionel Messi riuniti per il giubileo di Carlos Tévez! - Padel Magazine",
+      "title": "Ale Galán riflette sul suo rapporto con Juan Lebrón: \"Non abbiamo ancora alcun rapporto, ed è un peccato.\" - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-04T09:58:44+00:00"
+      "published": "2026-12-05T08:20:42+00:00"
     }
   ],
   "sources_ok": 5,
