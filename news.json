@@ -1,118 +1,125 @@
 {
-  "updated_at": "2026-12-05T21:35:52.513992+00:00",
-  "local_date": "2026-12-05",
+  "updated_at": "2026-12-06T02:45:24.921853+00:00",
+  "local_date": "2026-12-06",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Napoli",
-      "away": "Lecce",
-      "time": "20:45",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 1,
-      "is_live": true,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Brentford",
-      "away": "Man City",
-      "time": "21:00",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 1,
-      "is_live": true,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Barça",
-      "away": "Celta",
-      "time": "21:00",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 2,
-      "away_score": 0,
-      "is_live": true,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "time": "13:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 3,
-      "away_score": 0,
+      "home": "Genoa",
+      "away": "Torino",
+      "time": "12:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Monza",
-      "away": "Como 1907",
-      "time": "15:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 2,
-      "away_score": 0,
-      "is_live": false,
-      "local_date": "2026-12-05"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "CD Nacional",
-      "away": "SL Benfica",
-      "time": "16:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 4,
-      "is_live": false,
-      "local_date": "2026-12-05"
+      "local_date": "2026-12-06"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Eredivisie",
-      "home": "Willem II",
-      "away": "Feyenoord",
-      "time": "16:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 0,
+      "home": "Ajax",
+      "away": "Utrecht",
+      "time": "14:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-05"
+      "local_date": "2026-12-06"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "time": "15:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-06"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Ligue 1",
+      "home": "Troyes",
+      "away": "Olympique Lyon",
+      "time": "15:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-06"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Bundesliga",
+      "home": "Schalke",
+      "away": "Dortmund",
+      "time": "15:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-06"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Athletic",
+      "away": "Real Madrid",
+      "time": "16:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-06"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Man United",
-      "away": "Coventry City",
-      "time": "17:35",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 3,
-      "away_score": 1,
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "time": "17:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-05"
+      "local_date": "2026-12-06"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Juventus",
+      "away": "Udinese",
+      "time": "18:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-06"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Serie A: il Milan cerca due colpi, intrigo Varela per le big - gazzettaGranata",
+      "source": "gazzettaGranata",
+      "published": "2026-12-05T21:30:30+00:00"
     },
     {
       "type": "news",
@@ -133,63 +140,56 @@
       "category": "CALCIOMERCATO",
       "title": "Frosinone-Inter, le pagelle: Akanji e Spence, che disastro. Pio Esposito il salvatore di Chivu. Alvini il vero Loco, Zerbin imprendibile - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-05T19:15:27+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Napoli, Esposito: trattativa complicata con Cagliari e Sassuolo - https://tuttonapolicalcio.it/",
-      "source": "https://tuttonapolicalcio.it/",
-      "published": "2026-12-05T18:36:20+00:00"
+      "published": "2026-12-05T19:18:10+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Promozione A. Botta e risposta nel derby tra Pontelungo e Albingaunia: la gara si accende nel finale - Tuttocampo",
+      "title": "Partite oggi, stasera e domani: guida alla Diretta TV - Calcio News 24",
+      "source": "Calcio News 24",
+      "published": "2026-12-05T23:13:08+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Partite di calcio di sabato 12 dicembre 2026 - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-05T22:31:44+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Partite di calcio di venerdì 11 dicembre 2026 - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-05T22:31:44+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Serie A. La classifica aggiornata dopo le gare di oggi, la Lazio puo' allungare a +5 - Tuttocampo",
       "source": "Tuttocampo",
-      "published": "2026-12-05T21:00:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Milan-Parma: dove vedere la partita in TV e in streaming - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-05T19:45:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Qualificazioni mondiali femminili. Italia vs Finlandia, le formazioni ufficiali - Tuttocampo",
-      "source": "Tuttocampo",
-      "published": "2026-12-05T19:45:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Serie A. Ancora pazza Inter, sotto di tre gol a Frosinone riesce a pareggiare al 91 - Tuttocampo",
-      "source": "Tuttocampo",
-      "published": "2026-12-05T19:38:00+00:00"
+      "published": "2026-12-05T22:17:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Andrea Gaudenzi: “Ai miei tempi meno tornei. Sinner? Preservano la sua salute” - TennisTalker Magazine",
-      "source": "TennisTalker Magazine",
-      "published": "2026-12-05T20:47:00+00:00"
+      "title": "Sinner con le stampelle, la prima foto di Jannik dopo l’operazione al ginocchio - Cremonaoggi",
+      "source": "Cremonaoggi",
+      "published": "2026-12-06T00:19:10+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Quanti soldi guadagnano i tennisti alle Next Gen ATP Finals? Il succulento montepremi - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-05T20:42:31+00:00"
+      "title": "ITF W35 Heraklion 4 Donne Doppio news - Tennis/ITF Donne - Doppio - Diretta",
+      "source": "Diretta",
+      "published": "2026-12-06T00:11:59+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Nessun titolo - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-05T20:42:31+00:00"
+      "title": "Tennis – Canottieri Casale Campione d’Italia in A1 Femminile - Monferrato Web TV",
+      "source": "Monferrato Web TV",
+      "published": "2026-12-05T23:01:05+00:00"
     },
     {
       "type": "news",
