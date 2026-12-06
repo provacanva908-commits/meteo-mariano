@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:45:24.921853+00:00",
+  "updated_at": "2026-12-06T10:58:28.349104+00:00",
   "local_date": "2026-12-06",
   "articles": [
     {
@@ -33,9 +33,9 @@
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Lazio",
-      "away": "Atalanta",
+      "competition": "Ligue 1",
+      "home": "Troyes",
+      "away": "Olympique Lyon",
       "time": "15:00",
       "status": "TIMED",
       "status_label": "In programma",
@@ -47,9 +47,9 @@
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Ligue 1",
-      "home": "Troyes",
-      "away": "Olympique Lyon",
+      "competition": "Serie A",
+      "home": "Lazio",
+      "away": "Atalanta",
       "time": "15:00",
       "status": "TIMED",
       "status_label": "In programma",
@@ -117,79 +117,93 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: il Milan cerca due colpi, intrigo Varela per le big - gazzettaGranata",
-      "source": "gazzettaGranata",
-      "published": "2026-12-05T21:30:30+00:00"
+      "title": "Calciomercato Milan, Fabio Pandolfi rinnova e resta nel progetto Futuro - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-06T10:32:45+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
       "title": "Calciomercato Serie A: il Milan cerca due colpi, intrigo Varela per le big - Toro News",
       "source": "Toro News",
-      "published": "2026-12-05T21:30:06+00:00"
+      "published": "2026-12-06T09:10:42+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Sarri: \"Gila era forte, ma non evoluto tatticamente. Fui io a oppormi alla sua cessione\" - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-05T20:30:53+00:00"
+      "title": "Napoli, Manna sonda il mercato: contatti per Barco e offerta per André - https://tuttonapolicalcio.it/",
+      "source": "https://tuttonapolicalcio.it/",
+      "published": "2026-12-06T07:36:07+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Frosinone-Inter, le pagelle: Akanji e Spence, che disastro. Pio Esposito il salvatore di Chivu. Alvini il vero Loco, Zerbin imprendibile - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-05T19:18:10+00:00"
+      "title": "Serie A, le formazioni ufficiali Genoa-Torino - SpazioCalcio.it",
+      "source": "SpazioCalcio.it",
+      "published": "2026-12-06T01:00:05+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Partite oggi, stasera e domani: guida alla Diretta TV - Calcio News 24",
-      "source": "Calcio News 24",
-      "published": "2026-12-05T23:13:08+00:00"
+      "title": "Champions League, gli arbitri di Napoli-Bruges e Roma-Sporting Lisbona - Sportmediaset",
+      "source": "Sportmediaset",
+      "published": "2026-12-06T10:05:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Partite di calcio di sabato 12 dicembre 2026 - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-05T22:31:44+00:00"
+      "title": "Furia De Laurentiis: rinfaccia a Manna l’ingaggio di Allegri e chiede le dimissioni del tecnico - la Repubblica",
+      "source": "la Repubblica",
+      "published": "2026-12-06T08:53:55+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Partite di calcio di venerdì 11 dicembre 2026 - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-05T22:31:44+00:00"
+      "title": "Dove vedere tutte le partite dell'Inter in Serie A, Champions League e Coppa Italia in tv e in streaming: programmazione e costi degli abbonamenti - Goal.com",
+      "source": "Goal.com",
+      "published": "2026-12-06T08:06:04+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Serie A. La classifica aggiornata dopo le gare di oggi, la Lazio puo' allungare a +5 - Tuttocampo",
-      "source": "Tuttocampo",
-      "published": "2026-12-05T22:17:00+00:00"
+      "title": "Dove vedere tutte le partite del Frosinone in Serie A e Coppa Italia in tv e in streaming: programmazione e costi degli abbonamenti - Goal.com",
+      "source": "Goal.com",
+      "published": "2026-12-06T08:06:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner con le stampelle, la prima foto di Jannik dopo l’operazione al ginocchio - Cremonaoggi",
-      "source": "Cremonaoggi",
-      "published": "2026-12-06T00:19:10+00:00"
+      "title": "Jan Kumstat alle Next Gen ATP Finals 2026: la scheda della stagione - SuperTennis",
+      "source": "SuperTennis",
+      "published": "2026-12-06T10:56:43+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "ITF W35 Heraklion 4 Donne Doppio news - Tennis/ITF Donne - Doppio - Diretta",
-      "source": "Diretta",
-      "published": "2026-12-06T00:11:59+00:00"
+      "title": "Serie A1: la Canottieri Casale vince lo scudetto femminile - Il Tennis Italiano",
+      "source": "Il Tennis Italiano",
+      "published": "2026-12-06T10:46:01+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis – Canottieri Casale Campione d’Italia in A1 Femminile - Monferrato Web TV",
-      "source": "Monferrato Web TV",
-      "published": "2026-12-05T23:01:05+00:00"
+      "title": "VIDEONOTIZIA – Samuele Pieri, campione mugellano, racconta il suo tennis - Il Filo",
+      "source": "Il Filo",
+      "published": "2026-12-06T10:45:38+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "RCC Padel Lega: Lebrón/Augsburger vincono il titolo e intascano 150.000 euro, il premio in denaro più alto mai assegnato nella storia del padel - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-06T08:32:50+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Padel Premi Quest 2026: l'elenco completo dei 22 premi, da Thomas Leygue ad Agustín Tapia - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-06T07:18:00+00:00"
     },
     {
       "type": "news",
@@ -197,20 +211,6 @@
       "title": "Galan gela i tifosi: \"Con Lebron non c'è più alcun rapporto. Siamo colleghi, rivali e nient'altro\" - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-05T16:02:32+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Finali CUPRA FIP – Gli argentini Mouriño/Sánchez Blasco superano il TS2 González/Alonso e si assicurano una finale a Tarragona - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-05T15:42:36+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Coppa Esagonale 2027 – AD/Vantage Padel La squadra di Andy Murray punta sulla continuità con Brea, Calvo, Di Nenno e Tello per difendere il titolo. - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-05T08:48:11+00:00"
     }
   ],
   "sources_ok": 5,
