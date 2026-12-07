@@ -1,132 +1,216 @@
 {
-  "updated_at": "2026-12-07T09:57:09.309766+00:00",
-  "local_date": "2026-12-07",
+  "updated_at": "2026-12-07T23:44:25.702686+00:00",
+  "local_date": "2026-12-08",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Venezia FC",
-      "away": "Sassuolo",
-      "time": "18:30",
+      "competition": "UEFA Champions League",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "time": "18:45",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-07"
+      "local_date": "2026-12-08"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "time": "20:45",
+      "competition": "UEFA Champions League",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "time": "18:45",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-07"
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Barça",
+      "away": "Man City",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "PAE AEK",
+      "away": "Galatasaray",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Bayern",
+      "away": "Slavia Praha",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Man United",
+      "away": "RB Leipzig",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-08"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Inter, blitz per Varela: le cifre e l'acquisto posticipato per convincere il Monza - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-07T07:45:37+00:00"
+      "title": "Calciomercato Serie D, le trattative di lunedì 7 dicembre - Serie D 24",
+      "source": "Serie D 24",
+      "published": "2026-12-07T22:10:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Roma, Hermoso verso il rinnovo: pronto un biennale. D'Amico lavora ad altri 3 dossier - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-07T07:38:22+00:00"
+      "title": "Salernitana, cessione a un euro: Piccoli vicino, clausole da milioni per Iervolino - Il Corriere del Pallone",
+      "source": "Il Corriere del Pallone",
+      "published": "2026-12-07T19:45:07+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Napoli, pressing anche su André: il punto sulla trattativa. Spunta l’idea Barco - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-07T06:07:23+00:00"
+      "title": "Calciomercato Napoli, Noa Lang e il nodo degli esterni - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-07T19:05:23+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Milan-Parma pronostico e quote: altri '3 punti' per Amorim? - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-07T02:19:53+00:00"
+      "title": "Calciomercato Serie A: la Roma punta Nusa, ma lui smentisce - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-07T19:02:28+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Fiorentina-Cagliari pronostico, quote e statistiche 14ª giornata Serie A 2026/27 - Oddschecker",
-      "source": "Oddschecker",
-      "published": "2026-12-07T09:49:39+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Quattro squadre in tre punti - Il Post",
-      "source": "Il Post",
-      "published": "2026-12-07T09:37:47+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Juve, il segnale che serviva - Corriere dello Sport",
-      "source": "Corriere dello Sport",
-      "published": "2026-12-07T09:17:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Napoli, arriva un Bruges in crisi ma è una brutta notizia: Allegri farà la fine di Ancelotti - Virgilio",
+      "title": "Benevento Padova: come e quando vederla in tv o streaming su Dazn o Sky - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-07T08:19:00+00:00"
+      "published": "2026-12-07T23:30:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Alps Hockey League, l'Asiago supera il Merano per 5 a 2 e si guadagna il 1° posto in classifica - Italia Hockey",
+      "source": "Italia Hockey",
+      "published": "2026-12-07T23:03:45+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Inter, quanto perdi senza ottavi? Le cifre e i ricavi dalla Champions - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-12-07T23:01:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Napoli-Bruges: dove vederla in diretta tv e streaming, probabili formazioni - la Repubblica",
+      "source": "la Repubblica",
+      "published": "2026-12-07T23:01:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Classifica Atp: Zverev numero uno, Sinner e Alcaraz inseguono. Anche Cobolli in Top 10 - Corriere dello Sport",
-      "source": "Corriere dello Sport",
-      "published": "2026-12-07T09:50:01+00:00"
+      "title": "Tennis, lo storico scudetto. Mauro Iguera: “Che favola ci siamo regalati e ora le donne in A1” - la Repubblica",
+      "source": "la Repubblica",
+      "published": "2026-12-07T22:41:42+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Fonseca, il fisico preoccupa: salta l’esibizione con Alcaraz - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-07T09:48:08+00:00"
+      "title": "Sinner, la grande paura: gli infortuni hanno fatto strage nel ranking ATP. Da Draper a Rune, i big che sono sprofondati - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-07T22:35:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis: ranking Wta, Paolini 35/a e Cocciaretto 71/a, Rybakina resta leader - Sportmediaset",
-      "source": "Sportmediaset",
-      "published": "2026-12-07T09:42:46+00:00"
+      "title": "Cirstea ci ripensa: niente ritiro... per ora - Guerin Sportivo",
+      "source": "Guerin Sportivo",
+      "published": "2026-12-07T22:09:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "RCC Padel Campionato in Russia: 150.000 euro, Porsche e domande scomode - padel-magazine.it",
+      "title": "Dylan Guichard, 70° al mondo: sulla strada per uno storico ingresso nella top 50 del padel francese? - padel-magazine.it",
       "source": "padel-magazine.it",
-      "published": "2026-12-07T09:40:54+00:00"
+      "published": "2026-12-07T20:53:24+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Velasco/Eugenio contrastano Caldera/Goenaga e vincono le finali CUPRA FIP - Padel Magazine",
+      "title": "Paquito Navarro dice addio alla Spagna con una lettera commovente (VIDEO) - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-06T13:05:24+00:00"
+      "published": "2026-12-07T16:58:07+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "P2000 4PADEL Orléans-Fleury: Denecheau / Sirgant ribaltano il TS2, Bognard / Mansart vincono agevolmente e accedono alla finale - Padel Magazine",
+      "title": "Miami Premier Padel P1 2027: Wild card per accelerare lo sviluppo del padel americano - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-06T10:41:59+00:00"
+      "published": "2026-12-07T16:16:23+00:00"
     }
   ],
   "sources_ok": 5,
