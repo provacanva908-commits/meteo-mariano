@@ -1,89 +1,33 @@
 {
-  "updated_at": "2026-12-08T08:40:29.017143+00:00",
+  "updated_at": "2026-12-08T20:54:58.310011+00:00",
   "local_date": "2026-12-08",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "UEFA Champions League",
-      "home": "Villarreal",
-      "away": "Sabah FK",
-      "time": "18:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-08"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Viking",
-      "away": "Feyenoord",
-      "time": "18:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-08"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Barça",
-      "away": "Man City",
+      "home": "Aston Villa",
+      "away": "PSG",
       "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 0,
+      "is_live": true,
       "local_date": "2026-12-08"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "UEFA Champions League",
-      "home": "PAE AEK",
-      "away": "Galatasaray",
+      "home": "Napoli",
+      "away": "Club Brugge",
       "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-08"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Bayern",
-      "away": "Slavia Praha",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-08"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Roma",
-      "away": "Sporting CP",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 1,
+      "is_live": true,
       "local_date": "2026-12-08"
     },
     {
@@ -93,124 +37,180 @@
       "home": "Man United",
       "away": "RB Leipzig",
       "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 0,
+      "is_live": true,
       "local_date": "2026-12-08"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "UEFA Champions League",
-      "home": "Aston Villa",
-      "away": "PSG",
+      "home": "PAE AEK",
+      "away": "Galatasaray",
       "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 1,
+      "is_live": true,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Bayern",
+      "away": "Slavia Praha",
+      "time": "21:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 3,
+      "is_live": true,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "time": "21:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 0,
+      "away_score": 0,
+      "is_live": true,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Barça",
+      "away": "Man City",
+      "time": "21:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 0,
+      "is_live": true,
+      "local_date": "2026-12-08"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "time": "18:45",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 3,
+      "away_score": 2,
       "is_live": false,
       "local_date": "2026-12-08"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Desenzano: News in tempo reale, Rosa e Calciomercato - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-08T06:36:55+00:00"
+      "title": "Calciomercato Serie A, Esposito-D'Aversa è rottura: il Torino ci ha visto giusto? - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-08T19:06:59+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Ismajli torna prima del previsto: il Torino pensa al rinnovo - Tu Futbolero",
+      "title": "Calciomercato Roma, dall'Inghilterra: concorrenza di Milan e Juventus per Udogie, intermediari in contatto con club inglesi - LaRoma24",
+      "source": "LaRoma24",
+      "published": "2026-12-08T15:31:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "André, trattativa avanzata con il Napoli: 15 milioni sul tavolo - Tu Futbolero",
       "source": "Tu Futbolero",
-      "published": "2026-12-08T05:47:38+00:00"
+      "published": "2026-12-08T15:12:13+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 7 dicembre - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-08T00:00:04+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Salernitana, cessione a un euro: Piccoli vicino, clausole da milioni per Iervolino - Il Corriere del Pallone",
-      "source": "Il Corriere del Pallone",
-      "published": "2026-12-07T19:45:07+00:00"
+      "title": "Calciomercato Milan, Estupiñán nel mirino del Manchester United: può lasciare i rossoneri a gennaio - Pianeta Milan",
+      "source": "Pianeta Milan",
+      "published": "2026-12-08T15:10:04+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Uefa, nuovo schiaffo a Infantino e Trump: l'arbitro somalo escluso ai Mondiali primo straniero a dirigere nelle coppe europee - Virgilio",
+      "title": "Champions League: Napoli-Bruges 1-1 DIRETTA GOL e FOTO - ANSA",
+      "source": "ANSA",
+      "published": "2026-12-08T20:39:18+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Napoli, i tifosi hanno già esonerato Allegri: bordate di fischi. Hojlund, gol e polemica: il gesto contro Max - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-08T08:03:00+00:00"
+      "published": "2026-12-08T20:27:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Champions, i cinque giorni di Allegri per ribaltare un verdetto già scritto iniziano oggi col Bruges - Sportmediaset",
-      "source": "Sportmediaset",
-      "published": "2026-12-08T07:48:00+00:00"
+      "title": "Fabregas prima di Betis-como: \"Sapevo la stagione sarebbe stata diversa, sono io a dover fare di più\" - Tuttosport",
+      "source": "Tuttosport",
+      "published": "2026-12-08T20:05:53+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Betis-Como pronostico, quote e statistiche 6ª giornata Champions League 2026/27 - Oddschecker",
-      "source": "Oddschecker",
-      "published": "2026-12-08T07:04:49+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Sport oggi in tv, la programmazione di martedì 8 dicembre: Champions League, volley e pallanuoto - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-08T06:55:00+00:00"
+      "title": "Fabregas a difesa del suo Como: \"È l'allenatore che deve fare meglio\" - Corriere dello Sport",
+      "source": "Corriere dello Sport",
+      "published": "2026-12-08T19:46:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Il Tennis Club Santa Margherita Ligure passa alla storia: conquistato il primo scudetto - Radio Babboleo",
-      "source": "Radio Babboleo",
-      "published": "2026-12-08T08:35:16+00:00"
+      "title": "Entry list Australian Open 2027: Flavio Cobolli e Lorenzo Musetti guidano i 6 azzurri presenti - TennisTalker Magazine",
+      "source": "TennisTalker Magazine",
+      "published": "2026-12-08T20:45:44+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Top 100, i 10 migliori Under 23 in chiave ranking: Spagna sugli scudi - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-08T08:32:38+00:00"
+      "title": "Sinner, «Non vedo l'ora di tornare a giocare» - Giornale di Sicilia",
+      "source": "Giornale di Sicilia",
+      "published": "2026-12-08T20:19:32+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Xiaomi Watch 6, cassa in titanio da 46 mm e modalità tennis - HDblog.it",
-      "source": "HDblog.it",
-      "published": "2026-12-08T08:25:00+00:00"
+      "title": "Sinner e l'incoraggiamento dopo l'operazione al ginocchio: «Non vedo l'ora di tornare: forza!» - Open",
+      "source": "Open",
+      "published": "2026-12-08T20:10:54+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Classifica FIP: Paula Josemaría torna al 3° posto nel mondo, Coki Nieto esce dalla top 20 - padel-magazine.it",
+      "title": "Calendario FIP 2027: svelate le prime date in Francia, da Caen a Lione via Brest - padel-magazine.it",
       "source": "padel-magazine.it",
-      "published": "2026-12-08T08:13:52+00:00"
+      "published": "2026-12-08T17:30:19+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Premier Padel Finali 2026: dove guardare le partite in diretta? Programma, orari, trasmissione - Padel Magazine",
+      "title": "Classifica FIP: grandi progressi per Guichard, Guy de Chamisso e Mansart al termine della stagione 2026 - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-08T07:52:55+00:00"
+      "published": "2026-12-08T15:14:38+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "A Capdenac-Gare, il padel si gioca in modo cooperativo: un complesso finanziato senza banche né sussidi pubblici, una scommessa vincente di Up To You. - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-08T07:42:33+00:00"
+      "title": "Acquistare un club già esistente anziché costruirne uno: la prossima battaglia economica per il padel? - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-08T12:45:00+00:00"
     }
   ],
   "sources_ok": 5,
