@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:44:25.702686+00:00",
+  "updated_at": "2026-12-08T08:40:29.017143+00:00",
   "local_date": "2026-12-08",
   "articles": [
     {
@@ -23,20 +23,6 @@
       "home": "Viking",
       "away": "Feyenoord",
       "time": "18:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-08"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Roma",
-      "away": "Sporting CP",
-      "time": "21:00",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
@@ -90,8 +76,8 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "UEFA Champions League",
-      "home": "Napoli",
-      "away": "Club Brugge",
+      "home": "Roma",
+      "away": "Sporting CP",
       "time": "21:00",
       "status": "TIMED",
       "status_label": "In programma",
@@ -115,11 +101,39 @@
       "local_date": "2026-12-08"
     },
     {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "UEFA Champions League",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-08"
+    },
+    {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie D, le trattative di lunedì 7 dicembre - Serie D 24",
-      "source": "Serie D 24",
-      "published": "2026-12-07T22:10:00+00:00"
+      "title": "Desenzano: News in tempo reale, Rosa e Calciomercato - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-08T06:36:55+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Ismajli torna prima del previsto: il Torino pensa al rinnovo - Tu Futbolero",
+      "source": "Tu Futbolero",
+      "published": "2026-12-08T05:47:38+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 7 dicembre - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-08T00:00:04+00:00"
     },
     {
       "type": "news",
@@ -130,87 +144,73 @@
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, Noa Lang e il nodo degli esterni - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-07T19:05:23+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: la Roma punta Nusa, ma lui smentisce - Toro News",
-      "source": "Toro News",
-      "published": "2026-12-07T19:02:28+00:00"
-    },
-    {
-      "type": "news",
       "category": "CALCIO",
-      "title": "Benevento Padova: come e quando vederla in tv o streaming su Dazn o Sky - Virgilio",
+      "title": "Uefa, nuovo schiaffo a Infantino e Trump: l'arbitro somalo escluso ai Mondiali primo straniero a dirigere nelle coppe europee - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-07T23:30:00+00:00"
+      "published": "2026-12-08T08:03:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Alps Hockey League, l'Asiago supera il Merano per 5 a 2 e si guadagna il 1° posto in classifica - Italia Hockey",
-      "source": "Italia Hockey",
-      "published": "2026-12-07T23:03:45+00:00"
+      "title": "Champions, i cinque giorni di Allegri per ribaltare un verdetto già scritto iniziano oggi col Bruges - Sportmediaset",
+      "source": "Sportmediaset",
+      "published": "2026-12-08T07:48:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Inter, quanto perdi senza ottavi? Le cifre e i ricavi dalla Champions - La Gazzetta dello Sport",
-      "source": "La Gazzetta dello Sport",
-      "published": "2026-12-07T23:01:00+00:00"
+      "title": "Betis-Como pronostico, quote e statistiche 6ª giornata Champions League 2026/27 - Oddschecker",
+      "source": "Oddschecker",
+      "published": "2026-12-08T07:04:49+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Napoli-Bruges: dove vederla in diretta tv e streaming, probabili formazioni - la Repubblica",
-      "source": "la Repubblica",
-      "published": "2026-12-07T23:01:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Tennis, lo storico scudetto. Mauro Iguera: “Che favola ci siamo regalati e ora le donne in A1” - la Repubblica",
-      "source": "la Repubblica",
-      "published": "2026-12-07T22:41:42+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Sinner, la grande paura: gli infortuni hanno fatto strage nel ranking ATP. Da Draper a Rune, i big che sono sprofondati - Virgilio",
+      "title": "Sport oggi in tv, la programmazione di martedì 8 dicembre: Champions League, volley e pallanuoto - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-07T22:35:00+00:00"
+      "published": "2026-12-08T06:55:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Cirstea ci ripensa: niente ritiro... per ora - Guerin Sportivo",
-      "source": "Guerin Sportivo",
-      "published": "2026-12-07T22:09:00+00:00"
+      "title": "Il Tennis Club Santa Margherita Ligure passa alla storia: conquistato il primo scudetto - Radio Babboleo",
+      "source": "Radio Babboleo",
+      "published": "2026-12-08T08:35:16+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Top 100, i 10 migliori Under 23 in chiave ranking: Spagna sugli scudi - Il Tennis Italiano",
+      "source": "Il Tennis Italiano",
+      "published": "2026-12-08T08:32:38+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Xiaomi Watch 6, cassa in titanio da 46 mm e modalità tennis - HDblog.it",
+      "source": "HDblog.it",
+      "published": "2026-12-08T08:25:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Dylan Guichard, 70° al mondo: sulla strada per uno storico ingresso nella top 50 del padel francese? - padel-magazine.it",
+      "title": "Classifica FIP: Paula Josemaría torna al 3° posto nel mondo, Coki Nieto esce dalla top 20 - padel-magazine.it",
       "source": "padel-magazine.it",
-      "published": "2026-12-07T20:53:24+00:00"
+      "published": "2026-12-08T08:13:52+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Paquito Navarro dice addio alla Spagna con una lettera commovente (VIDEO) - Padel Magazine",
+      "title": "Premier Padel Finali 2026: dove guardare le partite in diretta? Programma, orari, trasmissione - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-07T16:58:07+00:00"
+      "published": "2026-12-08T07:52:55+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Miami Premier Padel P1 2027: Wild card per accelerare lo sviluppo del padel americano - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-07T16:16:23+00:00"
+      "title": "A Capdenac-Gare, il padel si gioca in modo cooperativo: un complesso finanziato senza banche né sussidi pubblici, una scommessa vincente di Up To You. - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-08T07:42:33+00:00"
     }
   ],
   "sources_ok": 5,
