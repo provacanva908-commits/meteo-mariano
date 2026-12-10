@@ -1,216 +1,104 @@
 {
-  "updated_at": "2026-12-09T19:18:32.664227+00:00",
-  "local_date": "2026-12-09",
+  "updated_at": "2026-12-10T08:24:53.568800+00:00",
+  "local_date": "2026-12-10",
   "articles": [
     {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Sl. Bratislava",
-      "away": "Shaktar",
-      "time": "18:45",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 3,
-      "is_live": true,
-      "local_date": "2026-12-09"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Real Betis",
-      "away": "Como 1907",
-      "time": "18:45",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 0,
-      "is_live": true,
-      "local_date": "2026-12-09"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Liverpool",
-      "away": "Porto",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-09"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "LASK",
-      "away": "Fenerbahçe",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-09"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Dortmund",
-      "away": "Inter",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-09"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "Stuttgart",
-      "away": "Lille",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-09"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "PSV",
-      "away": "Atleti",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-09"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "UEFA Champions League",
-      "home": "RC Lens",
-      "away": "Bodø/Glimt",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-09"
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "TRIBUNA.COM * SERIE A: «CALCIOMERCATO, IL BARCELLONA CAMBIA IDEA SU ALEJANDRO BALDÉ? NOVITÀ IMPORTANTI SULLO STATO IN ROSA DEL TERZINO SINISTRO - agenzia giornalistica opinione",
+      "source": "agenzia giornalistica opinione",
+      "published": "2026-12-10T07:35:13+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Bologna - Dalla Spagna: interesse per un giovane del Real Madrid, concorrenza in Serie A e Premier - 1000 Cuori Rossoblu",
-      "source": "1000 Cuori Rossoblu",
-      "published": "2026-12-09T19:04:18+00:00"
+      "title": "Napoli, André è il colpo per il futuro? L’interesse del Brasile e la trattativa - tuttonapolicalcio.it",
+      "source": "tuttonapolicalcio.it",
+      "published": "2026-12-10T07:21:03+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Torino, Vlasic rinnova fino al 2028: il club esercita l'opzione - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-09T18:19:06+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Rinnovo importante in casa Lecce: Danilo Veiga ha firmato fino al 2029 - TUTTOmercatoWEB",
+      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 9 dicembre - TUTTOmercatoWEB",
       "source": "TUTTOmercatoWEB",
-      "published": "2026-12-09T18:15:00+00:00"
+      "published": "2026-12-10T00:00:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Mercato Juventus condizionato dal nodo delle liste Uefa e Serie A? Cosa rischia di succedere a gennaio: i possibili scenari - Juventus News 24",
-      "source": "Juventus News 24",
-      "published": "2026-12-09T17:40:00+00:00"
+      "title": "Calciomercato gennaio 2027, le trattative calde: André al Napoli, Varela all'Inter, Yildiz e il Milan a caccia di un bomber - StadioSport.it",
+      "source": "StadioSport.it",
+      "published": "2026-12-09T23:45:22+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "PSV - A. Madrid (0-0) Champions League 2026 - la Repubblica",
-      "source": "la Repubblica",
-      "published": "2026-12-09T19:01:36+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Dortmund-Inter, le formazioni ufficiali: Bisseck c'è, Thuram con Lautaro - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-09T19:01:29+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "I tifosi del Betis lanciano peluche all’intervallo con il Como: ecco perché - la Repubblica",
-      "source": "la Repubblica",
-      "published": "2026-12-09T18:58:06+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Dortmund-Inter, ufficiali: c'è Thuram con Lautaro, in difesa Bisseck-Pavard-Akanji - Eurosport.it",
+      "title": "Borussia Dortmund-Inter 2-1, 5 verità: lucidità smarrita, Chivu sbaglia approccio - Eurosport.it",
       "source": "Eurosport.it",
-      "published": "2026-12-09T18:49:35+00:00"
+      "published": "2026-12-10T08:20:56+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Chivu analizza la sconfitta dell’Inter: le parole dopo la partita di Champions League - SpazioCalcio.it",
+      "source": "SpazioCalcio.it",
+      "published": "2026-12-10T08:02:06+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Inter Milano vs Arsenal WFC Pronostico, Risultato Esatto e Schedina | Champions League femminile - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-10T07:56:29+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Il calcio in TV oggi, giovedì 10 dicembre: in Europa tocca a Juve, Milan e Atalanta. Dove vedere i match in diretta - Libero",
+      "source": "Libero",
+      "published": "2026-12-10T07:22:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Poca affluenza alle Next Gen ATP Finals, Becker si interroga: \"Forse non è stato scelto il luogo adatto?\" - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-09T18:43:32+00:00"
+      "title": "Next Gen Atp Finals a Reggio Calabria: PalaCalafiorese semideserto, arriva la \"bocciatura\" di Becker - Informa Calabria",
+      "source": "Informa Calabria",
+      "published": "2026-12-10T08:11:29+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Next Gen ATP Finals: rimpianto Basile, manca 8 match point e cede a Kouamé - SuperTennis",
+      "title": "ATP Brisbane 2027, Matteo Arnaldi presente in un torneo di alto livello. Alexander Zverev, il riferimento - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-10T08:05:07+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Gorietti a SuperTennis: \"Basile può giocare a questi livelli\" - SuperTennis",
       "source": "SuperTennis",
-      "published": "2026-12-09T18:38:22+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "NextGen ATP Finals, Kouame: \"Il rovescio di Basile? Da 10! Sui match point non ho pensato alla sconfitta\" - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-09T18:28:53+00:00"
+      "published": "2026-12-10T08:03:19+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Martina Calvo e Claudia Fernández prolungano la loro avventura nel 2027: stabilità in mezzo al caos - Padel Magazine",
+      "title": "HEAD Speed ​​2027: Potenza sotto controllo - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-09T13:39:48+00:00"
+      "published": "2026-12-10T07:22:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "USA Padel e Miami Premier Padel P1 annunciano la partnership per la terza edizione del torneo - Mr Padel Paddle",
-      "source": "Mr Padel Paddle",
-      "published": "2026-12-09T12:17:13+00:00"
+      "title": "Lebrón e Galán: verso lo scontro finale alle Finali di Barcellona 2026? - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-10T07:01:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Triay / Josemaría, González / Ustero: il terremoto è confermato nel padel femminile - Padel Magazine",
+      "title": "Tre sconfitte, nessun set vinto: riusciranno Navarro e Di Nenno a ribaltare finalmente il risultato contro Coello e Tapia? - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-09T12:05:45+00:00"
+      "published": "2026-12-09T23:01:44+00:00"
     }
   ],
   "sources_ok": 5,
