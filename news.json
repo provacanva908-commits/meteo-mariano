@@ -1,104 +1,118 @@
 {
-  "updated_at": "2026-12-10T08:24:53.568800+00:00",
-  "local_date": "2026-12-10",
+  "updated_at": "2026-12-11T01:52:34.596149+00:00",
+  "local_date": "2026-12-11",
   "articles": [
     {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «CALCIOMERCATO, IL BARCELLONA CAMBIA IDEA SU ALEJANDRO BALDÉ? NOVITÀ IMPORTANTI SULLO STATO IN ROSA DEL TERZINO SINISTRO - agenzia giornalistica opinione",
-      "source": "agenzia giornalistica opinione",
-      "published": "2026-12-10T07:35:13+00:00"
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "time": "20:45",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-11"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Napoli, André è il colpo per il futuro? L’interesse del Brasile e la trattativa - tuttonapolicalcio.it",
-      "source": "tuttonapolicalcio.it",
-      "published": "2026-12-10T07:21:03+00:00"
+      "title": "Calciomercato Roma, torna a bussare il fair play finanziario: in quota è aria di addio per Koné - Agipronews",
+      "source": "Agipronews",
+      "published": "2026-12-11T00:47:53+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 9 dicembre - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-10T00:00:00+00:00"
+      "title": "Napoli, assalto a Barco in prestito dal Chelsea: \"Promesso minutaggio regolare in Serie A\" - AreaNapoli",
+      "source": "AreaNapoli",
+      "published": "2026-12-10T22:02:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato gennaio 2027, le trattative calde: André al Napoli, Varela all'Inter, Yildiz e il Milan a caccia di un bomber - StadioSport.it",
-      "source": "StadioSport.it",
-      "published": "2026-12-09T23:45:22+00:00"
+      "title": "Calciomercato Milan, Tresoldi nel mirino: il talento italo-tedesco che sogna l'Italia e tifa rossonero - Pianeta Milan",
+      "source": "Pianeta Milan",
+      "published": "2026-12-10T20:00:43+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Serie A gli slot extracomunitari per gennaio | Roma e Napoli a quota due Inter senza posti - Zazoom Social News",
+      "source": "Zazoom Social News",
+      "published": "2026-12-10T19:35:33+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Borussia Dortmund-Inter 2-1, 5 verità: lucidità smarrita, Chivu sbaglia approccio - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-12-10T08:20:56+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Chivu analizza la sconfitta dell’Inter: le parole dopo la partita di Champions League - SpazioCalcio.it",
-      "source": "SpazioCalcio.it",
-      "published": "2026-12-10T08:02:06+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Inter Milano vs Arsenal WFC Pronostico, Risultato Esatto e Schedina | Champions League femminile - 懂球帝",
+      "title": "San José vs Cartaginés in diretta streaming: dove vederla gratis in HD (Campionato costaricano) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-10T07:56:29+00:00"
+      "published": "2026-12-11T01:39:12+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Il calcio in TV oggi, giovedì 10 dicembre: in Europa tocca a Juve, Milan e Atalanta. Dove vedere i match in diretta - Libero",
-      "source": "Libero",
-      "published": "2026-12-10T07:22:00+00:00"
+      "title": "Universidad de Chile vs Coquimbo Unido (3-0): a segno Eduardo Vargas, Igor Lichnovsky e altri - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-11T01:09:08+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Flick richiama Pedri: «Ogni giocatore deve essere onesto» sull'infortunio agli adduttori - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-11T00:48:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "UEFA Conference League 2026/27: prossime partite, orari, classifica e diretta streaming | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-11T00:45:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Next Gen Atp Finals a Reggio Calabria: PalaCalafiorese semideserto, arriva la \"bocciatura\" di Becker - Informa Calabria",
-      "source": "Informa Calabria",
-      "published": "2026-12-10T08:11:29+00:00"
+      "title": "NextGen ATP Finals, Cinà: \"Schwärzler ha servito bene, difficile ribaltare lo scambio. Il match con Landaluce? Proverò a fare il mio tennis\" - Ubitennis",
+      "source": "Ubitennis",
+      "published": "2026-12-11T00:11:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "ATP Brisbane 2027, Matteo Arnaldi presente in un torneo di alto livello. Alexander Zverev, il riferimento - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-10T08:05:07+00:00"
+      "title": "Beach Tennis World Cup, pro e junior: Italia ai quarti - FITP",
+      "source": "FITP",
+      "published": "2026-12-10T23:24:02+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Gorietti a SuperTennis: \"Basile può giocare a questi livelli\" - SuperTennis",
-      "source": "SuperTennis",
-      "published": "2026-12-10T08:03:19+00:00"
+      "title": "Next Gen ATP Finals, chi vince? C’è una possibile sorpresa - Ubitennis",
+      "source": "Ubitennis",
+      "published": "2026-12-10T23:14:19+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "HEAD Speed ​​2027: Potenza sotto controllo - Padel Magazine",
+      "title": "Incubo a Barcellona: Gemma Triay gravemente ferita durante la partita d'addio di Alejandra Salazar - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-10T07:22:00+00:00"
+      "published": "2026-12-10T17:56:32+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Lebrón e Galán: verso lo scontro finale alle Finali di Barcellona 2026? - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-10T07:01:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Tre sconfitte, nessun set vinto: riusciranno Navarro e Di Nenno a ribaltare finalmente il risultato contro Coello e Tapia? - Padel Magazine",
+      "title": "Premier Padel Finale – Stupaczuk e Sanz superano agevolmente Guerrero/Yanguas e guardano già al 2027 - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-09T23:01:44+00:00"
+      "published": "2026-12-10T17:44:02+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Premier Padel Finale – Riunione Triay/Salazar nel cuore della prima giornata a Barcellona - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-10T08:54:23+00:00"
     }
   ],
   "sources_ok": 5,
