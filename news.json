@@ -1,118 +1,216 @@
 {
-  "updated_at": "2026-12-11T17:41:51.831990+00:00",
-  "local_date": "2026-12-11",
+  "updated_at": "2026-12-12T08:57:15.539070+00:00",
+  "local_date": "2026-12-12",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Udinese",
-      "away": "Frosinone",
+      "home": "Cagliari",
+      "away": "Venezia FC",
+      "time": "15:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-12"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Bundesliga",
+      "home": "Dortmund",
+      "away": "Augsburg",
+      "time": "15:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-12"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "time": "16:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-12"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Ligue 1",
+      "home": "PSG",
+      "away": "Paris FC",
+      "time": "17:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-12"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "time": "18:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-12"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Man City",
+      "away": "Chelsea",
+      "time": "18:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-12"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Málaga",
+      "away": "Barça",
+      "time": "18:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-12"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Como 1907",
+      "away": "Bologna",
       "time": "20:45",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-11"
+      "local_date": "2026-12-12"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, occhi su Lamine Sidibé: sfida a due club di Serie A - Calcio Napoli 1926",
-      "source": "Calcio Napoli 1926",
-      "published": "2026-12-11T17:15:44+00:00"
+      "title": "Calciomercato Juve, priorità assoluta terzino: da Balde a Tagliafico, i nomi sulla lista di Carnevali - Tuttosport",
+      "source": "Tuttosport",
+      "published": "2026-12-12T08:49:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "André Luiz, minacce al giocatore e trattativa Napoli a rischio - Viola News",
-      "source": "Viola News",
-      "published": "2026-12-11T16:12:48+00:00"
+      "title": "Calciomercato, Juventus, Inter, Como e Fiorentina puntano Alisson Santana e Marlon Gomes: lo Shakhtar chiede 100 milioni - - Web Lombardia",
+      "source": "- Web Lombardia",
+      "published": "2026-12-12T08:45:18+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie B, l’Avellino sogna il colpo Allan: trattativa per l’ex Napoli - Ilovepalermocalcio.com",
-      "source": "Ilovepalermocalcio.com",
-      "published": "2026-12-11T15:54:44+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Milan, Samu Aghehowa e Tresoldi: costi e scenari di mercato - CalcioStyle",
-      "source": "CalcioStyle",
-      "published": "2026-12-11T15:53:47+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Arminia Bielefeld vs 1. FC Kaiserslautern in diretta streaming - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-11T17:11:11+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Malagò in salita, i Dilettanti puntano su Galliani! Lunedì il voto decisivo - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-12-11T17:02:22+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "First Vienna FC vs Rapid Wien II in diretta streaming: dove vederla gratis in HD (2. Liga (Austria)) | All Football - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-11T17:02:05+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Wisła Płock vs Raków Częstochowa in diretta streaming: dove vederla gratis in HD (Ekstraklasa) | All Football - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-11T17:00:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Alcaraz prepara l’assalto al 2027: cinque mosse per dominare il tennis. E senza Sinner... - La Gazzetta dello Sport",
-      "source": "La Gazzetta dello Sport",
-      "published": "2026-12-11T17:35:56+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Da Basile a Kouamé, piccoli campioni, grandi dichiarazioni: ambizione o presunzione? - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-11T17:26:08+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "“Sinner e Alcaraz come i Big3”, Ferrer esalta Jannik e Carlos e fa marcia indietro dopo le polemica in Davis - Virgilio",
+      "title": "Difesa Inter, riflessioni e mercato di gennaio: piace Lautaro Di Lollo del Boca Juniors - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-11T17:24:00+00:00"
+      "published": "2026-12-12T08:27:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Debutto in A, rinnovo, e fascia da capitano nella sua Frosinone: il sogno di Bracaglia continua - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-12T08:25:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Inter Kashi vs NorthEast United in diretta streaming: dove vederla gratis in HD (Indian Super League) | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-12T08:43:15+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Penafiel vs Leixões in diretta streaming: dove vederla gratis in HD (Liga Portugal 2) | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-12T08:42:57+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Eyüpspor vs Galatasaray in diretta streaming: dove vederla gratis in HD (Süper Lig) | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-12T08:41:26+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Etoile Carouge FC vs Stade Nyonnais (3-0): a segno Tiago-Marti Escorza, Itaitinga e altri - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-12T08:30:55+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Next Gen ATP Finals, semifinali su SuperTennis dalle 19: il programma - SuperTennis",
+      "source": "SuperTennis",
+      "published": "2026-12-12T08:44:22+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Così cambia il tennis italiano fino al 2030: il nuovo piano FITP - TennisTalker Magazine",
+      "source": "TennisTalker Magazine",
+      "published": "2026-12-12T08:27:41+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Sinner e Alcaraz sulle orme dei Big 3: il paragone di Ferrer - Il Tennis Italiano",
+      "source": "Il Tennis Italiano",
+      "published": "2026-12-12T08:26:11+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "USA Padel stringe una partnership con Miami Premier Padel P1 - Padelbiz",
-      "source": "Padelbiz",
-      "published": "2026-12-11T14:55:38+00:00"
+      "title": "Premier Padel Finals, Brea e Triay premiate come numero uno FIP. Galán e Chingotto in semifinale - AGIMEG - Agenzia Giornalistica sul Mercato del Gioco",
+      "source": "AGIMEG - Agenzia Giornalistica sul Mercato del Gioco",
+      "published": "2026-12-12T08:41:52+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Premier Padel 2027: Verso una partnership tra Red Bull TV e beIN SPORTS in Francia? - Padel Magazine",
+      "title": "Premier Padel Finale: Calvo/Fernández ambiziosi per il titolo e già proiettati al 2027: \"Sì, continueremo insieme anche il prossimo anno. Non abbiamo nulla da nascondere.\" - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-11T14:01:50+00:00"
+      "published": "2026-12-12T08:41:40+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Premier Padel Canal+ volta pagina, Red Bull TV prenderà il sopravvento in Francia nel 2027 - Padel Magazine",
+      "title": "Triay e Brea festeggiano il loro primo posto in classifica tra le lacrime di tristezza: \"Questo primo posto è forse uno dei più difficili da raggiungere che abbiamo mai ottenuto\". - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-11T12:20:31+00:00"
+      "published": "2026-12-12T08:25:51+00:00"
     }
   ],
   "sources_ok": 5,
