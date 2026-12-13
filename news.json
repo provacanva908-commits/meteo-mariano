@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-13T01:04:20.471366+00:00",
+  "updated_at": "2026-12-13T14:23:31.103547+00:00",
   "local_date": "2026-12-13",
   "articles": [
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Atleti",
+      "away": "Valencia",
+      "time": "14:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 2,
+      "away_score": 2,
+      "is_live": true,
+      "local_date": "2026-12-13"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Eredivisie",
+      "home": "Groningen",
+      "away": "Feyenoord",
+      "time": "14:30",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 3,
+      "away_score": 1,
+      "is_live": true,
+      "local_date": "2026-12-13"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "time": "15:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 0,
+      "is_live": true,
+      "local_date": "2026-12-13"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Inter",
+      "away": "Torino",
+      "time": "15:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 1,
+      "is_live": true,
+      "local_date": "2026-12-13"
+    },
     {
       "type": "match",
       "category": "CALCIO",
@@ -9,10 +65,10 @@
       "home": "PSV",
       "away": "Telstar",
       "time": "12:15",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 4,
+      "away_score": 1,
       "is_live": false,
       "local_date": "2026-12-13"
     },
@@ -23,66 +79,10 @@
       "home": "Lazio",
       "away": "Roma",
       "time": "12:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-13"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Atleti",
-      "away": "Valencia",
-      "time": "14:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-13"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Eredivisie",
-      "home": "Groningen",
-      "away": "Feyenoord",
-      "time": "14:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-13"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Inter",
-      "away": "Torino",
-      "time": "15:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-13"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Arsenal",
-      "away": "Bournemouth",
-      "time": "15:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 2,
+      "away_score": 1,
       "is_live": false,
       "local_date": "2026-12-13"
     },
@@ -117,100 +117,100 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 12 dicembre - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-13T00:00:08+00:00"
+      "title": "Calciomercato Roma News | Problemi a sinistra: torna di moda un giovane spagnolo (oggi 13 dicembre 2026) - IlSussidiario.net",
+      "source": "IlSussidiario.net",
+      "published": "2026-12-13T13:52:18+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Jorge Mendes muove il mercato di Milan, Inter, Juve e Napoli: da Balde a Ruben Dias, tutti gli affari per gennaio - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-12T22:28:00+00:00"
+      "title": "Calciomercato Roma, Zini dell'AEK nel mirino giallorosso - SetteCalcio",
+      "source": "SetteCalcio",
+      "published": "2026-12-13T13:02:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Mercato Roma, Baldé frena: non è convinto della Serie A. La situazione - Forzaroma.info",
-      "source": "Forzaroma.info",
-      "published": "2026-12-12T21:54:52+00:00"
+      "title": "TRIBUNA.COM * SERIE A: «L'ASSIST DI RODRYGO AL MILAN: ENDRICK SEMPRE PIÙ AI MARGINI DEL REAL, UN OSTACOLO NELLA TRATTATIVA CON I ROSSONERI - agenzia giornalistica opinione",
+      "source": "agenzia giornalistica opinione",
+      "published": "2026-12-13T12:50:18+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Napoli, McTominay chiede il doppio: da 3,5 a 7 milioni, De Laurentiis frena sul rinnovo - StadioSport.it",
-      "source": "StadioSport.it",
-      "published": "2026-12-12T21:40:42+00:00"
+      "title": "Calciomercato Milan News | Camarda in bilico: vuole giocare, può partire in prestito (oggi 13 dicembre 2026) - IlSussidiario.net",
+      "source": "IlSussidiario.net",
+      "published": "2026-12-13T11:56:30+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Orense: risultati, calendario e statistiche (12 dic) | All Football - 懂球帝",
+      "title": "Real Madrid vs Osasuna in diretta streaming: dove vederla gratis in HD (Liga) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-13T00:51:51+00:00"
+      "published": "2026-12-13T14:05:51+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Delfín SC: risultati, calendario e statistiche (12 dic) | All Football - 懂球帝",
+      "title": "Risultato Lazio vs Roma (2-1): formazioni, tabellino e statistiche – Serie A | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-13T00:51:46+00:00"
+      "published": "2026-12-13T13:57:01+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Carabobo: risultati, calendario e statistiche (12 dic) | All Football - 懂球帝",
+      "title": "Lione vs Marsiglia in diretta streaming: dove vederla gratis in HD (Ligue 1) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-13T00:51:45+00:00"
+      "published": "2026-12-13T13:44:52+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Lincoln City vs Norwich City in diretta streaming: dove vederla gratis in HD (Championship) | All Football - 懂球帝",
+      "title": "Porto vs Estrela da Amadora in diretta streaming: dove vederla gratis in HD (Primeira Liga) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-13T00:47:22+00:00"
+      "published": "2026-12-13T13:44:21+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Next Gen ATP Finals – Blanch il secondo finalista, vittoria in rimonta contro Kumstat - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-12T23:18:04+00:00"
+      "title": "Oltre trent’anni al servizio del tennis: Pasquale Guastamacchia è giudice arbitro benemerito - TerlizziLive.it",
+      "source": "TerlizziLive.it",
+      "published": "2026-12-13T14:04:29+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Alcaraz cambia e imita Sinner, Reggio Calabria dà uno schiaffo a Becker: record di pubblico alle Next Gen Finals - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-12T23:05:00+00:00"
+      "title": "La storia del PalaCalafiore e del circolo Polimeni: dal record scippato a Sinner agli incontri di Davis e Fed Cup - Ubitennis",
+      "source": "Ubitennis",
+      "published": "2026-12-13T13:35:26+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Blanch ferma Kumstat: è il finalista con la classifica più bassa alle Next Gen ATP Finals - www.nextgenatpfinals.com",
-      "source": "www.nextgenatpfinals.com",
-      "published": "2026-12-12T23:01:06+00:00"
+      "title": "Tennis Tavolo serie A m - Bagnolese strappa un punto d’oro alla capolista Aon-Vittoria Milano - la Voce Di Mantova",
+      "source": "la Voce Di Mantova",
+      "published": "2026-12-13T13:31:21+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Canal+ e padel: Maxime Saada ha ammesso un fallimento, ma è stata la valutazione corretta? Il vero errore è stato forse quello di andarsene ora? - Padel Magazine",
+      "title": "Ari Sánchez/Paula Josemaría: il ritorno dello storico duo si fa sempre più chiaro per il 2027 - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-12T09:18:00+00:00"
+      "published": "2026-12-13T12:29:54+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Premier Padel Finals, Brea e Triay premiate come numero uno FIP. Galán e Chingotto in semifinale - AGIMEG - Agenzia Giornalistica sul Mercato del Gioco",
-      "source": "AGIMEG - Agenzia Giornalistica sul Mercato del Gioco",
-      "published": "2026-12-12T08:41:52+00:00"
+      "title": "Le Premier Padel Finals distribuiscono 600.000 euro in premi e 1.500 punti ai campioni - Demócrata",
+      "source": "Demócrata",
+      "published": "2026-12-13T12:24:09+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Premier Padel Finale: Calvo/Fernández ambiziosi per il titolo e già proiettati al 2027: \"Sì, continueremo insieme anche il prossimo anno. Non abbiamo nulla da nascondere.\" - Padel Magazine",
+      "title": "Il dopo Padel arriva con Mickael Jean e una prima esibizione con Alix Collombon - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-12T08:41:40+00:00"
+      "published": "2026-12-13T11:44:11+00:00"
     }
   ],
   "sources_ok": 5,
