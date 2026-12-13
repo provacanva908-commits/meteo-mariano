@@ -1,195 +1,202 @@
 {
-  "updated_at": "2026-12-12T08:57:15.539070+00:00",
-  "local_date": "2026-12-12",
+  "updated_at": "2026-12-13T01:04:20.471366+00:00",
+  "local_date": "2026-12-13",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
+      "competition": "Eredivisie",
+      "home": "PSV",
+      "away": "Telstar",
+      "time": "12:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-13"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Cagliari",
-      "away": "Venezia FC",
+      "home": "Lazio",
+      "away": "Roma",
+      "time": "12:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-13"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Atleti",
+      "away": "Valencia",
+      "time": "14:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-13"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Eredivisie",
+      "home": "Groningen",
+      "away": "Feyenoord",
+      "time": "14:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-13"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Inter",
+      "away": "Torino",
       "time": "15:00",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-12"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Bundesliga",
-      "home": "Dortmund",
-      "away": "Augsburg",
-      "time": "15:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-12"
+      "local_date": "2026-12-13"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Liverpool",
-      "away": "Leeds United",
-      "time": "16:00",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "time": "15:00",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-12"
+      "local_date": "2026-12-13"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Ligue 1",
-      "home": "PSG",
-      "away": "Paris FC",
-      "time": "17:15",
+      "competition": "Bundesliga",
+      "home": "Hoffenheim",
+      "away": "Bayern",
+      "time": "17:30",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-12"
+      "local_date": "2026-12-13"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Lecce",
-      "away": "Sassuolo",
+      "home": "Parma",
+      "away": "Fiorentina",
       "time": "18:00",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-12"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Man City",
-      "away": "Chelsea",
-      "time": "18:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-12"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Málaga",
-      "away": "Barça",
-      "time": "18:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-12"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Como 1907",
-      "away": "Bologna",
-      "time": "20:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-12"
+      "local_date": "2026-12-13"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Juve, priorità assoluta terzino: da Balde a Tagliafico, i nomi sulla lista di Carnevali - Tuttosport",
-      "source": "Tuttosport",
-      "published": "2026-12-12T08:49:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato, Juventus, Inter, Como e Fiorentina puntano Alisson Santana e Marlon Gomes: lo Shakhtar chiede 100 milioni - - Web Lombardia",
-      "source": "- Web Lombardia",
-      "published": "2026-12-12T08:45:18+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Difesa Inter, riflessioni e mercato di gennaio: piace Lautaro Di Lollo del Boca Juniors - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-12T08:27:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Debutto in A, rinnovo, e fascia da capitano nella sua Frosinone: il sogno di Bracaglia continua - TUTTOmercatoWEB",
+      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 12 dicembre - TUTTOmercatoWEB",
       "source": "TUTTOmercatoWEB",
-      "published": "2026-12-12T08:25:00+00:00"
+      "published": "2026-12-13T00:00:08+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Jorge Mendes muove il mercato di Milan, Inter, Juve e Napoli: da Balde a Ruben Dias, tutti gli affari per gennaio - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-12T22:28:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Mercato Roma, Baldé frena: non è convinto della Serie A. La situazione - Forzaroma.info",
+      "source": "Forzaroma.info",
+      "published": "2026-12-12T21:54:52+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Napoli, McTominay chiede il doppio: da 3,5 a 7 milioni, De Laurentiis frena sul rinnovo - StadioSport.it",
+      "source": "StadioSport.it",
+      "published": "2026-12-12T21:40:42+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Inter Kashi vs NorthEast United in diretta streaming: dove vederla gratis in HD (Indian Super League) | All Football - 懂球帝",
+      "title": "Orense: risultati, calendario e statistiche (12 dic) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-12T08:43:15+00:00"
+      "published": "2026-12-13T00:51:51+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Penafiel vs Leixões in diretta streaming: dove vederla gratis in HD (Liga Portugal 2) | All Football - 懂球帝",
+      "title": "Delfín SC: risultati, calendario e statistiche (12 dic) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-12T08:42:57+00:00"
+      "published": "2026-12-13T00:51:46+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Eyüpspor vs Galatasaray in diretta streaming: dove vederla gratis in HD (Süper Lig) | All Football - 懂球帝",
+      "title": "Carabobo: risultati, calendario e statistiche (12 dic) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-12T08:41:26+00:00"
+      "published": "2026-12-13T00:51:45+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Etoile Carouge FC vs Stade Nyonnais (3-0): a segno Tiago-Marti Escorza, Itaitinga e altri - 懂球帝",
+      "title": "Lincoln City vs Norwich City in diretta streaming: dove vederla gratis in HD (Championship) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-12T08:30:55+00:00"
+      "published": "2026-12-13T00:47:22+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Next Gen ATP Finals, semifinali su SuperTennis dalle 19: il programma - SuperTennis",
-      "source": "SuperTennis",
-      "published": "2026-12-12T08:44:22+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Così cambia il tennis italiano fino al 2030: il nuovo piano FITP - TennisTalker Magazine",
-      "source": "TennisTalker Magazine",
-      "published": "2026-12-12T08:27:41+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Sinner e Alcaraz sulle orme dei Big 3: il paragone di Ferrer - Il Tennis Italiano",
+      "title": "Next Gen ATP Finals – Blanch il secondo finalista, vittoria in rimonta contro Kumstat - Il Tennis Italiano",
       "source": "Il Tennis Italiano",
-      "published": "2026-12-12T08:26:11+00:00"
+      "published": "2026-12-12T23:18:04+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Alcaraz cambia e imita Sinner, Reggio Calabria dà uno schiaffo a Becker: record di pubblico alle Next Gen Finals - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-12T23:05:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Blanch ferma Kumstat: è il finalista con la classifica più bassa alle Next Gen ATP Finals - www.nextgenatpfinals.com",
+      "source": "www.nextgenatpfinals.com",
+      "published": "2026-12-12T23:01:06+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Canal+ e padel: Maxime Saada ha ammesso un fallimento, ma è stata la valutazione corretta? Il vero errore è stato forse quello di andarsene ora? - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-12T09:18:00+00:00"
     },
     {
       "type": "news",
@@ -204,13 +211,6 @@
       "title": "Premier Padel Finale: Calvo/Fernández ambiziosi per il titolo e già proiettati al 2027: \"Sì, continueremo insieme anche il prossimo anno. Non abbiamo nulla da nascondere.\" - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-12T08:41:40+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Triay e Brea festeggiano il loro primo posto in classifica tra le lacrime di tristezza: \"Questo primo posto è forse uno dei più difficili da raggiungere che abbiamo mai ottenuto\". - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-12T08:25:51+00:00"
     }
   ],
   "sources_ok": 5,
