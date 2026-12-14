@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T05:14:21.719435+00:00",
+  "updated_at": "2026-12-14T22:56:26.226132+00:00",
   "local_date": "2026-12-14",
   "articles": [
     {
@@ -9,10 +9,10 @@
       "home": "Atalanta",
       "away": "Genoa",
       "time": "18:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 3,
+      "away_score": 0,
       "is_live": false,
       "local_date": "2026-12-14"
     },
@@ -23,10 +23,10 @@
       "home": "Juventus",
       "away": "Monza",
       "time": "20:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 2,
       "is_live": false,
       "local_date": "2026-12-14"
     },
@@ -37,10 +37,10 @@
       "home": "Espanyol",
       "away": "Celta",
       "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 1,
       "is_live": false,
       "local_date": "2026-12-14"
     },
@@ -51,10 +51,10 @@
       "home": "Hull City",
       "away": "Tottenham",
       "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 2,
+      "away_score": 0,
       "is_live": false,
       "local_date": "2026-12-14"
     },
@@ -65,110 +65,110 @@
       "home": "SL Benfica",
       "away": "Braga",
       "time": "21:15",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 3,
+      "away_score": 2,
       "is_live": false,
       "local_date": "2026-12-14"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Inter, il mercato di gennaio passa da una cessione a centrocampo - Notizie Inter",
-      "source": "Notizie Inter",
-      "published": "2026-12-14T00:03:21+00:00"
+      "title": "Calciomercato Como, Valle e Couto cambiano il peso delle fasce - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-14T20:03:45+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Milan, Amorim: \"Non mi aspettavo questa Serie A, meglio per noi. La classifica cambierà molto. Scudetto? Per lottarci davvero, serve vincere partite come questa\" - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-13T22:58:17+00:00"
+      "title": "Calciomercato Serie A: il piano salvezza dell'Udinese passa da un ex Toro - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-14T18:36:25+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Juventus, Pagnucco rinnova fino al 2030? Le ultime - Tifo Juventus",
-      "source": "Tifo Juventus",
-      "published": "2026-12-13T22:00:16+00:00"
+      "title": "Calciomercato Napoli: per Zirkzee si lavora sul prestito con lo United - Il Napoli Online",
+      "source": "Il Napoli Online",
+      "published": "2026-12-14T18:20:59+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Inter: anche Mkhitaryan boccia le scelte di Marotta, da Josep Martinez al mercato il presidente sotto attacco - Virgilio",
+      "title": "Milan, clamorosa ipotesi cessione per Jashari! - FantaMaster",
+      "source": "FantaMaster",
+      "published": "2026-12-14T17:20:39+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Juventus, Spalletti sulla mancata espulsione di Ziolkowski: la frecciata all’arbitro Marchetti e la profezia durante la gara - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-13T21:56:00+00:00"
+      "published": "2026-12-14T22:50:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Nagoya Grampus U21 vs Júbilo Iwata U21 in diretta streaming - 懂球帝",
+      "title": "Risultato Hull City vs Tottenham (2-0): formazioni, tabellino e statistiche – Premier League | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-14T05:00:00+00:00"
+      "published": "2026-12-14T22:34:24+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Napoli-Milan 1-1, Pulisic e McTominay: la Lazio resta in vetta con 39 punti - 懂球帝",
+      "title": "Sport: Araújo non esclude il ritorno al Barcellona, interesse di Bayern, PSG e Inter - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-14T04:48:00+00:00"
+      "published": "2026-12-14T22:33:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Flekken: il Leverkusen è in un buon momento e l'atmosfera nello spogliatoio è ottima - 懂球帝",
+      "title": "L'Atalanta batte 3-0 il Genoa e arriva a cinque giornate di imbattibilità in Serie A - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-14T04:42:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Arsenal imbattuto in tutte le 7 partite casalinghe di Premier League: 6 vittorie e 1 pareggio - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-14T04:20:00+00:00"
+      "published": "2026-12-14T22:32:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "NextGen ATP Finals, Landaluce: \"Ho scoperto un nuovo me, capace di passare ore in campo con lo stesso livello\" - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-14T01:03:35+00:00"
+      "title": "Tennis, ranking WTA di fine 2026: Elena Rybakina chiude da numero 1 davanti a Mirra Andreeva, Italia senza top 30 con Jasmine Paolini 35ª - sport2u.tv",
+      "source": "sport2u.tv",
+      "published": "2026-12-14T21:59:03+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Le Next Gen ATP incoronano Landaluce al termine di un’edizione non priva di polemiche - Virgilio",
+      "title": "La rivelazione di Magnus Norman: \"Se sarò l'allenatore di Sinner è grazie alla persuasione di Wawrinka\" - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-13T23:35:00+00:00"
+      "published": "2026-12-14T21:44:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "NextGen ATP Finals, Blanch: \"Tre mesi fa non credevo nemmeno di qualificarmi a questo torneo\" - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-13T23:01:11+00:00"
+      "title": "Massimo Giunta: “Sinner il mio riferimento, la settimana con i ragazzi di Coppa Davis mi ha fatto crescere tantissimo” - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-14T21:33:23+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "TNJ Spark Nancy: due teste di serie numero 1 eliminate in finale, svelati i nomi dei cinque campioni - Padel Magazine",
+      "title": "Numeri da record e ambizioni olimpiche: Premier Padel e FIP sognano in grande - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-13T16:04:24+00:00"
+      "published": "2026-12-14T16:55:49+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "P1000 The LOB Ploemeur: Arette-Hourquet / Henrion travolgono il TS1 in 35 minuti e conquistano il titolo - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-13T15:43:44+00:00"
+      "title": "Finali Premier Padel 2026: tutti i campioni e i risultati del torneo che chiude la stagione a Barcellona - Demócrata",
+      "source": "Demócrata",
+      "published": "2026-12-14T15:53:37+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Suzanna/Testoni resistono alle favorite e fanno la differenza nei momenti chiave per assicurarsi il titolo al P1000 Palarea Avignone - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-13T15:00:44+00:00"
+      "title": "Bobo Winter Cup: Vieri porta a Milano 23 leggende del calcio (e Fognini) per il torneo di padel - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-12-14T14:45:06+00:00"
     }
   ],
   "sources_ok": 5,
