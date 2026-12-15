@@ -1,174 +1,104 @@
 {
-  "updated_at": "2026-12-14T22:56:26.226132+00:00",
-  "local_date": "2026-12-14",
+  "updated_at": "2026-12-15T16:38:26.718961+00:00",
+  "local_date": "2026-12-15",
   "articles": [
     {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "time": "18:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 3,
-      "away_score": 0,
-      "is_live": false,
-      "local_date": "2026-12-14"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Juventus",
-      "away": "Monza",
-      "time": "20:45",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 2,
-      "is_live": false,
-      "local_date": "2026-12-14"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Espanyol",
-      "away": "Celta",
-      "time": "21:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 1,
-      "is_live": false,
-      "local_date": "2026-12-14"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Hull City",
-      "away": "Tottenham",
-      "time": "21:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 2,
-      "away_score": 0,
-      "is_live": false,
-      "local_date": "2026-12-14"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "SL Benfica",
-      "away": "Braga",
-      "time": "21:15",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 3,
-      "away_score": 2,
-      "is_live": false,
-      "local_date": "2026-12-14"
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Fiorentina, un indizio avvicina il colpo in Serie A - FiorentinaUno",
+      "source": "FiorentinaUno",
+      "published": "2026-12-15T16:00:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Como, Valle e Couto cambiano il peso delle fasce - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-14T20:03:45+00:00"
+      "title": "Giudice Sportivo Serie A: niente squalifica per Frattesi e Rovella. Multe per Roma, Lazio e Lecce - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-15T15:59:22+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: il piano salvezza dell'Udinese passa da un ex Toro - Toro News",
-      "source": "Toro News",
-      "published": "2026-12-14T18:36:25+00:00"
+      "title": "Calciomercato Milan News | Mateta torna di moda per l’attacco, in difesa Tiago Gabriel (15 dicembre 2026) - IlSussidiario.net",
+      "source": "IlSussidiario.net",
+      "published": "2026-12-15T14:25:11+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli: per Zirkzee si lavora sul prestito con lo United - Il Napoli Online",
-      "source": "Il Napoli Online",
-      "published": "2026-12-14T18:20:59+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Milan, clamorosa ipotesi cessione per Jashari! - FantaMaster",
-      "source": "FantaMaster",
-      "published": "2026-12-14T17:20:39+00:00"
+      "title": "Calciomercato Inter News | La difesa è in crisi, spunta un nome per sistemarla (oggi 15 dicembre 2026) - IlSussidiario.net",
+      "source": "IlSussidiario.net",
+      "published": "2026-12-15T13:40:43+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Juventus, Spalletti sulla mancata espulsione di Ziolkowski: la frecciata all’arbitro Marchetti e la profezia durante la gara - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-14T22:50:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Risultato Hull City vs Tottenham (2-0): formazioni, tabellino e statistiche – Premier League | All Football - 懂球帝",
+      "title": "UFC Weight Divisions & Current Champions (All 11 Classes + P4P Rankings) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-14T22:34:24+00:00"
+      "published": "2026-12-15T16:27:58+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Sport: Araújo non esclude il ritorno al Barcellona, interesse di Bayern, PSG e Inter - 懂球帝",
+      "title": "Manchester City vs Bradford City in diretta streaming: dove vederla gratis in HD (Carabao Cup) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-14T22:33:00+00:00"
+      "published": "2026-12-15T15:50:09+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "L'Atalanta batte 3-0 il Genoa e arriva a cinque giornate di imbattibilità in Serie A - 懂球帝",
+      "title": "Dunfermline Athletic vs Greenock Morton in diretta streaming - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-14T22:32:00+00:00"
+      "published": "2026-12-15T15:40:43+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Simone Inzaghi nella lista della Juventus per l'estate - Tu Futbolero",
+      "source": "Tu Futbolero",
+      "published": "2026-12-15T14:57:06+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis, ranking WTA di fine 2026: Elena Rybakina chiude da numero 1 davanti a Mirra Andreeva, Italia senza top 30 con Jasmine Paolini 35ª - sport2u.tv",
-      "source": "sport2u.tv",
-      "published": "2026-12-14T21:59:03+00:00"
+      "title": "ATP Awards 2026 - Bolelli e Vavassori si confermano la coppia preferita dai fan per il terzo anno consecutivo - Il Tennis Italiano",
+      "source": "Il Tennis Italiano",
+      "published": "2026-12-15T16:34:44+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "La rivelazione di Magnus Norman: \"Se sarò l'allenatore di Sinner è grazie alla persuasione di Wawrinka\" - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-14T21:44:00+00:00"
+      "title": "La previsione di Wilander sul n. 1 a fine 2027: “Non sarà Sinner”. Ecco la scelta dello svedese - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2026-12-15T16:33:58+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Massimo Giunta: “Sinner il mio riferimento, la settimana con i ragazzi di Coppa Davis mi ha fatto crescere tantissimo” - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-14T21:33:23+00:00"
+      "title": "Sinner, un regalo di Natale (anche per il ritorno in campo)? La consegna speciale a Monte Carlo - Adnkronos",
+      "source": "Adnkronos",
+      "published": "2026-12-15T16:28:08+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Numeri da record e ambizioni olimpiche: Premier Padel e FIP sognano in grande - Padel Magazine",
+      "title": "Manu Ginóbili, leggenda dell'NBA, alla guida della P1 argentina nel 2027? - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-14T16:55:49+00:00"
+      "published": "2026-12-15T13:24:25+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Finali Premier Padel 2026: tutti i campioni e i risultati del torneo che chiude la stagione a Barcellona - Demócrata",
-      "source": "Demócrata",
-      "published": "2026-12-14T15:53:37+00:00"
+      "title": "Con 43 titoli, Juan Lebrón supera Sanyo e sale in cima alla classifica dei giocatori più titolati nella storia del padel. - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-15T12:42:25+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Bobo Winter Cup: Vieri porta a Milano 23 leggende del calcio (e Fognini) per il torneo di padel - La Gazzetta dello Sport",
-      "source": "La Gazzetta dello Sport",
-      "published": "2026-12-14T14:45:06+00:00"
+      "title": "Premier Padel Quali sono i dieci giocatori che hanno guadagnato di più nel 2026? Josemaría/González davanti al numero 1 al mondo Triay/Brea - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-15T08:28:49+00:00"
     }
   ],
   "sources_ok": 5,
