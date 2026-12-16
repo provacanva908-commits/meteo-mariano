@@ -1,107 +1,81 @@
 {
-  "updated_at": "2026-12-16T07:47:11.339524+00:00",
+  "updated_at": "2026-12-16T18:28:06.696048+00:00",
   "local_date": "2026-12-16",
   "articles": [
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «OTTIMISMO PER IL RINNOVO DI CALHANOGLU, MA BISOGNERÀ ASPETTARE: I TEMPI E COSA MANCA PER L'ACCORDO CON L'INTER - www.agenziagiornalisticaopinione.it",
-      "source": "www.agenziagiornalisticaopinione.it",
-      "published": "2026-12-16T07:01:28+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Decisivo nel derby, al centro della Lazio del futuro? Rovella, il punto sul rinnovo - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-16T06:41:23+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Torino, Adams e il rinnovo: “Parlo con la società”. Ma il tempo comincia a stringere - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-16T06:30:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Il gol non cambia il destino di Camarda: tre club di Serie A sulla punta - Calciomercato.it",
-      "source": "Calciomercato.it",
-      "published": "2026-12-16T06:09:10+00:00"
+      "category": "CALCIO",
+      "title": "Napoli vs Fiorentina in diretta streaming: dove vederla gratis in HD (Coppa Italia) | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-16T18:19:39+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Cagliari, Gupta è il nuovo presidente: Giulini resta nel CdA - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-16T07:23:13+00:00"
+      "title": "Il PSG fa il bis in Intercontinentale: domina 2-0 il Mamelodi in finale, che è valsa 52 mila ero al minuto - Fanpage",
+      "source": "Fanpage",
+      "published": "2026-12-16T18:07:02+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Spalletti a Roma per non crollare, la Juve per ora lo protegge - Corriere dello Sport",
-      "source": "Corriere dello Sport",
-      "published": "2026-12-16T07:17:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Allegri cerca il riscatto con la Fiorentina, è disgelo con De Laurentiis: contatto per il mercato - Corriere dello Sport",
-      "source": "Corriere dello Sport",
-      "published": "2026-12-16T06:49:36+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Per quale squadra tifa Adriano Galliani: i tre amori calcistici del presidente della Figc - Virgilio",
+      "title": "Intercontinentale: Ferran e Ndjantou lanciano il PSG, Dembelé nervoso, Luis Enrique ha un nuovo gioiello. Finisce la favola Mamelodi - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-16T06:47:00+00:00"
+      "published": "2026-12-16T17:59:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Milan, Loftus-Cheek recupera: sarà a disposizione per il Como - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-16T17:43:16+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Vavassori “Speriamo di riavere Sinner per puntare alla quinta Davis” - Italpress",
-      "source": "Italpress",
-      "published": "2026-12-16T07:42:12+00:00"
+      "title": "Arnaldi, i punti da difendere nella classifica ATP nel 2027: Roland Garros da brividi per Matteo - www.lottomatica.sport",
+      "source": "www.lottomatica.sport",
+      "published": "2026-12-16T18:09:06+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Jannik Sinner e Alice Magelli: chi è lei e il retroscena - Oggi",
-      "source": "Oggi",
-      "published": "2026-12-16T07:28:05+00:00"
+      "title": "Vavassori vuole il numero 1 con Arevalo, poi svela il messaggio a Sinner e la suggestione che sognare l’Italia per la Davis - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-16T17:45:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Jannik Sinner e Alice Magelli, le serate a Livorno e il racconto del padre: per ora è amicizia - Il Mattino",
-      "source": "Il Mattino",
-      "published": "2026-12-16T06:55:20+00:00"
+      "title": "Tennis, Carlo Plaino e Riccardo Dolci strappano il pass per le finali regionali - La Voce delle Valli",
+      "source": "La Voce delle Valli",
+      "published": "2026-12-16T17:42:33+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Manu Ginóbili, leggenda dell'NBA, alla guida della P1 argentina nel 2027? - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-15T13:24:25+00:00"
+      "title": "Hexagon World Series 2027: Leo Augsburger e Tino Libaak di nuovo insieme - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-16T17:37:17+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Con 43 titoli, Juan Lebrón supera Sanyo e sale in cima alla classifica dei giocatori più titolati nella storia del padel. - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-15T12:42:25+00:00"
+      "title": "Non è previsto che il padel sia incluso tra gli sport olimpici di Brisbane nel 2032. - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-16T12:16:05+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Premier Padel Quali sono i dieci giocatori che hanno guadagnato di più nel 2026? Josemaría/González davanti al numero 1 al mondo Triay/Brea - Padel Magazine",
+      "title": "Retrospettiva 2026 – N. 14: Tino Libaak, il traguardo raggiunto con Gonza Alfonso - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-15T08:28:49+00:00"
+      "published": "2026-12-16T11:52:18+00:00"
     }
   ],
-  "sources_ok": 5,
+  "sources_ok": 4,
   "sources_total": 5,
-  "warnings": []
+  "warnings": [
+    "CALCIOMERCATO: HTTP Error 429: Too Many Requests"
+  ]
 }
