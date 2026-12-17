@@ -1,7 +1,28 @@
 {
-  "updated_at": "2026-12-17T00:33:46.457418+00:00",
+  "updated_at": "2026-12-17T06:35:25.508004+00:00",
   "local_date": "2026-12-17",
   "articles": [
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Fiorentina, in attesa del mercato Dodo resta una risorsa. Il punto sul possibile rinnovo - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-17T06:01:30+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "C'è un problema enorme per il calciomercato del Milan a gennaio su due nomi - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-17T06:00:40+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Vlasic, il paradosso del numero 10: dal rinnovo alla panchina di San Siro - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-17T05:30:50+00:00"
+    },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
@@ -11,24 +32,10 @@
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma, gli occhi della Premier su Kone: crolla a 2,75 la cessione a gennaio - Agipronews",
+      "category": "CALCIO",
+      "title": "Pallone d’Oro 2027, Raphinha e Yamal in pole su Mbappe: in quota la Serie A si affida a Lautaro Martinez e Nico Paz - Agipronews",
       "source": "Agipronews",
-      "published": "2026-12-16T20:14:04+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato, occhi della Serie A su Nagida del Rennes: le squadre interessate - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-16T19:31:20+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato invernale 2027, quando apre e quando chiude in Serie A: orario, giorni e date in Italia e in Europa - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-16T19:11:49+00:00"
+      "published": "2026-12-17T01:33:18+00:00"
     },
     {
       "type": "news",
@@ -40,44 +47,44 @@
     {
       "type": "news",
       "category": "CALCIO",
+      "title": "Napoli e Fiorentina continuano a deludere, Allegri e Vanoli sempre più a rischio esonero: a quota 2,00 i due tecnici si giocano la panchina in Coppa - Agipronews",
+      "source": "Agipronews",
+      "published": "2026-12-16T22:41:51+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
       "title": "Inter Women, ko 6-1 con l'Arsenal ed eliminata dalla WCL - Tu Futbolero",
       "source": "Tu Futbolero",
       "published": "2026-12-16T22:13:27+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Mumbai City vs Mohun Bagan in diretta streaming: dove vederla gratis in HD (Indian Super League) | All Football - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-16T22:08:36+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Juventus, lo spogliatoio si spacca tra pro e contro Spalletti: e Carnevali ha già scelto il successore per giugno - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-16T22:08:00+00:00"
+      "category": "TENNIS",
+      "title": "Henry Patten: \"Vogliono far perdere il lavoro ai doppisti per permettere ad altri tennisti di guadagnare il 5% in più\" - Fanpage",
+      "source": "Fanpage",
+      "published": "2026-12-17T06:15:24+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Kouame - Kumstat - Next Gen ATP Finals presented by PIF Singolare Maschile - Risultati - La Gazzetta dello Sport",
-      "source": "La Gazzetta dello Sport",
-      "published": "2026-12-16T22:58:22+00:00"
+      "title": "ATP Awards 2026, l’allenatore dell’anno è Alexander Zverev sr.: battuto Stefano Cobolli - www.lottomatica.sport",
+      "source": "www.lottomatica.sport",
+      "published": "2026-12-17T06:13:45+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Alcaraz, calendario 2027 già fitto: confermata la presenza a Rotterdam, Barcellona e nel Queen’s - Il Messaggero",
-      "source": "Il Messaggero",
-      "published": "2026-12-16T21:14:04+00:00"
+      "title": "30 anni fa la sfida di Hannover, il Sampras-Becker più bello di sempre - Ubitennis",
+      "source": "Ubitennis",
+      "published": "2026-12-17T06:00:00+00:00"
     },
     {
       "type": "news",
-      "category": "TENNIS",
-      "title": "Malore mentre gioca a tennis, 80enne grave in ospedale - Cremonaoggi",
-      "source": "Cremonaoggi",
-      "published": "2026-12-16T19:09:56+00:00"
+      "category": "PADEL",
+      "title": "La Rafa Nadal Academy è nuovamente candidata ai World Padel Awards - Rafa Nadal Academy",
+      "source": "Rafa Nadal Academy",
+      "published": "2026-12-17T01:28:30+00:00"
     },
     {
       "type": "news",
@@ -92,13 +99,6 @@
       "title": "Hexagon World Series 2027: Leo Augsburger e Tino Libaak di nuovo insieme - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-16T17:37:17+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Non è previsto che il padel sia incluso tra gli sport olimpici di Brisbane nel 2032. - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-16T12:16:05+00:00"
     }
   ],
   "sources_ok": 5,
