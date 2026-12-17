@@ -1,88 +1,95 @@
 {
-  "updated_at": "2026-12-17T18:42:28.283680+00:00",
+  "updated_at": "2026-12-17T22:32:52.611224+00:00",
   "local_date": "2026-12-17",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Napoli, André del Corinthians si avvicina: cifre e news di calciomercato - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-17T18:20:40+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «NON SOLO I 6,5 MILIONI DI EURO! ROMANO RIVELA UN ALTRO DETTAGLIO DELLA CESSIONE DI PALACIOS DALL'INTER ALL'ESTUDIANTES - agenzia giornalistica opinione",
-      "source": "agenzia giornalistica opinione",
-      "published": "2026-12-17T18:05:21+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Como News | Serve un attaccante: Fabregas bussa da Xabi Alonso (oggi 17 dicembre 2026) - IlSussidiario.net",
-      "source": "IlSussidiario.net",
-      "published": "2026-12-17T17:48:19+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Milan, vertice di mercato e poker di alternative a Endrick: Rabiot ha già scelto il suo bomber - Virgilio",
+      "title": "Milan, Cardinale si espone sul ritorno di Maldini e il rinnovo di Rabiot e risponde a Mourinho su Endrick - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-17T17:05:00+00:00"
+      "published": "2026-12-17T21:54:00+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "De Laurentiis spedisce il Napoli in ritiro. È la seconda volta in un mese e mezzo - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-12-17T18:01:37+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Frosinone-Lazio: dove vederla in TV e in streaming, orario e formazioni - Calciomercato",
+      "category": "CALCIOMERCATO",
+      "title": "Milan, Cardinale: \"Proveremo a migliorare sul mercato, ma senza mosse avventate\" - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-17T17:30:00+00:00"
+      "published": "2026-12-17T21:04:47+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Serie A: porte girevoli a Napoli? La Real Sociedad su un obiettivo del Toro - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-17T20:55:18+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Milan, attento: ipotesi rinnovo del Lipsia per Raum - Milanisti Channel",
+      "source": "Milanisti Channel",
+      "published": "2026-12-17T19:53:11+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "McTominay e Viery squalificati tre giornate dopo la rissa - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-17T17:27:05+00:00"
+      "title": "Conference League, Atalanta-Mjallby 4-0: la Dea nella Top-8 vola agli ottavi - Sportmediaset",
+      "source": "Sportmediaset",
+      "published": "2026-12-17T22:07:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Spalletti lascia la Juventus a fine stagione, Europa League o no - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-17T15:16:10+00:00"
+      "title": "Paura per l'ex Roma Svedkauskas in Conference League: perde la coscienza in campo, fuori in barella - Sportmediaset",
+      "source": "Sportmediaset",
+      "published": "2026-12-17T21:39:01+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Milan, Cardinale: \"Nel 2027 voglio vincere scudetto ed Europa League\" - Sportmediaset",
+      "source": "Sportmediaset",
+      "published": "2026-12-17T20:40:45+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Conference League, in campo Atalanta-Mjallby DIRETTA - ANSA",
+      "source": "ANSA",
+      "published": "2026-12-17T20:29:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Binaghi va giù duro con Claudio Ranieri: \"Sono sincero, ho provato tristezza\" - Corriere dello Sport",
-      "source": "Corriere dello Sport",
-      "published": "2026-12-17T18:32:00+00:00"
+      "title": "Sinner conquista ancora i tifosi: 4o ATP Awards, ma niente Six Kings Slam - Sportface.it",
+      "source": "Sportface.it",
+      "published": "2026-12-17T22:00:06+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Panatta e i 50 anni della prima Davis: \"Fu un anno pazzesco, ma basta con il 76\" - La Gazzetta dello Sport",
-      "source": "La Gazzetta dello Sport",
-      "published": "2026-12-17T18:24:58+00:00"
+      "title": "Sinner vince il Fan's Favourite: è il preferito dei tifosi di tutto il mondo - Mediaset Infinity",
+      "source": "Mediaset Infinity",
+      "published": "2026-12-17T21:45:54+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Panatta torna al Circolo Parioli: «La Davis è un'emozione unica. Sinner? Sempre il numero 1» - Il Messaggero",
-      "source": "Il Messaggero",
-      "published": "2026-12-17T18:18:04+00:00"
+      "title": "Tennis, Panatta racconta la Coppa Davis 1976 nel Cile di Pinochet: \"Atmosfera cupa\" - Il Sole 24 ORE",
+      "source": "Il Sole 24 ORE",
+      "published": "2026-12-17T20:47:13+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Richard Gasquet continua la sua serie di vittorie nel padel: già sette titoli nella classifica P500 - Padel Magazine",
+      "title": "Finals 2026: i migliori punti di un’edizione da record (VIDEO) - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-17T19:05:10+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Richard Gasquet continua la sua serie di vittorie nel padel: già sette titoli nella categoria P500 - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-17T12:53:06+00:00"
     },
@@ -92,13 +99,6 @@
       "title": "Premier Padel 2027: Come potrebbero essere le 10 migliori paia di scarpe da uomo? - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-17T12:13:24+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Juan Lebrón: come il piccolo Juanito è diventato El Lobo - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-17T09:08:00+00:00"
     }
   ],
   "sources_ok": 5,
