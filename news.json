@@ -1,81 +1,107 @@
 {
-  "updated_at": "2026-12-16T18:28:06.696048+00:00",
-  "local_date": "2026-12-16",
+  "updated_at": "2026-12-17T00:33:46.457418+00:00",
+  "local_date": "2026-12-17",
   "articles": [
     {
       "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 16 dicembre - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Roma, gli occhi della Premier su Kone: crolla a 2,75 la cessione a gennaio - Agipronews",
+      "source": "Agipronews",
+      "published": "2026-12-16T20:14:04+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato, occhi della Serie A su Nagida del Rennes: le squadre interessate - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-16T19:31:20+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato invernale 2027, quando apre e quando chiude in Serie A: orario, giorni e date in Italia e in Europa - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-16T19:11:49+00:00"
+    },
+    {
+      "type": "news",
       "category": "CALCIO",
-      "title": "Napoli vs Fiorentina in diretta streaming: dove vederla gratis in HD (Coppa Italia) | All Football - 懂球帝",
+      "title": "Champions League: Aek-Galatasaray, al 92’ scoppia l’inferno, una sceneggiata, due rossi e maxirissa - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-16T23:14:52+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Inter Women, ko 6-1 con l'Arsenal ed eliminata dalla WCL - Tu Futbolero",
+      "source": "Tu Futbolero",
+      "published": "2026-12-16T22:13:27+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Mumbai City vs Mohun Bagan in diretta streaming: dove vederla gratis in HD (Indian Super League) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-16T18:19:39+00:00"
+      "published": "2026-12-16T22:08:36+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Il PSG fa il bis in Intercontinentale: domina 2-0 il Mamelodi in finale, che è valsa 52 mila ero al minuto - Fanpage",
-      "source": "Fanpage",
-      "published": "2026-12-16T18:07:02+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Intercontinentale: Ferran e Ndjantou lanciano il PSG, Dembelé nervoso, Luis Enrique ha un nuovo gioiello. Finisce la favola Mamelodi - Virgilio",
+      "title": "Juventus, lo spogliatoio si spacca tra pro e contro Spalletti: e Carnevali ha già scelto il successore per giugno - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-16T17:59:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Milan, Loftus-Cheek recupera: sarà a disposizione per il Como - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-16T17:43:16+00:00"
+      "published": "2026-12-16T22:08:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Arnaldi, i punti da difendere nella classifica ATP nel 2027: Roland Garros da brividi per Matteo - www.lottomatica.sport",
-      "source": "www.lottomatica.sport",
-      "published": "2026-12-16T18:09:06+00:00"
+      "title": "Kouame - Kumstat - Next Gen ATP Finals presented by PIF Singolare Maschile - Risultati - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-12-16T22:58:22+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Vavassori vuole il numero 1 con Arevalo, poi svela il messaggio a Sinner e la suggestione che sognare l’Italia per la Davis - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-16T17:45:00+00:00"
+      "title": "Alcaraz, calendario 2027 già fitto: confermata la presenza a Rotterdam, Barcellona e nel Queen’s - Il Messaggero",
+      "source": "Il Messaggero",
+      "published": "2026-12-16T21:14:04+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis, Carlo Plaino e Riccardo Dolci strappano il pass per le finali regionali - La Voce delle Valli",
-      "source": "La Voce delle Valli",
-      "published": "2026-12-16T17:42:33+00:00"
+      "title": "Malore mentre gioca a tennis, 80enne grave in ospedale - Cremonaoggi",
+      "source": "Cremonaoggi",
+      "published": "2026-12-16T19:09:56+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Hexagon World Series 2027: Leo Augsburger e Tino Libaak di nuovo insieme - padel-magazine.it",
-      "source": "padel-magazine.it",
+      "title": "\"Mi sento come se stessi per vomitare\": Lucía Pérez Parra, una delle 100 migliori giocatrici di padel al mondo, scatena un putiferio in Giappone - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-16T19:42:07+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Hexagon World Series 2027: Leo Augsburger e Tino Libaak di nuovo insieme - Padel Magazine",
+      "source": "Padel Magazine",
       "published": "2026-12-16T17:37:17+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Non è previsto che il padel sia incluso tra gli sport olimpici di Brisbane nel 2032. - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-16T12:16:05+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 14: Tino Libaak, il traguardo raggiunto con Gonza Alfonso - Padel Magazine",
+      "title": "Non è previsto che il padel sia incluso tra gli sport olimpici di Brisbane nel 2032. - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-16T11:52:18+00:00"
+      "published": "2026-12-16T12:16:05+00:00"
     }
   ],
-  "sources_ok": 4,
+  "sources_ok": 5,
   "sources_total": 5,
-  "warnings": [
-    "CALCIOMERCATO: HTTP Error 429: Too Many Requests"
-  ]
+  "warnings": []
 }
