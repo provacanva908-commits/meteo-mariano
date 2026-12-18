@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:59:54.090672+00:00",
+  "updated_at": "2026-12-18T22:42:01.574677+00:00",
   "local_date": "2026-12-18",
   "articles": [
     {
@@ -9,11 +9,11 @@
       "home": "Frosinone",
       "away": "Lazio",
       "time": "18:30",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 5,
-      "is_live": true,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 2,
+      "away_score": 6,
+      "is_live": false,
       "local_date": "2026-12-18"
     },
     {
@@ -23,10 +23,10 @@
       "home": "Bayern",
       "away": "Bremen",
       "time": "20:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 2,
+      "away_score": 0,
       "is_live": false,
       "local_date": "2026-12-18"
     },
@@ -37,89 +37,96 @@
       "home": "Lecce",
       "away": "Inter",
       "time": "20:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 5,
       "is_live": false,
       "local_date": "2026-12-18"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Dove vedere Milan-Como: orario, canale TV e streaming - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-18T18:37:00+00:00"
+      "title": "Calciomercato: la Juventus ci prova per Kovacic, il Milan sogna McTominay, il Fenerbahce spedisce Lukaku al Celta - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-18T22:21:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Genoa-Udinese, dove vederla in tv e streaming: canale, orario, formazioni - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-18T16:55:00+00:00"
+      "title": "Inter, Akanji verso il rinnovo: spunta il 2029 - StadioSport.it",
+      "source": "StadioSport.it",
+      "published": "2026-12-18T21:14:47+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Cagliari, Cellino dopo la cessione di Giulini: «Lotito, De Laurentiis e Cairo hanno i giorni contati» - Golssip",
-      "source": "Golssip",
-      "published": "2026-12-18T16:37:48+00:00"
+      "title": "Inter, Baccin: \"Stiamo entrando nel vivo per il rinnovo di Calhanoglu. C'è fiducia\" - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-18T19:30:15+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Lecce-Inter LIVE alle 20.45: le ultime di formazione - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-18T16:24:27+00:00"
+      "title": "Calciomercato Torino news | Zarrella nel mirino, che cosa farà Mullen? (oggi venerdì 18 dicembre 2026) - IlSussidiario.net",
+      "source": "IlSussidiario.net",
+      "published": "2026-12-18T19:05:13+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Serie A, le formazioni ufficiali di Lecce-Inter - SportPress24",
-      "source": "SportPress24",
-      "published": "2026-12-18T18:49:00+00:00"
+      "title": "Le pagelle di Lecce-Inter: Barella 8,7, Lautaro 8,6 - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-18T22:08:26+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Infantino o Diallo? Figc ufficializza il suo sostegno verso le elezioni Fifa - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-18T18:45:33+00:00"
+      "title": "Hellas Verona-Cremonese 2-2: Stückler risponde a Mosquera - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-18T21:51:24+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Dove vedere Milan-Como: orario, canale TV e streaming - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-18T18:37:00+00:00"
+      "title": "Lecce-Inter 1-5, pagelle: Dimarco magistrale, prima doppietta in A di Barella - Eurosport.it",
+      "source": "Eurosport.it",
+      "published": "2026-12-18T21:50:03+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "EC iDM Wärmepumpen VSV - HCB Südtirol Alperia ICE Hockey League - DAZN",
-      "source": "DAZN",
-      "published": "2026-12-18T18:15:00+00:00"
+      "title": "Lecce-Inter 1-5: Barella doppietta, i nerazzurri a -5 dalla Lazio - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-18T21:40:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Lettere al direttore – Chi ce l’ha con Zverev, chi con Gaudenzi, chi con Sinner, chi con Haggerty e la Laver Cup, chi con gli ignoranti incompetenti, chi con me… - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-18T18:15:23+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Panatta si sfoga: “Godiamoci Sinner, ma per gli altri italiani serve più rispetto” - OA Sport",
+      "title": "Quanti italiani in tabellone agli Australian Open 2027: presenza assottigliata dopo i forfait di Sinner e Berrettini - OA Sport",
       "source": "OA Sport",
-      "published": "2026-12-18T18:10:39+00:00"
+      "published": "2026-12-18T21:40:44+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Alcaraz vince per la terza volta il premio della sportività - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-18T17:39:41+00:00"
+      "title": "Chi saranno le wild-card degli Australian Open 2027? Kyrgios snobbato dagli organizzatori - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-18T20:37:41+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Tennis tavolo A1 femminile – La Brunetti batte anche il Quattro Mori ed è campione d’inverno - la Voce Di Mantova",
+      "source": "la Voce Di Mantova",
+      "published": "2026-12-18T20:23:11+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Olimpiadi di Brisbane 2032: Padel messo da parte? La FIP risponde e cerca di rassicurare… - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-18T19:55:53+00:00"
     },
     {
       "type": "news",
@@ -131,16 +138,9 @@
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 20: Momo González, meglio contro Di Nenno che con lui - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-18T16:21:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Maxi Sánchez Blasco, della sua ricostruzione dopo la chiusura dell'A1 Padel alla storica doppietta alle finali FIP - Padel Magazine",
+      "title": "Retrospettiva 2026 – N. 20: Momo González, meglio contro Di Nenno che con lui - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-18T09:52:21+00:00"
+      "published": "2026-12-18T16:21:00+00:00"
     }
   ],
   "sources_ok": 5,
