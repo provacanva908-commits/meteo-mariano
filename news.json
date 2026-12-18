@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-17T22:32:52.611224+00:00",
-  "local_date": "2026-12-17",
+  "updated_at": "2026-12-18T01:44:14.728213+00:00",
+  "local_date": "2026-12-18",
   "articles": [
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "time": "18:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-18"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Bundesliga",
+      "home": "Bayern",
+      "away": "Bremen",
+      "time": "20:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-18"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Lecce",
+      "away": "Inter",
+      "time": "20:45",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-18"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Milan, Cardinale: \"Voglio vincere scudetto ed Europa League\" - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-17T23:01:08+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Milan, Cardinale apre a Maldini: «Ho parlato con Paolo». E sul rinnovo di Rabiot: «Lo faremo» - 11contro11",
+      "source": "11contro11",
+      "published": "2026-12-17T22:32:13+00:00"
+    },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
@@ -12,72 +68,58 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Milan, Cardinale: \"Proveremo a migliorare sul mercato, ma senza mosse avventate\" - Calciomercato",
+      "title": "Juventus, rinnovo in arrivo per Stefano Turco: i dettagli del nuovo accordo - Tribuna.com",
+      "source": "Tribuna.com",
+      "published": "2026-12-17T21:05:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Egonu-Fersino ingiocabili, Milano vola! Fenerbahce battuto 3-0 - Eurosport.it",
+      "source": "Eurosport.it",
+      "published": "2026-12-18T00:56:15+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Milan, Cardinale: \"Voglio vincere scudetto ed Europa League\" - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-17T21:04:47+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: porte girevoli a Napoli? La Real Sociedad su un obiettivo del Toro - Toro News",
-      "source": "Toro News",
-      "published": "2026-12-17T20:55:18+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Milan, attento: ipotesi rinnovo del Lipsia per Raum - Milanisti Channel",
-      "source": "Milanisti Channel",
-      "published": "2026-12-17T19:53:11+00:00"
+      "published": "2026-12-17T23:01:08+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Conference League, Atalanta-Mjallby 4-0: la Dea nella Top-8 vola agli ottavi - Sportmediaset",
-      "source": "Sportmediaset",
-      "published": "2026-12-17T22:07:00+00:00"
+      "title": "Conference League: un'Atalanta da poker si qualifica agli ottavi di finale - Radio RTL 102.5",
+      "source": "Radio RTL 102.5",
+      "published": "2026-12-17T22:39:40+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Paura per l'ex Roma Svedkauskas in Conference League: perde la coscienza in campo, fuori in barella - Sportmediaset",
-      "source": "Sportmediaset",
-      "published": "2026-12-17T21:39:01+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Milan, Cardinale: \"Nel 2027 voglio vincere scudetto ed Europa League\" - Sportmediaset",
-      "source": "Sportmediaset",
-      "published": "2026-12-17T20:40:45+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Conference League, in campo Atalanta-Mjallby DIRETTA - ANSA",
-      "source": "ANSA",
-      "published": "2026-12-17T20:29:00+00:00"
+      "title": "Conference League, l'Atalanta cala il poker col Mjallby e vola agli ottavi: brilla Scamacca. Tutti i risultati e le qualificate - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-17T22:31:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner conquista ancora i tifosi: 4o ATP Awards, ma niente Six Kings Slam - Sportface.it",
-      "source": "Sportface.it",
-      "published": "2026-12-17T22:00:06+00:00"
+      "title": "Effetto Sinner e Davis: è tennis mania. Tesserati più che raddoppiati dal 2023. E la passione non conosce limiti di età - Il Giorno",
+      "source": "Il Giorno",
+      "published": "2026-12-18T01:00:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner vince il Fan's Favourite: è il preferito dei tifosi di tutto il mondo - Mediaset Infinity",
-      "source": "Mediaset Infinity",
-      "published": "2026-12-17T21:45:54+00:00"
+      "title": "Tennis, Sinner è il ‘Fans Favourite Award’ - Askanews",
+      "source": "Askanews",
+      "published": "2026-12-17T23:52:02+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis, Panatta racconta la Coppa Davis 1976 nel Cile di Pinochet: \"Atmosfera cupa\" - Il Sole 24 ORE",
-      "source": "Il Sole 24 ORE",
-      "published": "2026-12-17T20:47:13+00:00"
+      "title": "Sinner, il pubblico ti adora: per il 4° anno di fila è il tennista preferito dai fan di tutto il mondo - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-12-17T23:02:34+00:00"
     },
     {
       "type": "news",
