@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:12:27.063195+00:00",
+  "updated_at": "2026-12-18T18:59:54.090672+00:00",
   "local_date": "2026-12-18",
   "articles": [
     {
@@ -9,11 +9,11 @@
       "home": "Frosinone",
       "away": "Lazio",
       "time": "18:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 0,
+      "away_score": 5,
+      "is_live": true,
       "local_date": "2026-12-18"
     },
     {
@@ -47,79 +47,93 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Ekhator al Parma: il nodo del prestito dalla Juventus - Calcio style",
-      "source": "Calcio style",
-      "published": "2026-12-18T13:47:07+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Tahirovic al Bologna: le condizioni per il trasferimento - Calcio style",
-      "source": "Calcio style",
-      "published": "2026-12-18T13:13:25+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Chiesa ha chiesto la cessione al Liverpool: interesse di tre squadre di Serie A! I nomi e cosa filtra sulla formula dell'operazione - Calcio News 24",
-      "source": "Calcio News 24",
-      "published": "2026-12-18T12:42:44+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "McTominay, quale futuro? Rinnovo fermo, le cifre in ballo e chi lo può comprare - Calciomercato",
+      "title": "Dove vedere Milan-Como: orario, canale TV e streaming - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-18T12:24:50+00:00"
+      "published": "2026-12-18T18:37:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Genoa-Udinese, dove vederla in tv e streaming: canale, orario, formazioni - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-18T16:55:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Cagliari, Cellino dopo la cessione di Giulini: «Lotito, De Laurentiis e Cairo hanno i giorni contati» - Golssip",
+      "source": "Golssip",
+      "published": "2026-12-18T16:37:48+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Lecce-Inter LIVE alle 20.45: le ultime di formazione - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-18T16:24:27+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Come acquistare i biglietti del Como 2026/2027: prossime partite di Serie A, prezzi e informazioni - Goal.com",
-      "source": "Goal.com",
-      "published": "2026-12-18T13:02:29+00:00"
+      "title": "Serie A, le formazioni ufficiali di Lecce-Inter - SportPress24",
+      "source": "SportPress24",
+      "published": "2026-12-18T18:49:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Champions League donne: playoff, Roma trova Real Madrid, Paris Fc per la Juve - Sportmediaset",
-      "source": "Sportmediaset",
-      "published": "2026-12-18T13:00:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Juventus, Ravanelli si scaglia contro i giocatori e invoca il ritorno di Agnelli e Conte: Spalletti si aggrappa a Yildiz - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-18T12:46:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Locatelli: «Torno a correre a gennaio, in gruppo a inizio marzo» - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-18T11:39:22+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Berrettini dà forfait a Melbourne! \"Il gomito non è ancora guarito al 100%\" - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-12-18T14:03:43+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Coppa Davis 1976, 50 anni: la programmazione Sky - Sky Sport",
+      "title": "Infantino o Diallo? Figc ufficializza il suo sostegno verso le elezioni Fifa - Sky Sport",
       "source": "Sky Sport",
-      "published": "2026-12-18T14:00:01+00:00"
+      "published": "2026-12-18T18:45:33+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Dove vedere Milan-Como: orario, canale TV e streaming - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-18T18:37:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "EC iDM Wärmepumpen VSV - HCB Südtirol Alperia ICE Hockey League - DAZN",
+      "source": "DAZN",
+      "published": "2026-12-18T18:15:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Una bambina riconosce la volpe sulla spalla di Sinner, è la sua: Jannik non l’ha mai lasciata - Fanpage",
-      "source": "Fanpage",
-      "published": "2026-12-18T13:56:58+00:00"
+      "title": "Lettere al direttore – Chi ce l’ha con Zverev, chi con Gaudenzi, chi con Sinner, chi con Haggerty e la Laver Cup, chi con gli ignoranti incompetenti, chi con me… - Ubitennis",
+      "source": "Ubitennis",
+      "published": "2026-12-18T18:15:23+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Panatta si sfoga: “Godiamoci Sinner, ma per gli altri italiani serve più rispetto” - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-18T18:10:39+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Alcaraz vince per la terza volta il premio della sportività - Il Tennis Italiano",
+      "source": "Il Tennis Italiano",
+      "published": "2026-12-18T17:39:41+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Press Padel Tour, Silenzi è d'oro: \"Ho dato tutto, Marcolin anche con la voce...\" - Adnkronos",
+      "source": "Adnkronos",
+      "published": "2026-12-18T16:59:43+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Retrospettiva 2026 – N. 20: Momo González, meglio contro Di Nenno che con lui - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-18T16:21:00+00:00"
     },
     {
       "type": "news",
@@ -127,20 +141,6 @@
       "title": "Maxi Sánchez Blasco, della sua ricostruzione dopo la chiusura dell'A1 Padel alla storica doppietta alle finali FIP - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-18T09:52:21+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "L'intervento chirurgico di Gemma Triay è riuscito; il conto alla rovescia per il suo ritorno è iniziato. - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-18T09:38:35+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "I 10 momenti che hanno segnato la stagione 2026 - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-18T08:34:30+00:00"
     }
   ],
   "sources_ok": 5,
