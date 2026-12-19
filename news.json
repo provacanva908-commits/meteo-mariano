@@ -1,195 +1,195 @@
 {
-  "updated_at": "2026-12-19T20:32:55.568613+00:00",
-  "local_date": "2026-12-19",
+  "updated_at": "2026-12-19T23:28:51.791173+00:00",
+  "local_date": "2026-12-20",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Roma",
-      "away": "Juventus",
-      "time": "20:45",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 1,
-      "is_live": true,
-      "local_date": "2026-12-19"
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "time": "12:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-20"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Barça",
-      "away": "Real Sociedad",
-      "time": "21:00",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 2,
-      "away_score": 0,
-      "is_live": true,
-      "local_date": "2026-12-19"
+      "competition": "Eredivisie",
+      "home": "Feyenoord",
+      "away": "Twente",
+      "time": "14:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-20"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Sassuolo",
-      "away": "Parma",
+      "home": "Venezia FC",
+      "away": "Monza",
       "time": "15:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 4,
-      "away_score": 1,
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-19"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Man City",
-      "away": "Hull City",
-      "time": "16:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 2,
-      "away_score": 1,
-      "is_live": false,
-      "local_date": "2026-12-19"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Valencia",
-      "away": "Espanyol",
-      "time": "16:15",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 2,
-      "is_live": false,
-      "local_date": "2026-12-19"
+      "local_date": "2026-12-20"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Milan",
-      "away": "Como 1907",
-      "time": "18:00",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 1,
+      "home": "Torino",
+      "away": "Cagliari",
+      "time": "15:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-19"
+      "local_date": "2026-12-20"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Celta",
+      "away": "Atleti",
+      "time": "16:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-20"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Eredivisie",
+      "home": "Go Ahead",
+      "away": "Ajax",
+      "time": "16:45",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-20"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Liverpool",
-      "away": "Tottenham",
-      "time": "18:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 2,
-      "away_score": 1,
+      "home": "Arsenal",
+      "away": "Man United",
+      "time": "17:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-19"
+      "local_date": "2026-12-20"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
-      "time": "18:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 2,
-      "away_score": 0,
+      "competition": "Serie A",
+      "home": "Genoa",
+      "away": "Udinese",
+      "time": "18:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-19"
+      "local_date": "2026-12-20"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, lo stop di Giovane riapre la scelta sugli esterni - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-19T20:25:17+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Serie A, Roma-Juventus - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-19T20:05:11+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Como, il rendimento in trasferta cambia la domanda per gennaio - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-19T20:05:09+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma, prima dei rinforzi Gasperini chiede più gol a Dybala - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-19T19:41:15+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Liverpool-Tottenham, De Zerbi beffato da Gapko e arbitro: è furioso al 90'. Tonali incanta, Chiesa pensa all’Italia - Virgilio",
+      "title": "Milan, Gila cambia il mercato: Ramos flop da 74 milioni, Krosche prepara il doppio colpo - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-19T20:12:00+00:00"
+      "published": "2026-12-19T22:04:00+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Dove vedere Atalanta-Napoli in TV e streaming: orario, canale e formazioni - Calciomercato",
+      "category": "CALCIOMERCATO",
+      "title": "Roma-Juventus, le pagelle di CM: Kolo Muani e Woltemade si divorano i giallorossi, Balerdi ed Hermoso disastrosi - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-19T19:45:00+00:00"
+      "published": "2026-12-19T21:46:08+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Serie A: quale futuro per Camarda? A Napoli uscita pesante… - gazzettaGranata",
+      "source": "gazzettaGranata",
+      "published": "2026-12-19T21:01:17+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Serie A: quale futuro per Camarda? A Napoli uscita pesante... - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-19T21:00:57+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Milan-Como 1-1: Pulisic sblocca, Nico Paz risponde al 62' - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-19T19:30:34+00:00"
+      "title": "Pronostico Fiorentina Bologna Serie A 20/12/2026- WordPress su Azure. - SportNews BetFlag",
+      "source": "SportNews BetFlag",
+      "published": "2026-12-19T23:15:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Roma-Juventus: dove vedere la partita in TV e in streaming, orario e formazioni - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-19T18:30:00+00:00"
+      "title": "Roma, la maschera è caduta: Gasperini predica, la Juventus vince e la Sud presenta il conto - SportPress24",
+      "source": "SportPress24",
+      "published": "2026-12-19T23:14:57+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Roma, fischi a Dybala e squadra a rapporto dalla Sud: blackout Gasperini, notte surreale all’Olimpico - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-19T22:41:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Liverpool-Tottenham, De Zerbi furioso con l'arbitro: \"Il rigore era netto\". Tonali incanta, Chiesa pensa all’Italia - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-19T21:19:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Pouille attacca Sinner e Alcaraz: “Faticano a battere Djokovic 39enne” - www.lottomatica.sport",
-      "source": "www.lottomatica.sport",
-      "published": "2026-12-19T19:44:00+00:00"
+      "title": "Wawrinka saluta il tennis - Ticinonline",
+      "source": "Ticinonline",
+      "published": "2026-12-19T23:05:20+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner ospite a San Siro per Milan-Como: l’incontro con Ibrahimovic e Cardinale - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-19T19:21:07+00:00"
+      "title": "Stan Wawrinka chiude definitivamente la sua carriera a Ginevra - blue News",
+      "source": "blue News",
+      "published": "2026-12-19T22:44:07+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Jannik Sinner a San Siro senza stampelle. Un luminare americano ipotizza il periodo del rientro - OA Sport",
+      "title": "Daniil Medvedev propone una soluzione per il calendario fitto: “Prendiamo spunto dalla F1” - OA Sport",
       "source": "OA Sport",
-      "published": "2026-12-19T19:03:30+00:00"
+      "published": "2026-12-19T22:24:03+00:00"
     },
     {
       "type": "news",
