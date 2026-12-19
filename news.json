@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:02:04.548142+00:00",
+  "updated_at": "2026-12-19T13:08:39.943282+00:00",
   "local_date": "2026-12-19",
   "articles": [
     {
@@ -61,9 +61,9 @@
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
+      "competition": "Premier League",
+      "home": "Liverpool",
+      "away": "Tottenham",
       "time": "18:30",
       "status": "TIMED",
       "status_label": "In programma",
@@ -75,9 +75,9 @@
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Liverpool",
-      "away": "Tottenham",
+      "competition": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
       "time": "18:30",
       "status": "TIMED",
       "status_label": "In programma",
@@ -117,100 +117,100 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt, per l'attacco spunta Camarsa - Sassuolo News",
-      "source": "Sassuolo News",
-      "published": "2026-12-19T00:56:06+00:00"
+      "title": "TRIBUNA.COM * SERIE A: «CALHANOGLU AD UN PASSO DAL RINNOVO CON L'INTER: FABRIZIO ROMANO RIVELA IL DETTAGLIO DECISIVO PER L'ACCORDO - www.agenziagiornalisticaopinione.it",
+      "source": "www.agenziagiornalisticaopinione.it",
+      "published": "2026-12-19T12:50:13+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Lecce contestato, Di Francesco non parla post-Inter: è a rischio esonero - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-18T22:36:22+00:00"
+      "title": "Calciomercato, l'ex Fiorentina Chiesa torna in Serie A: la destinazione - FiorentinaUno",
+      "source": "FiorentinaUno",
+      "published": "2026-12-19T12:45:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Napoli, Lucca e Rrhamani non sono in ritiro. Per entrambi il motivo è il mercato - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-18T22:32:09+00:00"
+      "title": "TRIBUNA.COM * SERIE A: «FLASH| RRAHMANI-NAPOLI, SARÀ ADDIO! IL KOSOVARO HA CHIESTO LA CESSIONE: SCELTO IL SUO PROSSIMO CLUB - www.agenziagiornalisticaopinione.it",
+      "source": "www.agenziagiornalisticaopinione.it",
+      "published": "2026-12-19T12:15:30+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato: la Juventus ci prova per Kovacic, il Milan sogna McTominay, il Fenerbahce spedisce Lukaku al Celta - Virgilio",
+      "title": "Napoli, Rrahmani ha chiesto la cessione al club - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-19T11:18:39+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Sinner a Milan-Como, Jannik torna a San Siro e i tifosi rossoneri tremano: precedenti da brividi - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-18T22:21:00+00:00"
+      "published": "2026-12-19T12:40:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Sport oggi in tv, la programmazione di sabato 19 dicembre: serie A, Premier, sci alpino e volley donne - Virgilio",
+      "title": "Lecce, Di Francesco verso l'addio dopo l'1-5 con l'Inter - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-19T12:12:10+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Fiorentina-Bologna: dove vedere la partita in tv e streaming, orario Serie A - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-19T11:30:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Bologna vs Napoli risultati, statistiche H2H | Calcio - Diretta",
+      "source": "Diretta",
+      "published": "2026-12-19T11:22:05+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Sinner a Milan-Como, Jannik torna a San Siro e i tifosi rossoneri tremano: precedenti da brividi - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-19T06:52:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Futuro Juve: l'intesa Carnevali-Spalletti, lo scenario che cambierebbe tutto e il nome più credibile - Tuttosport",
-      "source": "Tuttosport",
-      "published": "2026-12-19T06:38:24+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Women’s Champions League: Roma col Real, Juve col Paris FC - Sbircia la Notizia Magazine",
-      "source": "Sbircia la Notizia Magazine",
-      "published": "2026-12-19T05:08:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Coppe Nazionali Europee Live (19 dic 2026): Coppa Italia, Sorprese, Regola Rigori Diretti e Tabellone Big - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-19T02:02:54+00:00"
+      "published": "2026-12-19T12:40:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "David Lloyd Clubs, le sei tendenze wellness del 2027: tennis e padel sempre più centrali - Tennis Magazine Italia",
-      "source": "Tennis Magazine Italia",
-      "published": "2026-12-19T06:05:51+00:00"
+      "title": "Alexander Zverev: \"Sinner è un robot, è perfetto in tutto ciò che fa. Alcaraz è più creativo\" - Fanpage",
+      "source": "Fanpage",
+      "published": "2026-12-19T12:35:39+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Controsmorzata – Non eravamo pronti al ritorno di Serena Williams - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-19T06:00:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Coppa Davis 1976, Sky Sport Tennis celebra i 50 anni della prima storica vittoria azzurra - Digital-News.it",
-      "source": "Digital-News.it",
-      "published": "2026-12-19T05:00:00+00:00"
+      "title": "Il dato incredibile di Alcaraz in cui è il sesto migliore della storia - Punto de Break",
+      "source": "Punto de Break",
+      "published": "2026-12-19T12:09:36+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Olimpiadi di Brisbane 2032: Padel messo da parte? La FIP risponde e cerca di rassicurare… - Padel Magazine",
+      "title": "\"Sono convinto che Tapia non giocherà la prima partita\": il dietro le quinte della scelta tattica della Spagna in vista della finale dei Mondiali - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-18T19:55:53+00:00"
+      "published": "2026-12-19T12:04:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Press Padel Tour, Silenzi è d'oro: \"Ho dato tutto, Marcolin anche con la voce...\" - Adnkronos",
-      "source": "Adnkronos",
-      "published": "2026-12-18T16:59:43+00:00"
+      "title": "Jana Montes se ne va Babolat Dopo nove anni di collaborazione: una nuova fase per il giovane spagnolo - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-19T11:42:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 20: Momo González, meglio contro Di Nenno che con lui - Padel Magazine",
+      "title": "Retrospettiva 2026 – N. 19: Juanlu Esbrí, che raggiunge la top 20 dopo una stagione ricca di eventi - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-18T16:21:00+00:00"
+      "published": "2026-12-19T11:38:00+00:00"
     }
   ],
   "sources_ok": 5,
