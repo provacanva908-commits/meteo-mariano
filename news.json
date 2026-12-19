@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-19T13:08:39.943282+00:00",
+  "updated_at": "2026-12-19T17:38:28.577693+00:00",
   "local_date": "2026-12-19",
   "articles": [
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Milan",
+      "away": "Como 1907",
+      "time": "18:00",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 0,
+      "away_score": 0,
+      "is_live": true,
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "time": "18:30",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 0,
+      "away_score": 0,
+      "is_live": true,
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
+      "time": "18:30",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 0,
+      "away_score": 0,
+      "is_live": true,
+      "local_date": "2026-12-19"
+    },
     {
       "type": "match",
       "category": "CALCIO",
@@ -9,10 +51,10 @@
       "home": "Sassuolo",
       "away": "Parma",
       "time": "15:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 4,
+      "away_score": 1,
       "is_live": false,
       "local_date": "2026-12-19"
     },
@@ -23,10 +65,10 @@
       "home": "Man City",
       "away": "Hull City",
       "time": "16:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 2,
+      "away_score": 1,
       "is_live": false,
       "local_date": "2026-12-19"
     },
@@ -37,52 +79,10 @@
       "home": "Valencia",
       "away": "Espanyol",
       "time": "16:15",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-19"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Milan",
-      "away": "Como 1907",
-      "time": "18:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-19"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Liverpool",
-      "away": "Tottenham",
-      "time": "18:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-19"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
-      "time": "18:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 0,
+      "away_score": 2,
       "is_live": false,
       "local_date": "2026-12-19"
     },
@@ -117,79 +117,86 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «CALHANOGLU AD UN PASSO DAL RINNOVO CON L'INTER: FABRIZIO ROMANO RIVELA IL DETTAGLIO DECISIVO PER L'ACCORDO - www.agenziagiornalisticaopinione.it",
-      "source": "www.agenziagiornalisticaopinione.it",
-      "published": "2026-12-19T12:50:13+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato, l'ex Fiorentina Chiesa torna in Serie A: la destinazione - FiorentinaUno",
-      "source": "FiorentinaUno",
-      "published": "2026-12-19T12:45:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «FLASH| RRAHMANI-NAPOLI, SARÀ ADDIO! IL KOSOVARO HA CHIESTO LA CESSIONE: SCELTO IL SUO PROSSIMO CLUB - www.agenziagiornalisticaopinione.it",
-      "source": "www.agenziagiornalisticaopinione.it",
-      "published": "2026-12-19T12:15:30+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Napoli, Rrahmani ha chiesto la cessione al club - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-19T11:18:39+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Sinner a Milan-Como, Jannik torna a San Siro e i tifosi rossoneri tremano: precedenti da brividi - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-19T12:40:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Lecce, Di Francesco verso l'addio dopo l'1-5 con l'Inter - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-19T12:12:10+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Fiorentina-Bologna: dove vedere la partita in tv e streaming, orario Serie A - Calciomercato",
+      "title": "Serie A, Roma-Juventus - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-19T11:30:00+00:00"
+      "published": "2026-12-19T17:02:39+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Napoli, Rrahmani non convocato contro l’Atalanta: l’addio si avvicina, chi lo vuole, le cifre dell’operazione - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-19T16:50:14+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Rrahmani lascia Napoli e fantacalcio: trattativa in corso, scelto il sostituto - FantaMaster",
+      "source": "FantaMaster",
+      "published": "2026-12-19T14:27:13+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Juventus news | Rayan Ait-Nouri in pole position sulla sinistra (oggi sabato 19 dicembre 2026) - IlSussidiario.net",
+      "source": "IlSussidiario.net",
+      "published": "2026-12-19T14:10:47+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Bologna vs Napoli risultati, statistiche H2H | Calcio - Diretta",
-      "source": "Diretta",
-      "published": "2026-12-19T11:22:05+00:00"
+      "title": "Benevento-Pisa 4-1: Okereke firma una doppietta, Kouan decisivo - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-19T16:46:29+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Carrarese-Avellino 1-1: Cheddira pareggia su rigore all'89' - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-19T16:41:25+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Juve Stabia-Mantova 1-2: Silva firma il sorpasso al 90' - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-19T16:36:28+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Vicenza-Sudtirol 0-1: Burnete decide all'82' al Menti - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-19T16:31:25+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner a Milan-Como, Jannik torna a San Siro e i tifosi rossoneri tremano: precedenti da brividi - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-19T12:40:00+00:00"
+      "title": "Sinner, chi si rivede. Jannik tifoso a San Siro, e finalmente è senza stampelle - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-12-19T17:29:10+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Alexander Zverev: \"Sinner è un robot, è perfetto in tutto ciò che fa. Alcaraz è più creativo\" - Fanpage",
+      "title": "Sinner a San Siro per il suo Milan: in tribuna senza stampelle - Mediaset Infinity",
+      "source": "Mediaset Infinity",
+      "published": "2026-12-19T17:16:37+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Matthew Dellavedova: \"Giravo con 12mila euro nello zaino e ne spendevo 2 per mangiare. Così farò gli Australian Open” - Fanpage",
       "source": "Fanpage",
-      "published": "2026-12-19T12:35:39+00:00"
+      "published": "2026-12-19T16:54:30+00:00"
     },
     {
       "type": "news",
-      "category": "TENNIS",
-      "title": "Il dato incredibile di Alcaraz in cui è il sesto migliore della storia - Punto de Break",
-      "source": "Punto de Break",
-      "published": "2026-12-19T12:09:36+00:00"
+      "category": "PADEL",
+      "title": "I guadagni dai tornei del 2026: Tapia e Coello i più ricchi, sorpresa nel femminile - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-19T13:57:19+00:00"
     },
     {
       "type": "news",
@@ -201,16 +208,9 @@
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Jana Montes se ne va Babolat Dopo nove anni di collaborazione: una nuova fase per il giovane spagnolo - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-19T11:42:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 19: Juanlu Esbrí, che raggiunge la top 20 dopo una stagione ricca di eventi - Padel Magazine",
+      "title": "Jana Montes se ne va Babolat Dopo nove anni di collaborazione: una nuova fase per il giovane spagnolo - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-19T11:38:00+00:00"
+      "published": "2026-12-19T11:42:00+00:00"
     }
   ],
   "sources_ok": 5,
