@@ -1,48 +1,132 @@
 {
-  "updated_at": "2026-12-18T22:42:01.574677+00:00",
-  "local_date": "2026-12-18",
+  "updated_at": "2026-12-19T01:43:30.052487+00:00",
+  "local_date": "2026-12-19",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "time": "18:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 2,
-      "away_score": 6,
+      "home": "Sassuolo",
+      "away": "Parma",
+      "time": "15:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-18"
+      "local_date": "2026-12-19"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Bundesliga",
-      "home": "Bayern",
-      "away": "Bremen",
-      "time": "20:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 2,
-      "away_score": 0,
+      "competition": "Premier League",
+      "home": "Man City",
+      "away": "Hull City",
+      "time": "16:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-18"
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "time": "16:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-19"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Lecce",
-      "away": "Inter",
-      "time": "20:45",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 5,
+      "home": "Milan",
+      "away": "Como 1907",
+      "time": "18:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-18"
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
+      "time": "18:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "time": "18:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Serie A",
+      "home": "Roma",
+      "away": "Juventus",
+      "time": "20:45",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primera Division",
+      "home": "Barça",
+      "away": "Real Sociedad",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Lecce contestato, Di Francesco non parla post-Inter: è a rischio esonero - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-18T22:36:22+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Napoli, Lucca e Rrhamani non sono in ritiro. Per entrambi il motivo è il mercato - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-18T22:32:09+00:00"
     },
     {
       "type": "news",
@@ -54,23 +138,30 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Inter, Akanji verso il rinnovo: spunta il 2029 - StadioSport.it",
-      "source": "StadioSport.it",
-      "published": "2026-12-18T21:14:47+00:00"
+      "title": "Spalletti mangia il panettone, ma la Roma può ancora cambiare il suo Natale e quello della Juventus - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-18T21:50:44+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Inter, Baccin: \"Stiamo entrando nel vivo per il rinnovo di Calhanoglu. C'è fiducia\" - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-18T19:30:15+00:00"
+      "category": "CALCIO",
+      "title": "Milan – Como: DAZN o Sky? Canale TV, orario e dove vedere la Serie A in diretta - Goal.com",
+      "source": "Goal.com",
+      "published": "2026-12-19T01:30:42+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Torino news | Zarrella nel mirino, che cosa farà Mullen? (oggi venerdì 18 dicembre 2026) - IlSussidiario.net",
-      "source": "IlSussidiario.net",
-      "published": "2026-12-18T19:05:13+00:00"
+      "category": "CALCIO",
+      "title": "Milan - Como in Diretta Streaming | DAZN IT - DAZN",
+      "source": "DAZN",
+      "published": "2026-12-19T00:47:56+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Champions League: Aek-Galatasaray, al 92’ scoppia l’inferno, una sceneggiata, due rossi e maxirissa - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-18T22:43:59+00:00"
     },
     {
       "type": "news",
@@ -81,24 +172,10 @@
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Hellas Verona-Cremonese 2-2: Stückler risponde a Mosquera - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-18T21:51:24+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Lecce-Inter 1-5, pagelle: Dimarco magistrale, prima doppietta in A di Barella - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-12-18T21:50:03+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Lecce-Inter 1-5: Barella doppietta, i nerazzurri a -5 dalla Lazio - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-18T21:40:00+00:00"
+      "category": "TENNIS",
+      "title": "Toscana - Il beach tennis Uisp sfonda il muro dei 300 iscritti - UISP Nazionale",
+      "source": "UISP Nazionale",
+      "published": "2026-12-18T23:02:19+00:00"
     },
     {
       "type": "news",
@@ -110,22 +187,15 @@
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Chi saranno le wild-card degli Australian Open 2027? Kyrgios snobbato dagli organizzatori - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-18T20:37:41+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Tennis tavolo A1 femminile – La Brunetti batte anche il Quattro Mori ed è campione d’inverno - la Voce Di Mantova",
-      "source": "la Voce Di Mantova",
-      "published": "2026-12-18T20:23:11+00:00"
+      "title": "Tennis, al Villa Carpena parte il Master del Double Tour 2026 Under 10-12-14 - Corriere Romagna",
+      "source": "Corriere Romagna",
+      "published": "2026-12-18T20:57:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Olimpiadi di Brisbane 2032: Padel messo da parte? La FIP risponde e cerca di rassicurare… - padel-magazine.it",
-      "source": "padel-magazine.it",
+      "title": "Olimpiadi di Brisbane 2032: Padel messo da parte? La FIP risponde e cerca di rassicurare… - Padel Magazine",
+      "source": "Padel Magazine",
       "published": "2026-12-18T19:55:53+00:00"
     },
     {
