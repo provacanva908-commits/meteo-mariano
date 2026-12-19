@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:43:30.052487+00:00",
+  "updated_at": "2026-12-19T07:02:04.548142+00:00",
   "local_date": "2026-12-19",
   "articles": [
     {
@@ -117,6 +117,13 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
+      "title": "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt, per l'attacco spunta Camarsa - Sassuolo News",
+      "source": "Sassuolo News",
+      "published": "2026-12-19T00:56:06+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
       "title": "Lecce contestato, Di Francesco non parla post-Inter: è a rischio esonero - Calciomercato",
       "source": "Calciomercato",
       "published": "2026-12-18T22:36:22+00:00"
@@ -137,59 +144,52 @@
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Spalletti mangia il panettone, ma la Roma può ancora cambiare il suo Natale e quello della Juventus - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-18T21:50:44+00:00"
-    },
-    {
-      "type": "news",
       "category": "CALCIO",
-      "title": "Milan – Como: DAZN o Sky? Canale TV, orario e dove vedere la Serie A in diretta - Goal.com",
-      "source": "Goal.com",
-      "published": "2026-12-19T01:30:42+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Milan - Como in Diretta Streaming | DAZN IT - DAZN",
-      "source": "DAZN",
-      "published": "2026-12-19T00:47:56+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Champions League: Aek-Galatasaray, al 92’ scoppia l’inferno, una sceneggiata, due rossi e maxirissa - Virgilio",
+      "title": "Sport oggi in tv, la programmazione di sabato 19 dicembre: serie A, Premier, sci alpino e volley donne - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-18T22:43:59+00:00"
+      "published": "2026-12-19T06:52:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Le pagelle di Lecce-Inter: Barella 8,7, Lautaro 8,6 - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-18T22:08:26+00:00"
+      "title": "Futuro Juve: l'intesa Carnevali-Spalletti, lo scenario che cambierebbe tutto e il nome più credibile - Tuttosport",
+      "source": "Tuttosport",
+      "published": "2026-12-19T06:38:24+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Women’s Champions League: Roma col Real, Juve col Paris FC - Sbircia la Notizia Magazine",
+      "source": "Sbircia la Notizia Magazine",
+      "published": "2026-12-19T05:08:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Coppe Nazionali Europee Live (19 dic 2026): Coppa Italia, Sorprese, Regola Rigori Diretti e Tabellone Big - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-19T02:02:54+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Toscana - Il beach tennis Uisp sfonda il muro dei 300 iscritti - UISP Nazionale",
-      "source": "UISP Nazionale",
-      "published": "2026-12-18T23:02:19+00:00"
+      "title": "David Lloyd Clubs, le sei tendenze wellness del 2027: tennis e padel sempre più centrali - Tennis Magazine Italia",
+      "source": "Tennis Magazine Italia",
+      "published": "2026-12-19T06:05:51+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Quanti italiani in tabellone agli Australian Open 2027: presenza assottigliata dopo i forfait di Sinner e Berrettini - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-18T21:40:44+00:00"
+      "title": "Controsmorzata – Non eravamo pronti al ritorno di Serena Williams - Ubitennis",
+      "source": "Ubitennis",
+      "published": "2026-12-19T06:00:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis, al Villa Carpena parte il Master del Double Tour 2026 Under 10-12-14 - Corriere Romagna",
-      "source": "Corriere Romagna",
-      "published": "2026-12-18T20:57:00+00:00"
+      "title": "Coppa Davis 1976, Sky Sport Tennis celebra i 50 anni della prima storica vittoria azzurra - Digital-News.it",
+      "source": "Digital-News.it",
+      "published": "2026-12-19T05:00:00+00:00"
     },
     {
       "type": "news",
