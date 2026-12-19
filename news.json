@@ -1,45 +1,31 @@
 {
-  "updated_at": "2026-12-19T17:38:28.577693+00:00",
+  "updated_at": "2026-12-19T20:32:55.568613+00:00",
   "local_date": "2026-12-19",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Milan",
-      "away": "Como 1907",
-      "time": "18:00",
+      "home": "Roma",
+      "away": "Juventus",
+      "time": "20:45",
       "status": "IN_PLAY",
       "status_label": "LIVE",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "is_live": true,
       "local_date": "2026-12-19"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Liverpool",
-      "away": "Tottenham",
-      "time": "18:30",
+      "competition": "Primera Division",
+      "home": "Barça",
+      "away": "Real Sociedad",
+      "time": "21:00",
       "status": "IN_PLAY",
       "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 0,
-      "is_live": true,
-      "local_date": "2026-12-19"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
-      "time": "18:30",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
       "is_live": true,
       "local_date": "2026-12-19"
@@ -90,106 +76,127 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Roma",
-      "away": "Juventus",
-      "time": "20:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "home": "Milan",
+      "away": "Como 1907",
+      "time": "18:00",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 1,
       "is_live": false,
       "local_date": "2026-12-19"
     },
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Primera Division",
-      "home": "Barça",
-      "away": "Real Sociedad",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "competition": "Premier League",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "time": "18:30",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 2,
+      "away_score": 1,
+      "is_live": false,
+      "local_date": "2026-12-19"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
+      "time": "18:30",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 2,
+      "away_score": 0,
       "is_live": false,
       "local_date": "2026-12-19"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
+      "title": "Calciomercato Napoli, lo stop di Giovane riapre la scelta sugli esterni - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-19T20:25:17+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
       "title": "Serie A, Roma-Juventus - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-19T17:02:39+00:00"
+      "published": "2026-12-19T20:05:11+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Napoli, Rrahmani non convocato contro l’Atalanta: l’addio si avvicina, chi lo vuole, le cifre dell’operazione - Calciomercato",
+      "title": "Calciomercato Como, il rendimento in trasferta cambia la domanda per gennaio - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-19T20:05:09+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Roma, prima dei rinforzi Gasperini chiede più gol a Dybala - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-19T19:41:15+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Liverpool-Tottenham, De Zerbi beffato da Gapko e arbitro: è furioso al 90'. Tonali incanta, Chiesa pensa all’Italia - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-19T20:12:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Dove vedere Atalanta-Napoli in TV e streaming: orario, canale e formazioni - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-19T16:50:14+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Rrahmani lascia Napoli e fantacalcio: trattativa in corso, scelto il sostituto - FantaMaster",
-      "source": "FantaMaster",
-      "published": "2026-12-19T14:27:13+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Juventus news | Rayan Ait-Nouri in pole position sulla sinistra (oggi sabato 19 dicembre 2026) - IlSussidiario.net",
-      "source": "IlSussidiario.net",
-      "published": "2026-12-19T14:10:47+00:00"
+      "published": "2026-12-19T19:45:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Benevento-Pisa 4-1: Okereke firma una doppietta, Kouan decisivo - 365Scores",
+      "title": "Milan-Como 1-1: Pulisic sblocca, Nico Paz risponde al 62' - 365Scores",
       "source": "365Scores",
-      "published": "2026-12-19T16:46:29+00:00"
+      "published": "2026-12-19T19:30:34+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Carrarese-Avellino 1-1: Cheddira pareggia su rigore all'89' - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-19T16:41:25+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Juve Stabia-Mantova 1-2: Silva firma il sorpasso al 90' - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-19T16:36:28+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Vicenza-Sudtirol 0-1: Burnete decide all'82' al Menti - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-19T16:31:25+00:00"
+      "title": "Roma-Juventus: dove vedere la partita in TV e in streaming, orario e formazioni - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-19T18:30:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner, chi si rivede. Jannik tifoso a San Siro, e finalmente è senza stampelle - La Gazzetta dello Sport",
-      "source": "La Gazzetta dello Sport",
-      "published": "2026-12-19T17:29:10+00:00"
+      "title": "Pouille attacca Sinner e Alcaraz: “Faticano a battere Djokovic 39enne” - www.lottomatica.sport",
+      "source": "www.lottomatica.sport",
+      "published": "2026-12-19T19:44:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner a San Siro per il suo Milan: in tribuna senza stampelle - Mediaset Infinity",
-      "source": "Mediaset Infinity",
-      "published": "2026-12-19T17:16:37+00:00"
+      "title": "Sinner ospite a San Siro per Milan-Como: l’incontro con Ibrahimovic e Cardinale - Il Tennis Italiano",
+      "source": "Il Tennis Italiano",
+      "published": "2026-12-19T19:21:07+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Matthew Dellavedova: \"Giravo con 12mila euro nello zaino e ne spendevo 2 per mangiare. Così farò gli Australian Open” - Fanpage",
-      "source": "Fanpage",
-      "published": "2026-12-19T16:54:30+00:00"
+      "title": "Jannik Sinner a San Siro senza stampelle. Un luminare americano ipotizza il periodo del rientro - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-19T19:03:30+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "In palio 100.000 euro e un solo punto a partita: Scatena, Ferrandez, Sinama-Pongolle, Sainz, Zverev… riuniti a Monaco - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-19T18:30:38+00:00"
     },
     {
       "type": "news",
@@ -204,13 +211,6 @@
       "title": "\"Sono convinto che Tapia non giocherà la prima partita\": il dietro le quinte della scelta tattica della Spagna in vista della finale dei Mondiali - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-19T12:04:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Jana Montes se ne va Babolat Dopo nove anni di collaborazione: una nuova fase per il giovane spagnolo - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-19T11:42:00+00:00"
     }
   ],
   "sources_ok": 5,
