@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:28:51.791173+00:00",
+  "updated_at": "2026-12-20T02:17:41.675870+00:00",
   "local_date": "2026-12-20",
   "articles": [
     {
@@ -34,8 +34,8 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Venezia FC",
-      "away": "Monza",
+      "home": "Torino",
+      "away": "Cagliari",
       "time": "15:00",
       "status": "TIMED",
       "status_label": "In programma",
@@ -48,8 +48,8 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "Serie A",
-      "home": "Torino",
-      "away": "Cagliari",
+      "home": "Venezia FC",
+      "away": "Monza",
       "time": "15:00",
       "status": "TIMED",
       "status_label": "In programma",
@@ -117,6 +117,13 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
+      "title": "Calciomercato Napoli, lo stop di Giovane riapre la scelta sugli esterni - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-19T23:35:13+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
       "title": "Milan, Gila cambia il mercato: Ramos flop da 74 milioni, Krosche prepara il doppio colpo - Virgilio",
       "source": "Virgilio",
       "published": "2026-12-19T22:04:00+00:00"
@@ -131,65 +138,58 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: quale futuro per Camarda? A Napoli uscita pesante… - gazzettaGranata",
-      "source": "gazzettaGranata",
-      "published": "2026-12-19T21:01:17+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A: quale futuro per Camarda? A Napoli uscita pesante... - Toro News",
-      "source": "Toro News",
-      "published": "2026-12-19T21:00:57+00:00"
+      "title": "Serie A, Roma-Juventus - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-19T21:40:11+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Pronostico Fiorentina Bologna Serie A 20/12/2026- WordPress su Azure. - SportNews BetFlag",
-      "source": "SportNews BetFlag",
-      "published": "2026-12-19T23:15:00+00:00"
+      "title": "Le partite di oggi, domenica 20 dicembre 2026 | Calciomagazine - Calciomagazine",
+      "source": "Calciomagazine",
+      "published": "2026-12-20T00:14:25+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Roma, la maschera è caduta: Gasperini predica, la Juventus vince e la Sud presenta il conto - SportPress24",
-      "source": "SportPress24",
-      "published": "2026-12-19T23:14:57+00:00"
+      "title": "Aït-Nouri vuole lasciare il City, ma il club pensa solo a vendere - Tu Futbolero",
+      "source": "Tu Futbolero",
+      "published": "2026-12-19T23:58:08+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Roma, fischi a Dybala e squadra a rapporto dalla Sud: blackout Gasperini, notte surreale all’Olimpico - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-19T22:41:00+00:00"
+      "title": "Partite oggi, stasera e domani: guida alla Diretta TV - Calcio News 24",
+      "source": "Calcio News 24",
+      "published": "2026-12-19T23:54:45+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Liverpool-Tottenham, De Zerbi furioso con l'arbitro: \"Il rigore era netto\". Tonali incanta, Chiesa pensa all’Italia - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-19T21:19:00+00:00"
+      "title": "Pronostici di oggi 20 dicembre: Premier League, Serie A, Bundesliga, Liga, Coppa di Francia - InfoBetting",
+      "source": "InfoBetting",
+      "published": "2026-12-19T22:49:42+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Wawrinka saluta il tennis - Ticinonline",
-      "source": "Ticinonline",
-      "published": "2026-12-19T23:05:20+00:00"
+      "title": "Sinner tifoso a San Siro per Milan-Como: finalmente senza stampelle - Planetwin365 news",
+      "source": "Planetwin365 news",
+      "published": "2026-12-20T00:27:38+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Stan Wawrinka chiude definitivamente la sua carriera a Ginevra - blue News",
-      "source": "blue News",
-      "published": "2026-12-19T22:44:07+00:00"
+      "title": "Formula 1, Antonelli festeggia a Imola e Sinner gli manda un messaggio: “Orgoglioso di te” - Planetwin365 news",
+      "source": "Planetwin365 news",
+      "published": "2026-12-20T00:27:27+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Daniil Medvedev propone una soluzione per il calendario fitto: “Prendiamo spunto dalla F1” - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-19T22:24:03+00:00"
+      "title": "Sinner, oltre il tennis c’è il calcio: oggi sarà a San Siro per Milan-Como - Planetwin365 news",
+      "source": "Planetwin365 news",
+      "published": "2026-12-20T00:27:26+00:00"
     },
     {
       "type": "news",
