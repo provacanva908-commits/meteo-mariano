@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-20T18:55:54.402444+00:00",
+  "updated_at": "2026-12-20T22:14:17.525007+00:00",
   "local_date": "2026-12-20",
   "articles": [
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Serie A",
-      "home": "Genoa",
-      "away": "Udinese",
-      "time": "18:00",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 0,
-      "away_score": 2,
-      "is_live": true,
-      "local_date": "2026-12-20"
-    },
     {
       "type": "match",
       "category": "CALCIO",
@@ -115,81 +101,95 @@
       "local_date": "2026-12-20"
     },
     {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Serie A, Atalanta-Napoli LIVE dalle 20.45 - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-20T17:39:50+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Il Mattino - Meret verso l'addio a scadenza, tra Olivera e Spinazzola ci sarà una cessione a giugno - CalcioNapoli24",
-      "source": "CalcioNapoli24",
-      "published": "2026-12-20T17:00:01+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Juventus News | Carnevali vuole italiani: uno può arrivare a gennaio (oggi 20 dicembre 2026) - IlSussidiario.net",
-      "source": "IlSussidiario.net",
-      "published": "2026-12-20T16:21:38+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Genoa-Udinese LIVE, formazioni ufficiali: Osmajic sfida Zaniolo, la decisione su Solet - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-20T16:09:31+00:00"
-    },
-    {
-      "type": "news",
+      "type": "match",
       "category": "CALCIO",
-      "title": "Serie A: Genoa-Udinese 0-2 DIRETTA e FOTO - ANSA",
-      "source": "ANSA",
-      "published": "2026-12-20T18:38:53+00:00"
+      "competition": "Serie A",
+      "home": "Genoa",
+      "away": "Udinese",
+      "time": "18:00",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 0,
+      "away_score": 2,
+      "is_live": false,
+      "local_date": "2026-12-20"
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Palermo-Virtus Entella 5-0: Pohjanpalo doppietta, rosanero primi - 365Scores",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Como, la convocazione di Cassano apre una scelta per gennaio - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-20T20:48:45+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Napoli, tre partite in nove giorni cambiano il peso dei rinforzi - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-20T20:19:36+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Roma, dopo lo 0-3 il nodo è il raccordo tra centrocampo e attacco - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-20T19:21:30+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Atalanta-Napoli, formazioni ufficiali: De Bruyne in panchina - 365Scores",
       "source": "365Scores",
-      "published": "2026-12-20T18:29:27+00:00"
+      "published": "2026-12-20T19:06:27+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Atalanta-Napoli 2-2: Krstovic risponde a McTominay e Höjlund - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-20T21:46:21+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Giocatore sviene, l'arbitro non ferma il gioco e viene salvato... Dal portiere avversario - Eurosport.it",
+      "source": "Eurosport.it",
+      "published": "2026-12-20T21:12:58+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Partite oggi, stasera e domani: guida alla Diretta TV - Calcio News 24",
+      "source": "Calcio News 24",
+      "published": "2026-12-20T18:49:28+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
       "title": "United ultimo, il City rischia sanzioni pesanti: derby di Manchester in Championship nel 2027/28? - Sportmediaset",
       "source": "Sportmediaset",
-      "published": "2026-12-20T18:28:46+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Inter, Pio Esposito è l'attaccante più completo d'Europa: i dati - Sportmediaset",
-      "source": "Sportmediaset",
-      "published": "2026-12-20T18:08:00+00:00"
+      "published": "2026-12-20T18:40:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner, Parpiglia lancia l’allarme: rientro nel 2028? - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-20T17:52:24+00:00"
+      "title": "Jannik Sinner e Alberto Zangrillo hanno chiuso il rapporto? L’uscita a San Siro senza stampelle - TennisTalker Magazine",
+      "source": "TennisTalker Magazine",
+      "published": "2026-12-20T21:40:11+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis, festa per la Serie A1 - Sassari News",
-      "source": "Sassari News",
-      "published": "2026-12-20T17:52:00+00:00"
+      "title": "Alexander Zverev truffato per milioni di euro: cos’è successo al n.1 del mondo, la cifra esatta e Sutil arrestato - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-20T21:15:47+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tabacco trionfa da wild card al Challenger di Guanzate: 2° titolo in due settimane - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-20T17:38:00+00:00"
+      "title": "Chess Pong, Trieste si appassiona alla sfida tra scacchi e tennis tavolo - Il meridiano",
+      "source": "Il meridiano",
+      "published": "2026-12-20T21:00:13+00:00"
     },
     {
       "type": "news",
