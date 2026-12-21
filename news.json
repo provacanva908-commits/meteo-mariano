@@ -1,131 +1,103 @@
 {
-  "updated_at": "2026-12-21T17:14:05.307217+00:00",
-  "local_date": "2026-12-21",
+  "updated_at": "2026-12-21T23:39:34.802304+00:00",
+  "local_date": "2026-12-22",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Primeira Liga",
-      "home": "Rio Ave",
-      "away": "SL Benfica",
-      "time": "19:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-21"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-21"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "Famalicão",
-      "away": "Porto",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
       "time": "21:45",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-21"
+      "local_date": "2026-12-22"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Fiorentina News | Ballottaggio tra due profili “verdi” per la porta (oggi 21 dicembre 2026) - IlSussidiario.net",
+      "title": "Calciomercato, clamoroso scambio tra Inter e Roma: tre cessioni per la Juve, la rivelazione di Tresoldi sul Milan - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-21T22:47:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Napoli, André e il ritorno di un prestito: il punto di Gianluca Di Marzio - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-21T22:41:15+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Sky - Lucca lascia Napoli, vicino il suo trasferimento in Serie A - CalcioNapoli24",
+      "source": "CalcioNapoli24",
+      "published": "2026-12-21T22:30:40+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Napoli, Lucca vicino alla cessione: resterà in Serie A - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-21T22:25:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Sciame di api in campo, giocatori si buttano a terra per salvarsi: scene surreali in Benin - Eurosport.it",
+      "source": "Eurosport.it",
+      "published": "2026-12-21T22:07:02+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Perché il futuro di Ignazio Abate sarà la Champions League - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-21T20:47:11+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Quote retrocessione Serie A 2026/2027: chi andrà in B? - bwin",
+      "source": "bwin",
+      "published": "2026-12-21T20:10:32+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Calciomercato Inter news | Luis Henrique in uscita: ci pensa un’altra big? (oggi 21 dicembre 2026) - IlSussidiario.net",
       "source": "IlSussidiario.net",
-      "published": "2026-12-21T15:15:16+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Milan News | La priorità è il difensore, tutto su Tiago Gabriel e Sylla (21 dicembre 2026) - IlSussidiario.net",
-      "source": "IlSussidiario.net",
-      "published": "2026-12-21T14:40:19+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma - Chiesa vuole tornare in Serie A, anche i giallorossi tra le possibili destinazioni - Voce Giallorossa",
-      "source": "Voce Giallorossa",
-      "published": "2026-12-21T14:37:39+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Dovrebbe essere del Napoli il primo acquisto di gennaio. Strada in discesa per André - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-21T14:30:36+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Dybala, i numeri smontano le critiche: è ancora il faro tattico della Roma - Football-Magazine.it",
-      "source": "Football-Magazine.it",
-      "published": "2026-12-21T16:36:09+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Serie D, gir. A. La Sanremese ufficializza il nuovo allenatore! Tecnico greco per la panchina matuziana - Tuttocampo",
-      "source": "Tuttocampo",
-      "published": "2026-12-21T16:12:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Robin Peter nuovo allenatore dello Sturm Graz al posto di Ingolitsch - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-21T15:58:52+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Quando Zaniolo si accende, l’Udinese cambia faccia - Esquire",
-      "source": "Esquire",
-      "published": "2026-12-21T14:46:04+00:00"
+      "published": "2026-12-21T17:35:31+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Zverev: dal trionfo in Germania alla beffa da 2,8 milioni - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-21T16:55:27+00:00"
+      "title": "Sinner, rientro solo nel 2028? Nuovi rumors sui tempi di recupero (e ipotesi rottura con Zangrillo) - Il Messaggero",
+      "source": "Il Messaggero",
+      "published": "2026-12-21T23:16:06+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Jannik Sinner, quando torna in campo? L'obiettivo e la strada per il rientro (decisa con Zangrillo). «Prima tappa Doha» - Leggo.it",
-      "source": "Leggo.it",
-      "published": "2026-12-21T16:48:35+00:00"
+      "title": "Calendario Atp 2027: le date di tutti i tornei dall'Australian Open alle Finals di Torino - Today",
+      "source": "Today",
+      "published": "2026-12-21T22:42:01+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis, Sinner saluta il 2026: “Sto lavorando più di prima” - Askanews",
-      "source": "Askanews",
-      "published": "2026-12-21T16:39:38+00:00"
+      "title": "Nadal, super esibizione a Las Vegas: ecco il top 5 che sfiderà a febbraio - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-21T21:47:05+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Hexagon World Series: Paquito Navarro e Jon Sanz si riuniscono sotto l'egida di Playtomic. - padel-magazine.it",
-      "source": "padel-magazine.it",
+      "title": "Hexagon World Series: Paquito Navarro e Jon Sanz si riuniscono sotto l'egida di Playtomic. - Padel Magazine",
+      "source": "Padel Magazine",
       "published": "2026-12-21T16:43:27+00:00"
     },
     {
