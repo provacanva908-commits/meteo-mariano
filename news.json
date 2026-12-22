@@ -1,97 +1,90 @@
 {
-  "updated_at": "2026-12-22T18:42:35.563057+00:00",
-  "local_date": "2026-12-22",
+  "updated_at": "2026-12-22T23:35:30.937750+00:00",
+  "local_date": "2026-12-23",
   "articles": [
     {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "Sporting CP",
-      "away": "Estoril Praia",
-      "time": "21:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-22"
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "La Lazio vince la Supercoppa Italiana: 2-1 all'Inter con super Isaksen - Calciomercato.com",
+      "source": "Calciomercato.com",
+      "published": "2026-12-22T21:55:27+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma, Gasperini vuole un esterno e “vota” il fedelissimo Lookman: a quota 2,00 il nigeriano è pronto a lasciare l’Atletico - Agipronews",
-      "source": "Agipronews",
-      "published": "2026-12-22T17:57:23+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Ausilio verso il Tottenham, chi può prendere dalla Serie A: da Bonny e Varela a Jashari, i nomi - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-22T17:38:04+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato invernale in Italia: si apre il 28 dicembre - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-22T17:12:59+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Cagliari, rossoblù dentro il giro di attaccanti in Serie A | Tutti i dettagli - Cagliaripad.it",
-      "source": "Cagliaripad.it",
-      "published": "2026-12-22T16:33:24+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Newcastle vs Manchester City in diretta streaming: dove vederla gratis in HD (Premier League) | All Football - 懂球帝",
+      "title": "Romano: Endrick vuole solo il Milan, il Galatasaray non è in trattativa - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-22T16:40:22+00:00"
+      "published": "2026-12-22T21:19:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Roma, si riapre una pista in Serie A per l’attacco - Pagine Romaniste",
+      "source": "Pagine Romaniste",
+      "published": "2026-12-22T20:30:40+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Inter-Lazio, moviola LIVE: Zielinski chiede un rigore - Calciomercato.com",
+      "source": "Calciomercato.com",
+      "published": "2026-12-22T20:17:07+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Maradona, condannati i tre medici per la sua morte: 10 anni a Luque, 9 a Cosachov, 8 a Forlini - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-12-22T15:57:40+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Partite oggi, stasera e domani: guida alla Diretta TV - Calcio News 24",
-      "source": "Calcio News 24",
-      "published": "2026-12-22T15:47:11+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Saudi Pro League: Al Ahli, Pusic non promette la Supercoppa: «La sconfitta con il Sundowns è stata una svolta» - 懂球帝",
+      "title": "Serie A: Provedel: «Complimenti alla Lazio, Mandas è stato decisivo» - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-22T15:38:00+00:00"
+      "published": "2026-12-22T22:57:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "La sconfitta con la Lazio è un altro segnale: questa Inter è scarica e soffre sempre, non solo con le big. I compiti a casa per Chivu e Marotta - Calciomercato.com",
+      "source": "Calciomercato.com",
+      "published": "2026-12-22T22:46:36+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Gattuso: «Gioia immensa», la Lazio si prende la Supercoppa - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-22T22:44:45+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Le pagelle di Inter-Lazio: Isaksen 8,4, Zaccagni 8,2 - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-22T22:16:30+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sassari, musica a bordo degli autobus Atp: alla chitarra il sindaco Giuseppe Mascia - La Nuova Sardegna",
-      "source": "La Nuova Sardegna",
-      "published": "2026-12-22T18:22:06+00:00"
+      "title": "Camila Giorgi ospite del Circolo Tennis Lanciano, che si assicura l'impianto sportivo di via Santo Spirito per altri 12 anni - ChietiToday",
+      "source": "ChietiToday",
+      "published": "2026-12-22T22:12:43+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner, cosa si nasconde dietro il suo messaggio? «Tutto fa parte del percorso». Ma un'incognita spaventa - Il Mattino",
-      "source": "Il Mattino",
-      "published": "2026-12-22T18:10:16+00:00"
+      "title": "Alcaraz, il 'più spettacolare' dell'anno: nessuno ha colpi più grandi di lui - Punto de Break",
+      "source": "Punto de Break",
+      "published": "2026-12-22T21:59:50+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "ITIA: squalifica di sette anni per Akira Santillan - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-22T17:40:09+00:00"
+      "title": "Più contributi per tennis e nuoto, flessione per la Federcalcio - Zerouno TV",
+      "source": "Zerouno TV",
+      "published": "2026-12-22T21:26:18+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "La Rafa Nadal Academy consolida la sua presenza nel circuito internazionale di padel con tre tornei nel 2027 - Rafa Nadal Academy",
+      "source": "Rafa Nadal Academy",
+      "published": "2026-12-22T16:38:26+00:00"
     },
     {
       "type": "news",
@@ -105,14 +98,7 @@
       "category": "PADEL",
       "title": "Premier Padel e FIP svelano il calendario 2027: 25 tornei in 16 Paesi e tre nuove tappe internazionali - FRV News Magazine",
       "source": "FRV News Magazine",
-      "published": "2026-12-22T15:18:16+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Nasce Playtomic Team, la squadra che rappresenterà milioni di giocatori - padelmagazine.it",
-      "source": "padelmagazine.it",
-      "published": "2026-12-22T13:34:55+00:00"
+      "published": "2026-12-22T15:37:13+00:00"
     }
   ],
   "sources_ok": 5,
