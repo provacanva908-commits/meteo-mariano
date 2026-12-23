@@ -1,83 +1,90 @@
 {
-  "updated_at": "2026-12-22T23:35:30.937750+00:00",
+  "updated_at": "2026-12-23T03:39:10.939893+00:00",
   "local_date": "2026-12-23",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "La Lazio vince la Supercoppa Italiana: 2-1 all'Inter con super Isaksen - Calciomercato.com",
-      "source": "Calciomercato.com",
+      "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 22 dicembre - TUTTOmercatoWEB",
+      "source": "TUTTOmercatoWEB",
+      "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Juventus. Gatti nel mirino di Allegri: a 2,50 la cessione a gennaio, in quota probabile anche l’addio di Zhegrova - Agipronews",
+      "source": "Agipronews",
+      "published": "2026-12-22T23:04:10+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-22T22:30:37+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "La Lazio vince la Supercoppa Italiana: 2-1 all'Inter con super Isaksen - Calciomercato",
+      "source": "Calciomercato",
       "published": "2026-12-22T21:55:27+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Romano: Endrick vuole solo il Milan, il Galatasaray non è in trattativa - 懂球帝",
+      "category": "CALCIO",
+      "title": "Centrocampista di 166 cm annulla una stella di 187 cm: il Vissel Kobe U18 vince il titolo nazionale - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-22T21:19:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma, si riapre una pista in Serie A per l’attacco - Pagine Romaniste",
-      "source": "Pagine Romaniste",
-      "published": "2026-12-22T20:30:40+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Inter-Lazio, moviola LIVE: Zielinski chiede un rigore - Calciomercato.com",
-      "source": "Calciomercato.com",
-      "published": "2026-12-22T20:17:07+00:00"
+      "published": "2026-12-23T01:17:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Serie A: Provedel: «Complimenti alla Lazio, Mandas è stato decisivo» - 懂球帝",
+      "title": "Serie A: Gattuso: «Se li becco a rilassarsi, li ammazzo» - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-22T22:57:00+00:00"
+      "published": "2026-12-23T01:01:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "La sconfitta con la Lazio è un altro segnale: questa Inter è scarica e soffre sempre, non solo con le big. I compiti a casa per Chivu e Marotta - Calciomercato.com",
-      "source": "Calciomercato.com",
-      "published": "2026-12-22T22:46:36+00:00"
+      "title": "Byun Sung-hwan: «Congratulazioni sincere al Suwon per la promozione, mi sono tolto un peso» - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-23T00:44:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Gattuso: «Gioia immensa», la Lazio si prende la Supercoppa - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-22T22:44:45+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Le pagelle di Inter-Lazio: Isaksen 8,4, Zaccagni 8,2 - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-22T22:16:30+00:00"
+      "title": "Inter, Juve, Milan, Napoli, Roma & Italiane in Europa: Calendario e Diretta - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-23T00:33:03+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
       "title": "Camila Giorgi ospite del Circolo Tennis Lanciano, che si assicura l'impianto sportivo di via Santo Spirito per altri 12 anni - ChietiToday",
       "source": "ChietiToday",
-      "published": "2026-12-22T22:12:43+00:00"
+      "published": "2026-12-23T03:19:09+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Alcaraz, il 'più spettacolare' dell'anno: nessuno ha colpi più grandi di lui - Punto de Break",
+      "title": "Il tennis infligge la seconda sanzione più severa per doping della storia - Punto de Break",
       "source": "Punto de Break",
-      "published": "2026-12-22T21:59:50+00:00"
+      "published": "2026-12-22T23:13:46+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Più contributi per tennis e nuoto, flessione per la Federcalcio - Zerouno TV",
-      "source": "Zerouno TV",
-      "published": "2026-12-22T21:26:18+00:00"
+      "title": "Sintesi - Pouille - Lamasine - Nitto ATP Finals Singolare Maschile - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-12-22T22:24:25+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Padel, il calendario 2027 della Premier Padel si arricchisce, 25 tornei in 16 Paesi - Napoli Magazine",
+      "source": "Napoli Magazine",
+      "published": "2026-12-22T17:00:05+00:00"
     },
     {
       "type": "news",
@@ -92,13 +99,6 @@
       "title": "Premier Padel: svelato l’attesissimo calendario 2027 - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-22T16:35:42+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Premier Padel e FIP svelano il calendario 2027: 25 tornei in 16 Paesi e tre nuove tappe internazionali - FRV News Magazine",
-      "source": "FRV News Magazine",
-      "published": "2026-12-22T15:37:13+00:00"
     }
   ],
   "sources_ok": 5,
