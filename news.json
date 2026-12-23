@@ -1,83 +1,97 @@
 {
-  "updated_at": "2026-12-23T17:50:07.183366+00:00",
+  "updated_at": "2026-12-23T22:27:57.900698+00:00",
   "local_date": "2026-12-23",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Mercato Juventus, decisa la prima cessione: il campione piace al Napoli - Sportal.it",
-      "source": "Sportal.it",
-      "published": "2026-12-23T16:33:49+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Inter, Stones può già tornare in Premier: Chivu perde Dimarco e Marotta prepara il mercato \"senza ansia\" - Virgilio",
+      "title": "Calciomercato, il caso Mastantuono mette nei guai anche il Milan. La Juve pensa a un doppio colpo, l’Inter si “difende” - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-23T15:36:00+00:00"
+      "published": "2026-12-23T22:20:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Lotito offre il rinnovo fino al 2029 a Gattuso alla Lazio - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-23T15:13:26+00:00"
+      "title": "Serie A, chi è stato il miglior acquisto? E la peggior delusione? - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-12-23T21:10:57+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Udinese News | Tchatchoua può tornare in Serie A, Ebosse verso l’addio (23 dicembre 2026) - IlSussidiario.net",
-      "source": "IlSussidiario.net",
-      "published": "2026-12-23T15:10:46+00:00"
+      "title": "Futuro Rrahmani, possibile cessione in Serie A? Retroscena Inter - Tutto Napoli",
+      "source": "Tutto Napoli",
+      "published": "2026-12-23T20:30:42+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Napoli, che cosa manca al possibile rientro di Rao dal Pisa - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-23T20:29:48+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Il Manchester United chiede Bremer: la Juve fissa 50 milioni - Tu Futbolero",
+      "title": "Ekitike, tempi più lunghi: non tornerà prima di febbraio - Tu Futbolero",
       "source": "Tu Futbolero",
-      "published": "2026-12-23T16:55:52+00:00"
+      "published": "2026-12-23T20:57:36+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Serie A: Lotito: «Non devo convincere i tifosi a tornare, i risultati parlano da soli» - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-23T16:46:00+00:00"
+      "title": "Gli impegni dell'Inter a gennaio 2027: il calendario nerazzurro - Inter.it",
+      "source": "Inter.it",
+      "published": "2026-12-23T20:24:07+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Premier League: Arteta: Richiamare Nwaneri a gennaio? Abbiamo l'opzione e siamo aperti - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-23T16:46:00+00:00"
+      "title": "Calciomercato Juventus, Zhegrova: che cosa dicono i cambi di Spalletti - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-23T20:03:45+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Liverpool, Andoni Iraola annuncia il ritorno di Giovanni Leoni: \"Presto sarà con noi\". Quando scenderà in campo e cosa filtra su Inter e Milan - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-23T16:35:49+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "\"Avete mai visto Sinner fare un discorso diverso? Le sue dichiarazioni sono sempre le stesse. Chi si azzarda a provocarlo? Nessuno, hanno paura\": così Panatta - Il Fatto Quotidiano",
-      "source": "Il Fatto Quotidiano",
-      "published": "2026-12-23T17:39:32+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Alcaraz mette nel mirino Sinner, Carlos vuole togliere un record storico a Jannik e prendersi la vendetta sull’Italia - Virgilio",
+      "title": "Leao, in Turchia è un fallimento totale: il Galatasaray pensa anche a Lang. Il ritorno in Italia non è impossibile - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-23T17:34:00+00:00"
+      "published": "2026-12-23T20:02:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Pegula spiega la differenza tra circuito ATP e WTA: “Nessuna come Sinner e Alcaraz”. I dettagli - Lottomatica.Sport",
-      "source": "Lottomatica.Sport",
-      "published": "2026-12-23T17:29:25+00:00"
+      "title": "Tennis, Joao Fonseca rinuncia all’Atp 250 Brisbane: quando può rientrare - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-23T22:11:53+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Six Kings Slam, la gaffe con Musetti e Medvedev e l’appello disperato ad Alcaraz e Zverev: “Hanno torturato mio padre” - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-23T21:29:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "SuperTennis Awards 2026, Cobolli ed Errani sul tetto del tennis italiano: tutti i premiati - Il Messaggero",
+      "source": "Il Messaggero",
+      "published": "2026-12-23T21:13:28+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Premier Padel e FIP, svolta nel 2027: tutte le novità - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-23T19:04:18+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "A quali tornei di padel puoi partecipare nel 2027 in base al tuo ranking FFT? Da P25 a P3000 - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-23T18:44:00+00:00"
     },
     {
       "type": "news",
@@ -85,20 +99,6 @@
       "title": "Padel 2027: Sei modifiche al regolamento FFT che devi conoscere prima di riprendere le competizioni - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-23T17:16:25+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Dopo il tennis, gli organizzatori del Brest Open si avventurano ora nel mondo del padel internazionale. - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-23T16:02:43+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Calendario FIP 2027: rivelate le date europee, il torneo di Lione prende forma e in programma sei tornei FIP Platinum - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-23T16:01:42+00:00"
     }
   ],
   "sources_ok": 5,
