@@ -1,83 +1,97 @@
 {
-  "updated_at": "2026-12-24T02:53:43.273326+00:00",
+  "updated_at": "2026-12-24T09:56:35.372336+00:00",
   "local_date": "2026-12-24",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato, il caso Mastantuono mette nei guai anche il Milan. La Juve pensa a un doppio colpo, l’Inter si “difende” - Virgilio",
+      "title": "Calciomercato Napoli, due giovanissimi centrocampisti nel mirino: sondaggi per Rispoli e Biondini - CalcioNapoli24",
+      "source": "CalcioNapoli24",
+      "published": "2026-12-24T09:30:01+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Meret in scadenza, nessun segnale sul rinnovo: il Napoli punta Morisco del Coritiba - MondoNapoli",
+      "source": "MondoNapoli",
+      "published": "2026-12-24T09:02:20+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Napoli, piace Biondini: la richiesta dell’Empoli - Gonfia la Rete",
+      "source": "Gonfia la Rete",
+      "published": "2026-12-24T08:25:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato di gennaio, come cambia la Serie A: le mosse delle big squadra per squadra - Lifestyleblog.it",
+      "source": "Lifestyleblog.it",
+      "published": "2026-12-24T08:18:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Lazio, Lotito non cambia mai: bordate a Sarri e tifosi, poi cita Kant. Real e Atletico su Mandas, Gattuso trema - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-23T22:20:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Serie A, chi è stato il miglior acquisto? E la peggior delusione? - La Gazzetta dello Sport",
-      "source": "La Gazzetta dello Sport",
-      "published": "2026-12-23T21:10:57+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Esclusiva: Scamacca può partire in assenza di rinnovo. Piace anche al Milan - Alfredo Pedullà",
-      "source": "Alfredo Pedullà",
-      "published": "2026-12-23T21:10:45+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Futuro Rrahmani, possibile cessione in Serie A? Retroscena Inter - Tutto Napoli",
-      "source": "Tutto Napoli",
-      "published": "2026-12-23T20:30:42+00:00"
+      "published": "2026-12-24T09:52:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Rassegna del mattino: Cristiano Ronaldo solleva il 38° trofeo in carriera, l'Al Nassr vince la Supercoppa saudita - 懂球帝",
+      "title": "Kuching City 2026/27 (Super League malese) – Ajdin Mujagic (4 gol) - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-23T23:00:00+00:00"
+      "published": "2026-12-24T09:49:26+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Saudi Pro League: L'AD dell'Al Nassr: Cristiano Ronaldo è ancora il migliore al mondo - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-23T22:33:00+00:00"
+      "title": "Napoli, Allegri trova Rao sotto l’albero: il piano per il talento dell’Under 20 che può scalzare il ribelle Lang - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-24T09:33:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Sportitalia - Il Manchester United si informa sulla situazione di Bremer: la posizione della Juventus, che fissa il prezzo - Calciomercato",
+      "title": "Newcastle-Manchester City pronostico e quote: la chicca sul match - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-23T22:29:33+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Ekitike, tempi più lunghi: non tornerà prima di febbraio - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-23T20:57:36+00:00"
+      "published": "2026-12-24T09:27:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Camila Giorgi ospite del Circolo Tennis Lanciano, che si assicura l'impianto sportivo di via Santo Spirito per altri 12 anni - ChietiToday",
-      "source": "ChietiToday",
-      "published": "2026-12-24T01:07:38+00:00"
+      "title": "Trofeo FITP 2026, undici circoli sardi nelle classifiche nazionali - FITP",
+      "source": "FITP",
+      "published": "2026-12-24T09:52:50+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Martina Franca: la festa del tennis e l’esibizione Pellegrino-Basile - Noi Notizie.",
-      "source": "Noi Notizie.",
-      "published": "2026-12-24T00:34:15+00:00"
+      "title": "Tennis: Sinner \"Buon Natale a tutti, ci vediamo in campo nel 2027\" - Quotidiano Nazionale",
+      "source": "Quotidiano Nazionale",
+      "published": "2026-12-24T09:50:07+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner a Città Sant'Angelo per il funerale della mamma di Ciccone - Abruzzo Popolare",
-      "source": "Abruzzo Popolare",
-      "published": "2026-12-23T23:07:18+00:00"
+      "title": "Sinner, gli auguri di Buon Natale pieni di speranza: “Ci vediamo nel 2027 in campo” - VIDEO - www.lottomatica.sport",
+      "source": "www.lottomatica.sport",
+      "published": "2026-12-24T09:44:08+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Da Guichard a Pillon: le principali promesse del padel francese nel 2026 - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-24T07:42:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Padel Barrio apre i battenti nella regione della Loira con quattro piste al coperto e un'atmosfera tipicamente spagnola - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-24T06:30:00+00:00"
     },
     {
       "type": "news",
@@ -85,20 +99,6 @@
       "title": "Premier Padel e FIP, svolta nel 2027: tutte le novità - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-23T19:04:18+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "A quali tornei di padel puoi partecipare nel 2027 in base al tuo ranking FFT? Da P25 a P3000 - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-23T18:44:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Padel 2027: Sei modifiche al regolamento FFT che devi conoscere prima di riprendere le competizioni - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-23T17:16:25+00:00"
     }
   ],
   "sources_ok": 5,
