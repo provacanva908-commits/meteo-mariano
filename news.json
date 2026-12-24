@@ -1,83 +1,90 @@
 {
-  "updated_at": "2026-12-24T17:09:29.389987+00:00",
+  "updated_at": "2026-12-24T21:59:45.684526+00:00",
   "local_date": "2026-12-24",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «SVOLTA RABIOT AL MILAN: RINNOVO A UN PASSO E UNA DATA CERCHIATA IN ROSSO - www.agenziagiornalisticaopinione.it",
-      "source": "www.agenziagiornalisticaopinione.it",
-      "published": "2026-12-24T16:59:41+00:00"
+      "title": "Calciomercato Napoli, André e lo scambio dei documenti: cosa resta alla firma - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-24T20:27:39+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "La logica sul mercato uno dei segreti della Lazio vincente - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-24T16:35:08+00:00"
+      "title": "DAZN, Blavatnik valuta la cessione o il merger con Disney: l'impatto sulla Serie A - CalcioNapoli24",
+      "source": "CalcioNapoli24",
+      "published": "2026-12-24T20:00:01+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Quando il Sassuolo fa muro sul mercato: Thorstvedt e il retroscena del telefono spento - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-24T16:34:31+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Osmajic, Varela e l'importanza dello scouting anche nel mercato di oggi - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-24T16:33:03+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Super Copa: Risultati Live, Calendario e Classifiche - 365Scores",
+      "title": "Insigne rinnova con la Sampdoria: contratto fino al 2028 - 365Scores",
       "source": "365Scores",
-      "published": "2026-12-24T16:13:56+00:00"
+      "published": "2026-12-24T19:11:12+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Serie A: Bologna, c'è il rinnovo di un ex Toro? Il Como vende... - Toro News",
+      "source": "Toro News",
+      "published": "2026-12-24T19:00:46+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Lecce, a sorpresa spunta Bonucci per la panchina dopo Di Francesco - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-24T15:29:16+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Saudi Pro League: Onuachu verso l'Al Shabab: affare da 5 milioni di euro - 懂球帝",
+      "title": "Serie A, Barella, Zaccagni e Woltemade tra i sei candidati al Player of the Month di dicembre - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-24T15:10:00+00:00"
+      "published": "2026-12-24T19:47:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Premier, da Donnarumma a Tonali e Kayode: Boxing Day del riscatto per gli azzurri. Palestra scalpita - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-24T14:30:00+00:00"
+      "title": "Diego Moreira costa al Milan 51 milioni fissi e fino a 14 di bonus - Tu Futbolero",
+      "source": "Tu Futbolero",
+      "published": "2026-12-24T19:41:05+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "L'Everton punta Farès Ghedjemis: affare da 17 milioni per l'esterno del Frosinone - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-24T19:31:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Insigne rinnova con la Sampdoria: contratto fino al 2028 - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-24T19:11:12+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis: Tyra Grant si separa dall’allenatore Matteo Donati. L’annuncio - OA Sport",
-      "source": "OA Sport",
-      "published": "2026-12-24T17:04:22+00:00"
+      "title": "Dove giocheranno gli italiani nei tornei ATP e WTA a inizio 2027 prima dell’Australian Open? Le scelte di Cobolli, Musetti e degli altri azzurri - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2026-12-24T20:53:38+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "C'è tanta Sicilia nei Supertennis Awards - FITP",
-      "source": "FITP",
-      "published": "2026-12-24T16:57:38+00:00"
+      "title": "Australian Open, le finali più sorprendenti: Djokovic, Federer e Sinner | DAZN News Italia - DAZN",
+      "source": "DAZN",
+      "published": "2026-12-24T20:37:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner fa gli auguri ai tifosi e poi lancia un segnale: \"Ci vediamo molto presto\" - Il Fatto Quotidiano",
-      "source": "Il Fatto Quotidiano",
-      "published": "2026-12-24T16:48:41+00:00"
+      "title": "Il bilancio di Binaghi: “2026 ricco di successi per il tennis italiano nonostante gli infortuni” - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2026-12-24T20:26:23+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Retrospettiva 2026 – N. 13: Gonza Alfonso, dal 31° posto nella classifica mondiale alla finale con Libaak - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-24T17:40:46+00:00"
     },
     {
       "type": "news",
@@ -92,13 +99,6 @@
       "title": "FIP Argento Caen – La prima coppia francese già registrata nel 2017, e non una coppia qualsiasi: Mansart / Dardaine - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-24T14:46:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Simone Cremona «Si può vincere anche dalla panchina. E bisogna educare i giovani sui cambi di coppia - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-24T10:55:50+00:00"
     }
   ],
   "sources_ok": 5,
