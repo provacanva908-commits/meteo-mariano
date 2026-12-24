@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T22:27:57.900698+00:00",
-  "local_date": "2026-12-23",
+  "updated_at": "2026-12-24T02:53:43.273326+00:00",
+  "local_date": "2026-12-24",
   "articles": [
     {
       "type": "news",
@@ -19,16 +19,37 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
+      "title": "Esclusiva: Scamacca può partire in assenza di rinnovo. Piace anche al Milan - Alfredo Pedullà",
+      "source": "Alfredo Pedullà",
+      "published": "2026-12-23T21:10:45+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
       "title": "Futuro Rrahmani, possibile cessione in Serie A? Retroscena Inter - Tutto Napoli",
       "source": "Tutto Napoli",
       "published": "2026-12-23T20:30:42+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, che cosa manca al possibile rientro di Rao dal Pisa - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-23T20:29:48+00:00"
+      "category": "CALCIO",
+      "title": "Rassegna del mattino: Cristiano Ronaldo solleva il 38° trofeo in carriera, l'Al Nassr vince la Supercoppa saudita - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-23T23:00:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Saudi Pro League: L'AD dell'Al Nassr: Cristiano Ronaldo è ancora il migliore al mondo - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-23T22:33:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Sportitalia - Il Manchester United si informa sulla situazione di Bremer: la posizione della Juventus, che fissa il prezzo - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-23T22:29:33+00:00"
     },
     {
       "type": "news",
@@ -39,45 +60,24 @@
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Gli impegni dell'Inter a gennaio 2027: il calendario nerazzurro - Inter.it",
-      "source": "Inter.it",
-      "published": "2026-12-23T20:24:07+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Calciomercato Juventus, Zhegrova: che cosa dicono i cambi di Spalletti - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-23T20:03:45+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Leao, in Turchia è un fallimento totale: il Galatasaray pensa anche a Lang. Il ritorno in Italia non è impossibile - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-23T20:02:00+00:00"
+      "category": "TENNIS",
+      "title": "Camila Giorgi ospite del Circolo Tennis Lanciano, che si assicura l'impianto sportivo di via Santo Spirito per altri 12 anni - ChietiToday",
+      "source": "ChietiToday",
+      "published": "2026-12-24T01:07:38+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis, Joao Fonseca rinuncia all’Atp 250 Brisbane: quando può rientrare - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-23T22:11:53+00:00"
+      "title": "Martina Franca: la festa del tennis e l’esibizione Pellegrino-Basile - Noi Notizie.",
+      "source": "Noi Notizie.",
+      "published": "2026-12-24T00:34:15+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Six Kings Slam, la gaffe con Musetti e Medvedev e l’appello disperato ad Alcaraz e Zverev: “Hanno torturato mio padre” - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-23T21:29:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "SuperTennis Awards 2026, Cobolli ed Errani sul tetto del tennis italiano: tutti i premiati - Il Messaggero",
-      "source": "Il Messaggero",
-      "published": "2026-12-23T21:13:28+00:00"
+      "title": "Sinner a Città Sant'Angelo per il funerale della mamma di Ciccone - Abruzzo Popolare",
+      "source": "Abruzzo Popolare",
+      "published": "2026-12-23T23:07:18+00:00"
     },
     {
       "type": "news",
@@ -89,8 +89,8 @@
     {
       "type": "news",
       "category": "PADEL",
-      "title": "A quali tornei di padel puoi partecipare nel 2027 in base al tuo ranking FFT? Da P25 a P3000 - padel-magazine.it",
-      "source": "padel-magazine.it",
+      "title": "A quali tornei di padel puoi partecipare nel 2027 in base al tuo ranking FFT? Da P25 a P3000 - Padel Magazine",
+      "source": "Padel Magazine",
       "published": "2026-12-23T18:44:00+00:00"
     },
     {
