@@ -1,83 +1,69 @@
 {
-  "updated_at": "2026-12-25T09:24:47.864273+00:00",
+  "updated_at": "2026-12-25T16:46:11.846742+00:00",
   "local_date": "2026-12-25",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra - AreaNapoli",
-      "source": "AreaNapoli",
-      "published": "2026-12-25T08:44:00+00:00"
+      "title": "🧨 Palermo, il primo acquisto arriva dalla Serie A? Pronto il COLPACCIO per la difesa - Pianeta Serie B",
+      "source": "Pianeta Serie B",
+      "published": "2026-12-25T16:32:51+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, André e lo scambio dei documenti: cosa resta alla firma - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-25T07:52:30+00:00"
+      "title": "Ghedjemis può lasciare la Serie A? L'Everton sfida il Monaco, quando chiede il Frosinone - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-25T16:11:06+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Varela-Napoli, doppio incontro prima di Natale. Fabrizio Romano: \"Il Monza apre alla cessione, è sfida alla Juve\" - CalcioNapoli24",
-      "source": "CalcioNapoli24",
-      "published": "2026-12-25T07:40:01+00:00"
+      "title": "Calciomercato Roma News | Per la fascia sinistra spunta una vecchia conoscenza - IlSussidiario.net",
+      "source": "IlSussidiario.net",
+      "published": "2026-12-25T15:02:21+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Genoa, prima la salvezza poi il resto: Vasquez, un rinnovo ma senza fretta - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-25T07:00:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Italia: con Mancini e Galliani per tornare protagonisti, cosa ci aspetta nel 2027 - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-25T08:30:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Serie A: Tuttosport: la Juventus punta Daniele Ghilardi della Roma come sostituto di Gatti - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-25T08:09:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Fallisce il Cosmos, il leggendario club dove giocarono Chinaglia e Pelè: soldi finiti, niente iscrizione - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-25T08:09:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Come i calciatori festeggiavano il Natale negli anni '80 e '90: Scirea travestito, Platini che mangia gli spaghetti, il ballo di Maradona - Corriere della Sera",
-      "source": "Corriere della Sera",
-      "published": "2026-12-25T07:54:25+00:00"
+      "title": "Calciomercato Juventus News | Il punto sull’attacco, con due nomi da esplorare - IlSussidiario.net",
+      "source": "IlSussidiario.net",
+      "published": "2026-12-25T14:00:10+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Zhang Zhizhen non giocherà gli Australian Open 2027 perché il manager ha dimenticato l'iscrizione - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-25T09:08:56+00:00"
+      "title": "Alex Eala guadagna più con gli sponsor che con il tennis: 14,1 milioni nel 2026, ora arriva Coca-Cola - Fanpage",
+      "source": "Fanpage",
+      "published": "2026-12-25T16:37:15+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Classifica sportivi più pagati 2026: da Ronaldo a Sinner e Gauff - Siti scommesse",
-      "source": "Siti scommesse",
-      "published": "2026-12-25T09:00:49+00:00"
+      "title": "Lezioni italiane - Tennis Magazine Italia",
+      "source": "Tennis Magazine Italia",
+      "published": "2026-12-25T16:30:07+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Caro Babbo Natale, dopo Antonelli rivogliamo Sinner e un’Italia vincente con Mancini: la letterina dello sport - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-25T09:00:00+00:00"
+      "title": "Tennis:beffa Natale Zhang, niente Australian Open perché agente si scorda iscriverlo - ANSA",
+      "source": "ANSA",
+      "published": "2026-12-25T16:14:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Retro 2026 – N. 12: Fran Guerrero, a un solo colpo dal titolo contro Galán e Chingotto - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-25T13:40:21+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "A Saint-Tropez, questo hotel di lusso richiede un abbigliamento bianco per giocare a padel. - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-25T12:56:15+00:00"
     },
     {
       "type": "news",
@@ -85,23 +71,11 @@
       "title": "Padel Calcio femminile francese: Godallier si avvicina a Collombon, Mansart e Razafindranaly spiccano il volo nel 2026 - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-25T07:03:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 13: Gonza Alfonso, dal 31° posto nella classifica mondiale alla finale con Libaak - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-24T17:40:46+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 9: Sofia Araújo, dalla finale con Claudia Fernández alle sole dieci partite vinte contro di lei in quattro incontri. - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-24T16:09:26+00:00"
     }
   ],
-  "sources_ok": 5,
+  "sources_ok": 4,
   "sources_total": 5,
-  "warnings": []
+  "warnings": [
+    "CALCIO: HTTP Error 429: Too Many Requests"
+  ]
 }
