@@ -1,83 +1,90 @@
 {
-  "updated_at": "2026-12-25T02:26:24.054420+00:00",
+  "updated_at": "2026-12-25T09:24:47.864273+00:00",
   "local_date": "2026-12-25",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Daniele Ghilardi piace a Juventus e Milan, ma la cessione si complica - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-24T22:40:49+00:00"
+      "title": "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra - AreaNapoli",
+      "source": "AreaNapoli",
+      "published": "2026-12-25T08:44:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "In anteprima tutte le venti lettere di Natale degli allenatori di Serie A coi desideri sul calciomercato! Chi chiede rinforzi, chi li pretende, chi non vuol far partire i big, chi ha problemi coi conti: tutto svelato, club per club - TUTTOmercatoWEB",
+      "title": "Calciomercato Napoli, André e lo scambio dei documenti: cosa resta alla firma - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-25T07:52:30+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Varela-Napoli, doppio incontro prima di Natale. Fabrizio Romano: \"Il Monza apre alla cessione, è sfida alla Juve\" - CalcioNapoli24",
+      "source": "CalcioNapoli24",
+      "published": "2026-12-25T07:40:01+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Genoa, prima la salvezza poi il resto: Vasquez, un rinnovo ma senza fretta - TUTTOmercatoWEB",
       "source": "TUTTOmercatoWEB",
-      "published": "2026-12-24T22:30:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Scott McTominay, rinnovo: il Napoli abbassa il monte ingaggi - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-24T22:26:04+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Galante: \"Inter, a gennaio o un top o resto così. Calhanoglu può essere il vero acquisto\" - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-24T22:00:43+00:00"
+      "published": "2026-12-25T07:00:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "J1 League (Giappone): Campionato giovanile U-18: definiti i quarti, c'è il derby di Tokyo - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-24T23:40:00+00:00"
+      "title": "Italia: con Mancini e Galliani per tornare protagonisti, cosa ci aspetta nel 2027 - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-25T08:30:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Serie A: Sky Sport: Mastantuono deve restare, per la Fiorentina il sogno è Højbjerg - 懂球帝",
+      "title": "Serie A: Tuttosport: la Juventus punta Daniele Ghilardi della Roma come sostituto di Gatti - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-24T23:39:00+00:00"
+      "published": "2026-12-25T08:09:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Inter, Chivu: \"Sappiamo cosa non va\". Lazio a 42 punti, nerazzurri a 37 in classifica - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-24T23:17:00+00:00"
+      "title": "Fallisce il Cosmos, il leggendario club dove giocarono Chinaglia e Pelè: soldi finiti, niente iscrizione - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-25T08:09:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Serie A: Stagione da svolta? Ardon Jashari: 5 gol in 32 presenze nel 2026 - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-24T22:43:00+00:00"
+      "title": "Come i calciatori festeggiavano il Natale negli anni '80 e '90: Scirea travestito, Platini che mangia gli spaghetti, il ballo di Maradona - Corriere della Sera",
+      "source": "Corriere della Sera",
+      "published": "2026-12-25T07:54:25+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Il Natale di Lorenzo Baglioni tra musica e ironia: \"La canzone di fine anno? Da Trump a Sinner, ci sarà di tutto\" - La Nazione",
-      "source": "La Nazione",
-      "published": "2026-12-25T00:00:00+00:00"
+      "title": "Zhang Zhizhen non giocherà gli Australian Open 2027 perché il manager ha dimenticato l'iscrizione - Ubitennis",
+      "source": "Ubitennis",
+      "published": "2026-12-25T09:08:56+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Dove giocheranno gli italiani nei tornei ATP e WTA a inizio 2027 prima dell’Australian Open? Le scelte di Cobolli, Musetti e degli altri azzurri - Lottomatica.Sport",
-      "source": "Lottomatica.Sport",
-      "published": "2026-12-24T20:53:38+00:00"
+      "title": "Classifica sportivi più pagati 2026: da Ronaldo a Sinner e Gauff - Siti scommesse",
+      "source": "Siti scommesse",
+      "published": "2026-12-25T09:00:49+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Australian Open, le finali più sorprendenti: Djokovic, Federer e Sinner | DAZN News Italia - DAZN",
-      "source": "DAZN",
-      "published": "2026-12-24T20:37:00+00:00"
+      "title": "Caro Babbo Natale, dopo Antonelli rivogliamo Sinner e un’Italia vincente con Mancini: la letterina dello sport - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-25T09:00:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Padel Calcio femminile francese: Godallier si avvicina a Collombon, Mansart e Razafindranaly spiccano il volo nel 2026 - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-25T07:03:00+00:00"
     },
     {
       "type": "news",
@@ -92,13 +99,6 @@
       "title": "Retrospettiva 2026 – N. 9: Sofia Araújo, dalla finale con Claudia Fernández alle sole dieci partite vinte contro di lei in quattro incontri. - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-24T16:09:26+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "FIP Argento Caen – La prima coppia francese già registrata nel 2017, e non una coppia qualsiasi: Mansart / Dardaine - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-24T14:46:00+00:00"
     }
   ],
   "sources_ok": 5,
