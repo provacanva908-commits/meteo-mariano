@@ -1,61 +1,68 @@
 {
-  "updated_at": "2026-12-25T16:46:11.846742+00:00",
+  "updated_at": "2026-12-25T21:41:08.967823+00:00",
   "local_date": "2026-12-25",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "🧨 Palermo, il primo acquisto arriva dalla Serie A? Pronto il COLPACCIO per la difesa - Pianeta Serie B",
-      "source": "Pianeta Serie B",
-      "published": "2026-12-25T16:32:51+00:00"
+      "title": "Calciomercato ex Sampdoria, il Milan chiede informazioni per Matteo Palma. La trattativa - Club Doria 46",
+      "source": "Club Doria 46",
+      "published": "2026-12-25T21:05:28+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Ghedjemis può lasciare la Serie A? L'Everton sfida il Monaco, quando chiede il Frosinone - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-25T16:11:06+00:00"
+      "title": "Calciomercato Napoli, Morisco e Meret: perché il futuro della porta ha due scadenze - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-25T20:31:11+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma News | Per la fascia sinistra spunta una vecchia conoscenza - IlSussidiario.net",
-      "source": "IlSussidiario.net",
-      "published": "2026-12-25T15:02:21+00:00"
+      "title": "Calciomercato Como, Dossena tra Parma e Pisa: cosa cambia per la difesa - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-25T20:21:09+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Juventus News | Il punto sull’attacco, con due nomi da esplorare - IlSussidiario.net",
-      "source": "IlSussidiario.net",
-      "published": "2026-12-25T14:00:10+00:00"
+      "title": "Calciomercato Bologna, Cambiaghi e il Napoli: perché conta il suo ruolo - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-25T20:13:08+00:00"
     },
     {
       "type": "news",
-      "category": "TENNIS",
-      "title": "Alex Eala guadagna più con gli sponsor che con il tennis: 14,1 milioni nel 2026, ora arriva Coca-Cola - Fanpage",
-      "source": "Fanpage",
-      "published": "2026-12-25T16:37:15+00:00"
+      "category": "CALCIO",
+      "title": "Saudi Pro League: Al Nassr, rinnovi per tre giocatori locali su indicazione di Postecoglou - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-25T20:11:00+00:00"
     },
     {
       "type": "news",
-      "category": "TENNIS",
-      "title": "Lezioni italiane - Tennis Magazine Italia",
-      "source": "Tennis Magazine Italia",
-      "published": "2026-12-25T16:30:07+00:00"
+      "category": "CALCIO",
+      "title": "Zmarzlik argento mondiale: «Sono un uomo felicissimo» dopo il sorpasso mancato a Torun - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-25T19:32:00+00:00"
     },
     {
       "type": "news",
-      "category": "TENNIS",
-      "title": "Tennis:beffa Natale Zhang, niente Australian Open perché agente si scorda iscriverlo - ANSA",
-      "source": "ANSA",
-      "published": "2026-12-25T16:14:00+00:00"
+      "category": "CALCIO",
+      "title": "Gli auguri di Galliani alle Nazionali azzurre - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-25T19:14:57+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Premier League: River Plate, idea prestito per Echeverri del Manchester City nell'estate 2027 - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-25T19:03:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Retro 2026 – N. 12: Fran Guerrero, a un solo colpo dal titolo contro Galán e Chingotto - padel-magazine.it",
-      "source": "padel-magazine.it",
+      "title": "Retro 2026 – N. 12: Fran Guerrero, a un solo colpo dal titolo contro Galán e Chingotto - Padel Magazine",
+      "source": "Padel Magazine",
       "published": "2026-12-25T13:40:21+00:00"
     },
     {
@@ -63,7 +70,7 @@
       "category": "PADEL",
       "title": "A Saint-Tropez, questo hotel di lusso richiede un abbigliamento bianco per giocare a padel. - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-25T12:56:15+00:00"
+      "published": "2026-12-25T13:05:22+00:00"
     },
     {
       "type": "news",
@@ -76,6 +83,6 @@
   "sources_ok": 4,
   "sources_total": 5,
   "warnings": [
-    "CALCIO: HTTP Error 429: Too Many Requests"
+    "TENNIS: HTTP Error 429: Too Many Requests"
   ]
 }
