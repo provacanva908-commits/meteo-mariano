@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-25T21:41:08.967823+00:00",
-  "local_date": "2026-12-25",
+  "updated_at": "2026-12-26T01:49:47.438539+00:00",
+  "local_date": "2026-12-26",
   "articles": [
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "time": "16:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-26"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "time": "18:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-26"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Newcastle",
+      "away": "Man City",
+      "time": "21:00",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-26"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato, le big di Serie A a caccia di rinforzi a basso costo - RaiNews",
+      "source": "RaiNews",
+      "published": "2026-12-26T00:04:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Edon Zhegrova, prezzo a 12 milioni: la Juventus apre alla trattativa - Tu Futbolero",
+      "source": "Tu Futbolero",
+      "published": "2026-12-25T23:13:44+00:00"
+    },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
@@ -18,17 +74,24 @@
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Como, Dossena tra Parma e Pisa: cosa cambia per la difesa - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-25T20:21:09+00:00"
+      "category": "CALCIO",
+      "title": "Kevin De Bruyne - Pagina 23 - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-25T23:31:28+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Bologna, Cambiaghi e il Napoli: perché conta il suo ruolo - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-25T20:13:08+00:00"
+      "category": "CALCIO",
+      "title": "Milan, Tiago Gabriel è il nome per la difesa dopo Gila - 365 Scores",
+      "source": "365 Scores",
+      "published": "2026-12-25T21:32:42+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Classifica Premier League 2026/27 Oggi: #1 Arsenal (37, +6) - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-25T20:17:00+00:00"
     },
     {
       "type": "news",
@@ -39,24 +102,24 @@
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Zmarzlik argento mondiale: «Sono un uomo felicissimo» dopo il sorpasso mancato a Torun - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-25T19:32:00+00:00"
+      "category": "TENNIS",
+      "title": "The Six su SuperTennis: Paolini cede a Swiatek - SuperTennis",
+      "source": "SuperTennis",
+      "published": "2026-12-25T22:14:45+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Gli auguri di Galliani alle Nazionali azzurre - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-25T19:14:57+00:00"
+      "category": "TENNIS",
+      "title": "Tennis, ancora un trionfo per il messinese Giorgio Tabacco nel circuito challenger - EventiPress",
+      "source": "EventiPress",
+      "published": "2026-12-25T21:35:13+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Premier League: River Plate, idea prestito per Echeverri del Manchester City nell'estate 2027 - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-25T19:03:00+00:00"
+      "category": "TENNIS",
+      "title": "Sinner, il Natale in famiglia ma senza sci prima della partenza per Doha - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2026-12-25T20:38:26+00:00"
     },
     {
       "type": "news",
@@ -80,9 +143,7 @@
       "published": "2026-12-25T07:03:00+00:00"
     }
   ],
-  "sources_ok": 4,
+  "sources_ok": 5,
   "sources_total": 5,
-  "warnings": [
-    "TENNIS: HTTP Error 429: Too Many Requests"
-  ]
+  "warnings": []
 }
