@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-26T14:51:02.084948+00:00",
+  "updated_at": "2026-12-26T19:14:58.032731+00:00",
   "local_date": "2026-12-26",
   "articles": [
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "time": "16:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-26"
-    },
     {
       "type": "match",
       "category": "CALCIO",
@@ -23,10 +9,24 @@
       "home": "Hull City",
       "away": "Liverpool",
       "time": "18:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 1,
+      "away_score": 1,
+      "is_live": true,
+      "local_date": "2026-12-26"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "time": "16:00",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 0,
       "is_live": false,
       "local_date": "2026-12-26"
     },
@@ -47,79 +47,93 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Roma, il Chelsea decide su Konè e blocca una cessione - InfoRoma24 - Howl.link",
-      "source": "Howl.link",
-      "published": "2026-12-26T14:18:46+00:00"
+      "title": "Calciomercato Milan, Forbs apprezza i rossoneri ma il Bruges ha ancora il contratto - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-26T19:13:07+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Roma, Hermoso verso il rinnovo biennale: firma attesa a Trigoria - 365Scores",
+      "title": "Calciomercato Juventus, Licina e la scelta tra rientro e continuità - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-26T19:06:01+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "TRIBUNA.COM * SERIE A: «L’ATLÉTICO MADRID INCONTRA GLI AGENTI DI DODO, MA IL CLUB È DIVISO SUL SUO ACQUISTO: LA RIVELAZIONE DI ROMANO - www.agenziagiornalisticaopinione.it",
+      "source": "www.agenziagiornalisticaopinione.it",
+      "published": "2026-12-26T18:05:30+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Lukaku-Fenerbahce è già finita. Tra il Celta Vigo, il ritorno in Serie A e l'MLS: ecco dove può andare - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-26T16:48:13+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Avellino-Juve Stabia 6-0: Russo e Cheddira lanciano Nesta - 365Scores",
       "source": "365Scores",
-      "published": "2026-12-26T13:35:18+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Roma, serve una cessione per finanziare il mercato: Pisilli può essere il sacrificato - TUTTOmercatoWEB",
-      "source": "TUTTOmercatoWEB",
-      "published": "2026-12-26T13:08:04+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato, lunedì 28 dicembre si apre la sessione invernale: date, regole e le trattative più calde - Sportface.it",
-      "source": "Sportface.it",
-      "published": "2026-12-26T12:15:24+00:00"
+      "published": "2026-12-26T18:36:49+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Le previsione del supercomputer: finale Champions spettacolare e soprese in Serie A - Diretta",
-      "source": "Diretta",
-      "published": "2026-12-26T14:38:35+00:00"
+      "title": "Il calcio ha un problema con le persone nate a dicembre - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-26T18:35:49+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Premier League: Pochettino: Martínez e de Ligt out domani, incerto il rientro per mercoledì - 懂球帝",
+      "title": "Kane è il miglior giocatore del 2026 per The Guardian: 61 gol con il Bayern e primo inglese in vetta - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-26T14:08:00+00:00"
+      "published": "2026-12-26T16:20:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Premier League: Il Tottenham può rialzarsi? Mai tre sconfitte di fila in Premier con Roberto De Zerbi - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-26T14:03:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Liga: Siviglia, terzini in emergenza: Iglesias gioca più minuti del portiere - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-26T14:02:00+00:00"
+      "title": "Live - Serie A |Il Lecce ha scelto Calabro - Barzacom",
+      "source": "Barzacom",
+      "published": "2026-12-26T16:00:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Guy den Ouden sta per tornare a giocare ma scopre un nuovo incubo: \"Devono operarmi a cuore aperto\" - Fanpage",
-      "source": "Fanpage",
-      "published": "2026-12-26T14:43:01+00:00"
+      "title": "Serie B, l'Avellino gioca a tennis con la Juve Stabia: finisce 6-0 - Giornale di Sicilia",
+      "source": "Giornale di Sicilia",
+      "published": "2026-12-26T18:55:03+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Cina: a Shenzhen robot con intelligenza artificiale per allenarsi a tennis (2) - Italpress",
-      "source": "Italpress",
-      "published": "2026-12-26T14:41:24+00:00"
+      "title": "Il direttore del torneo di Toronto esalta Eala: “Meglio di Federer, Nadal e Alcaraz”. Il motivo - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2026-12-26T18:53:31+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Il 2026 del circuito WTA in dieci indimenticabili partite - SuperTennis",
-      "source": "SuperTennis",
-      "published": "2026-12-26T14:32:18+00:00"
+      "title": "Sinner a Sesto senza stampelle per i 50 anni del Palatennis - ANSA",
+      "source": "ANSA",
+      "published": "2026-12-26T18:47:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Retrospettiva 2026 – N. 10: Paquito Navarro, campione del mondo a 37 anni e ancora nella top 10 - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-26T17:50:59+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Olivier Guy de Chamisso e Jérémy Robert: a soli 18 anni, i due francesi stanno accelerando la loro ascesa nel circuito mondiale - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-26T16:35:00+00:00"
     },
     {
       "type": "news",
@@ -127,20 +141,6 @@
       "title": "Jérémy Scatena sulla nazionale francese: \"I giocatori desiderano un cambio di allenatore dal 2023\" - padel-magazine.it",
       "source": "padel-magazine.it",
       "published": "2026-12-26T14:33:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retro 2026 – N. 11: Martín Di Nenno, quattro semifinali con Paquito ma ancora nessuna finale - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-26T13:59:45+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 7: Claudia Fernández, tre anni, tre partner e ancora in finale a Barcellona e in Messico - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-26T09:32:00+00:00"
     }
   ],
   "sources_ok": 5,
