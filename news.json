@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:49:47.438539+00:00",
+  "updated_at": "2026-12-26T07:59:20.201434+00:00",
   "local_date": "2026-12-26",
   "articles": [
     {
@@ -47,6 +47,13 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
+      "title": "🤑 Otoa-Palermo, Cremonese su un TOP, colpaccio Adorante? Il calciomercato di Serie B - Pianeta Serie B",
+      "source": "Pianeta Serie B",
+      "published": "2026-12-26T07:01:10+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
       "title": "Calciomercato, le big di Serie A a caccia di rinforzi a basso costo - RaiNews",
       "source": "RaiNews",
       "published": "2026-12-26T00:04:00+00:00"
@@ -61,65 +68,65 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato ex Sampdoria, il Milan chiede informazioni per Matteo Palma. La trattativa - Club Doria 46",
-      "source": "Club Doria 46",
-      "published": "2026-12-25T21:05:28+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, Morisco e Meret: perché il futuro della porta ha due scadenze - DiariodelWeb.it",
+      "title": "Calciomercato Como, Dossena tra Parma e Pisa: cosa cambia per la difesa - DiariodelWeb.it",
       "source": "DiariodelWeb.it",
-      "published": "2026-12-25T20:31:11+00:00"
+      "published": "2026-12-25T22:22:59+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Kevin De Bruyne - Pagina 23 - Virgilio",
+      "title": "Nico Paz deciderà: Real Madrid o Premier League - Tu Futbolero",
+      "source": "Tu Futbolero",
+      "published": "2026-12-26T07:12:31+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Roma, il pagellone del 2026: da Malen a Gasperini tra dolci melodie e piccole stonature - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-25T23:31:28+00:00"
+      "published": "2026-12-26T07:00:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Milan, Tiago Gabriel è il nome per la difesa dopo Gila - 365 Scores",
-      "source": "365 Scores",
-      "published": "2026-12-25T21:32:42+00:00"
+      "title": "Sport oggi in tv, la programmazione di sabato 26 dicembre: Premier League, serie B e volley - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-26T06:55:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Classifica Premier League 2026/27 Oggi: #1 Arsenal (37, +6) - 懂球帝",
+      "title": "Forbs dopo il 4-3 del Brugge all'Inter: «Una bella sensazione, sono fortissimi» - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-25T20:17:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Saudi Pro League: Al Nassr, rinnovi per tre giocatori locali su indicazione di Postecoglou - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-25T20:11:00+00:00"
+      "published": "2026-12-26T06:03:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "The Six su SuperTennis: Paolini cede a Swiatek - SuperTennis",
-      "source": "SuperTennis",
-      "published": "2026-12-25T22:14:45+00:00"
+      "title": "Il programma di Musetti per il 2027: i primi tornei verso la caccia alla Top 10 - Sportface.it",
+      "source": "Sportface.it",
+      "published": "2026-12-26T07:02:48+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis, ancora un trionfo per il messinese Giorgio Tabacco nel circuito challenger - EventiPress",
-      "source": "EventiPress",
-      "published": "2026-12-25T21:35:13+00:00"
+      "title": "Stan Douglas. Parallax | Jeu de Paume, Parigi - atp diary",
+      "source": "atp diary",
+      "published": "2026-12-26T06:40:46+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner, il Natale in famiglia ma senza sci prima della partenza per Doha - Lottomatica.Sport",
+      "title": "La previsione di Camporese su Sinner e Musetti per il 2027: cosa si aspetta l’ex n. 18 del mondo - Lottomatica.Sport",
       "source": "Lottomatica.Sport",
-      "published": "2026-12-25T20:38:26+00:00"
+      "published": "2026-12-26T05:30:31+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Siracusa, Flavio Abbate miglior giocatore di padel ai SuperTennis Awards - Siracusa News",
+      "source": "Siracusa News",
+      "published": "2026-12-26T07:00:00+00:00"
     },
     {
       "type": "news",
@@ -134,13 +141,6 @@
       "title": "A Saint-Tropez, questo hotel di lusso richiede un abbigliamento bianco per giocare a padel. - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-25T13:05:22+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Padel Calcio femminile francese: Godallier si avvicina a Collombon, Mansart e Razafindranaly spiccano il volo nel 2026 - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-25T07:03:00+00:00"
     }
   ],
   "sources_ok": 5,
