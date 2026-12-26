@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-26T19:14:58.032731+00:00",
+  "updated_at": "2026-12-26T22:51:41.598129+00:00",
   "local_date": "2026-12-26",
   "articles": [
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "time": "18:30",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 1,
-      "away_score": 1,
-      "is_live": true,
-      "local_date": "2026-12-26"
-    },
     {
       "type": "match",
       "category": "CALCIO",
@@ -34,99 +20,113 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "time": "18:30",
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 1,
+      "is_live": false,
+      "local_date": "2026-12-26"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
       "home": "Newcastle",
       "away": "Man City",
       "time": "21:00",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 2,
       "is_live": false,
       "local_date": "2026-12-26"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Milan, Forbs apprezza i rossoneri ma il Bruges ha ancora il contratto - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-26T19:13:07+00:00"
+      "title": "Calciomercato apre lunedì 28: le trattative più calde della Serie A - StadioSport.it",
+      "source": "StadioSport.it",
+      "published": "2026-12-26T22:24:58+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Juventus, Licina e la scelta tra rientro e continuità - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-26T19:06:01+00:00"
+      "title": "Calciomercato Como, gli obiettivi di gennaio 2027 per la squadra di Fabregas | DAZN News Italia - DAZN",
+      "source": "DAZN",
+      "published": "2026-12-26T21:43:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «L’ATLÉTICO MADRID INCONTRA GLI AGENTI DI DODO, MA IL CLUB È DIVISO SUL SUO ACQUISTO: LA RIVELAZIONE DI ROMANO - www.agenziagiornalisticaopinione.it",
-      "source": "www.agenziagiornalisticaopinione.it",
-      "published": "2026-12-26T18:05:30+00:00"
+      "title": "Calciomercato Inter gennaio 2027: Chukwuemeka, Hojbjerg e Mosquera per Chivu - Spazio Inter",
+      "source": "Spazio Inter",
+      "published": "2026-12-26T21:15:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Lukaku-Fenerbahce è già finita. Tra il Celta Vigo, il ritorno in Serie A e l'MLS: ecco dove può andare - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-26T16:48:13+00:00"
+      "title": "Dovbyk al Parma? Ipotesi prestito per gennaio - Pagine Romaniste",
+      "source": "Pagine Romaniste",
+      "published": "2026-12-26T21:00:52+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Avellino-Juve Stabia 6-0: Russo e Cheddira lanciano Nesta - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-26T18:36:49+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Il calcio ha un problema con le persone nate a dicembre - Sky Sport",
+      "title": "Simone Inzaghi operato d'urgenza: il comunicato dell'Al-Hilal e le ultime news - Sky Sport",
       "source": "Sky Sport",
-      "published": "2026-12-26T18:35:49+00:00"
+      "published": "2026-12-26T22:16:10+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Kane è il miglior giocatore del 2026 per The Guardian: 61 gol con il Bayern e primo inglese in vetta - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-26T16:20:00+00:00"
+      "title": "Inzaghi operato d'urgenza: l'Al Hilal attende gli esami - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-26T21:34:49+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Live - Serie A |Il Lecce ha scelto Calabro - Barzacom",
-      "source": "Barzacom",
-      "published": "2026-12-26T16:00:00+00:00"
+      "title": "Il tecnico del Como: \"Potevamo vincere fino alla fine\" - Diretta",
+      "source": "Diretta",
+      "published": "2026-12-26T20:57:40+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Calciomercato Como, Baturina e il valore di ritrovare continuità - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-26T20:11:13+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Serie B, l'Avellino gioca a tennis con la Juve Stabia: finisce 6-0 - Giornale di Sicilia",
-      "source": "Giornale di Sicilia",
-      "published": "2026-12-26T18:55:03+00:00"
+      "title": "Natale 2026, i regali alle stelle dello sport - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2026-12-26T22:33:47+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Il direttore del torneo di Toronto esalta Eala: “Meglio di Federer, Nadal e Alcaraz”. Il motivo - Lottomatica.Sport",
-      "source": "Lottomatica.Sport",
-      "published": "2026-12-26T18:53:31+00:00"
+      "title": "Andy Murray vuole rivoluzionare il tennis: “Ranking biennale e meno pressioni sui giocatori” - Sportface.it",
+      "source": "Sportface.it",
+      "published": "2026-12-26T22:00:39+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner a Sesto senza stampelle per i 50 anni del Palatennis - ANSA",
-      "source": "ANSA",
-      "published": "2026-12-26T18:47:00+00:00"
+      "title": "L'addio a Michele Brunetti: portò il tennis internazionale nelle Marche - RaiNews",
+      "source": "RaiNews",
+      "published": "2026-12-26T21:40:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 10: Paquito Navarro, campione del mondo a 37 anni e ancora nella top 10 - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-26T17:50:59+00:00"
+      "title": "Retrospettiva 2026 – N. 10: Paquito Navarro, campione del mondo a 37 anni e ancora nella top 10 - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-26T18:18:16+00:00"
     },
     {
       "type": "news",
@@ -138,8 +138,8 @@
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Jérémy Scatena sulla nazionale francese: \"I giocatori desiderano un cambio di allenatore dal 2023\" - padel-magazine.it",
-      "source": "padel-magazine.it",
+      "title": "Jérémy Scatena sulla nazionale francese: \"I giocatori chiedono un cambio di allenatore dal 2023\". - Padel Magazine",
+      "source": "Padel Magazine",
       "published": "2026-12-26T14:33:00+00:00"
     }
   ],
