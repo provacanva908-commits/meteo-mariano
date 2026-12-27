@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:59:29.854801+00:00",
+  "updated_at": "2026-12-27T16:01:01.884368+00:00",
   "local_date": "2026-12-27",
   "articles": [
     {
@@ -10,7 +10,7 @@
       "away": "Chelsea",
       "time": "15:00",
       "status": "TIMED",
-      "status_label": "In programma",
+      "status_label": "Stato da verificare",
       "home_score": null,
       "away_score": null,
       "is_live": false,
@@ -46,104 +46,38 @@
     },
     {
       "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Mercato invernale, si parte: le date, le regole e le novità - SportParma",
-      "source": "SportParma",
-      "published": "2026-12-27T08:52:45+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Hakan Çalhanoğlu vicino al rinnovo con l'Inter, chiusura a gennaio - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-27T08:41:06+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Robinio Vaz conteso sul mercato da quattro club di Serie A - Genoa Oggi",
-      "source": "Genoa Oggi",
-      "published": "2026-12-27T08:18:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, in Serie A quanti calciatori in scadenza: Anguissa e Meret saluteranno l’azzurro, Calhanoglu e Dybala restano rebus - Il Mattino",
-      "source": "Il Mattino",
-      "published": "2026-12-27T07:53:27+00:00"
+      "category": "CALCIO",
+      "title": "Globe Soccer Awards in diretta su Sky: tutti i finalisti di ogni categoria - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-27T15:46:28+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Simone Inzaghi operato d’urgenza, cosa è successo alla vigilia di Natale - Football-Magazine.it",
-      "source": "Football-Magazine.it",
-      "published": "2026-12-27T08:21:36+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Donnarumma, un'altra papera e Maresca pensa alla panchina: l'Inter osserva - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-27T08:08:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Curtis Jones e John Stones potrebbero lasciare l'Inter a gennaio: c'è l'interesse della Premier League - 懂球帝",
+      "title": "La Premier League elogia Kostoulas, 19enne attaccante del Brighton, per i suoi movimenti senza palla - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-27T07:42:00+00:00"
+      "published": "2026-12-27T15:37:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Premier League: Isak, il trasferimento al Newcastle del 2022 sotto indagine in Svezia per riciclaggio - 懂球帝",
+      "title": "Modric, 15 gare in Serie A e oltre il 90% di passaggi riusciti: il Milan pensa al rinnovo - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-27T07:37:00+00:00"
+      "published": "2026-12-27T15:35:00+00:00"
     },
     {
       "type": "news",
-      "category": "TENNIS",
-      "title": "Andrea Guerrieri, Correggio applaude il suo campione - Stampa Reggiana",
-      "source": "Stampa Reggiana",
-      "published": "2026-12-27T08:39:41+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Dal ‘caso’ Zhang al forfait di Draper: le 5 notizie che (forse) vi siete persi a natale - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-27T08:37:14+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Quanto potrebbe vincere Musetti al Six Kings Slam? Il montepremi completo - Eurosport.it",
-      "source": "Eurosport.it",
-      "published": "2026-12-27T08:33:48+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 5: Andrea Ustero, quindici semifinali consecutive a 19 anni e ancora alla ricerca della costanza - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-27T07:33:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Né Tapia, né Coello, né Galán, il giocatore di Smash più efficace del 2026 è brasiliano! - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-27T06:16:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retrospettiva 2026 – N. 10: Paquito Navarro, campione del mondo a 37 anni e ancora nella top 10 - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-26T18:18:16+00:00"
+      "category": "CALCIO",
+      "title": "Palermo, Inzaghi: \"Accettiamo il pareggio, l'infortunio di Johnsen è la nota negativa\" - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-27T15:35:00+00:00"
     }
   ],
-  "sources_ok": 5,
+  "sources_ok": 2,
   "sources_total": 5,
-  "warnings": []
+  "warnings": [
+    "CALCIOMERCATO: HTTP Error 429: Too Many Requests",
+    "TENNIS: HTTP Error 429: Too Many Requests",
+    "PADEL: HTTP Error 429: Too Many Requests"
+  ]
 }
