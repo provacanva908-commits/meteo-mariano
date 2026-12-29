@@ -1,118 +1,146 @@
 {
-  "updated_at": "2026-12-28T17:39:51.920392+00:00",
-  "local_date": "2026-12-28",
+  "updated_at": "2026-12-29T01:16:32.341348+00:00",
+  "local_date": "2026-12-29",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Tottenham",
+      "away": "Brighton Hove",
+      "time": "20:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-29"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Everton",
+      "away": "Man City",
+      "time": "21:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-29"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
       "competition": "Primeira Liga",
-      "home": "Porto",
-      "away": "CD Nacional",
+      "home": "SL Benfica",
+      "away": "Sporting CP",
       "time": "21:45",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
       "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-28"
+      "local_date": "2026-12-29"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Mendes esclude la cessione di Balde: resta al Barça - Tu Futbolero",
+      "title": "Napoli, idea Mastantuono e André in arrivo: news di oggi di calciomercato - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-28T23:43:43+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Inter, Luis Henrique sblocca il mercato: chi lo vuole, formula e cifre - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-28T21:20:02+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Serie A, mercato aperto… ma non per tutti: in 22 non possono cambiare squadra - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2026-12-28T20:13:25+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Vlasic verso l'addio al Torino: il club valuta la cessione a gennaio - Tu Futbolero",
       "source": "Tu Futbolero",
-      "published": "2026-12-28T17:10:44+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Juventus, Kenan Yildiz incedibile? I bookmaker dicono no: a 3,00 la cessione nel mercato invernale - Agipronews",
-      "source": "Agipronews",
-      "published": "2026-12-28T16:46:14+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Mercato, tutte le strategie della Serie A: obiettivi e trattative - AlessioPorcu.it",
-      "source": "AlessioPorcu.it",
-      "published": "2026-12-28T16:34:29+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, Rrahmani: al momento niente Serie A, l'unica opzione è il Besiktas ma non ci sono offerte - Sportitalia",
-      "source": "Sportitalia",
-      "published": "2026-12-28T15:56:13+00:00"
+      "published": "2026-12-28T20:11:51+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Paolo Maldini incontra Alex Del Piero a Dubai e lo abbraccia: \"Scusami Ale. Mi dispiace parlarne davanti a te\" - Fanpage",
-      "source": "Fanpage",
-      "published": "2026-12-28T17:21:12+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Estupinan lavora a parte, Pandolfi e Borsani con la prima squadra - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-28T16:58:44+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Aymeric trascina l'Hà Nội FC: 4 gol, 4 assist e 7,12 di media Sofascore nel girone d'andata - 懂球帝",
+      "title": "Romano: «Neres e Lang sono due semafori rossi» per il Napoli - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-28T16:21:00+00:00"
+      "published": "2026-12-29T00:47:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Gazzetta dello Sport: pagelle Premier League di Santo Stefano, Manchester United 7, Donnarumma solo 4 - 懂球帝",
+      "title": "Arsenal, Merino e Havertz sotto accusa dopo il pari col Crystal Palace: Arteta nel mirino - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-28T16:13:00+00:00"
+      "published": "2026-12-29T00:47:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Neri Bandiera all'Alianza Atlético: \"Ora siamo dalla stessa parte\" - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-29T00:47:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Zion Suzuki: «Con 22 giocatori in area non è calcio» - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-29T00:39:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "World Tennis: la Francia chiude il 2026 davanti a tutti per titoli vinti, Italia sul podio - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-28T17:33:05+00:00"
+      "title": "Six Kings Slam, impresa di Musetti: batte Alcaraz in due set e vola in finale a Riad contro Djokovic. \"Ora sogno la racchetta d'oro\" - Agenzia Dire",
+      "source": "Agenzia Dire",
+      "published": "2026-12-29T00:28:35+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Riapre la Casa del Tennis su Sky Sport: il 2027 parte con quattro tornei ATP e WTA - Tennis Magazine Italia",
+      "title": "Grande vittoria di Musetti: batte Alcaraz e va in finale a Riad - Tennis Magazine Italia",
       "source": "Tennis Magazine Italia",
-      "published": "2026-12-28T17:17:04+00:00"
+      "published": "2026-12-29T00:01:06+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Nasce “Mattinata Tennis”, la passione per la racchetta che cerca di far rete - Mattinata.it",
-      "source": "Mattinata.it",
-      "published": "2026-12-28T17:01:46+00:00"
+      "title": "Six Kings Slam, Musetti supera Alcaraz in due set e vola in finale - Quotidiano di Bari",
+      "source": "Quotidiano di Bari",
+      "published": "2026-12-28T23:48:51+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "La penalità verrà presto introdotta nel padel? Si sta valutando una sperimentazione per il 2027 - padel-magazine.it",
+      "title": "Galán/Augsburger nel 2027: lo spagnolo accetta di spostarsi sulla fascia destra per sfidare Tapia e Coello - padel-magazine.it",
       "source": "padel-magazine.it",
-      "published": "2026-12-28T17:04:34+00:00"
+      "published": "2026-12-28T19:41:37+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Franck Boucher: \"Voglio usare internet per attirare i consumatori nei negozi, non per allontanarli.\" - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-28T16:41:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Via Lattea Padel Poitiers sta cercando un responsabile di centro commerciale con contratto a tempo indeterminato. - Padel Magazine",
+      "title": "Nono tra i francesi all'arrivo, primo alla partenza: Dylan Guichard lascia Kuikma - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-28T15:58:46+00:00"
+      "published": "2026-12-28T18:46:33+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Retro 2026 – N. 5 (a pari merito): Leo Augsburger, 50 punti vincenti per entrare nella storia - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-28T17:09:35+00:00"
     }
   ],
   "sources_ok": 5,
