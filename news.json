@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-29T16:44:11.572417+00:00",
+  "updated_at": "2026-12-29T22:28:21.772171+00:00",
   "local_date": "2026-12-29",
   "articles": [
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Primeira Liga",
+      "home": "SL Benfica",
+      "away": "Sporting CP",
+      "time": "21:45",
+      "status": "IN_PLAY",
+      "status_label": "LIVE",
+      "home_score": 2,
+      "away_score": 1,
+      "is_live": true,
+      "local_date": "2026-12-29"
+    },
     {
       "type": "match",
       "category": "CALCIO",
@@ -9,10 +23,10 @@
       "home": "Tottenham",
       "away": "Brighton Hove",
       "time": "20:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 1,
+      "away_score": 1,
       "is_live": false,
       "local_date": "2026-12-29"
     },
@@ -23,124 +37,110 @@
       "home": "Everton",
       "away": "Man City",
       "time": "21:15",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-29"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "SL Benfica",
-      "away": "Sporting CP",
-      "time": "21:45",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
+      "status": "FINISHED",
+      "status_label": "Finale",
+      "home_score": 0,
+      "away_score": 0,
       "is_live": false,
       "local_date": "2026-12-29"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Lucca verso il Genoa: il Napoli lo cede in prestito a gennaio - 365Scores",
-      "source": "365Scores",
-      "published": "2026-12-29T16:13:38+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Lucca al Genoa, accordo col Napoli per il prestito con diritto di riscatto: le news - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-29T15:34:13+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Napoli, è fatta per Lucca al Genoa: le condizioni - Calciomercato",
+      "title": "Gazzetta - Inter, c'è anche Coppola per la difesa: ipotesi Luis Henrique nell'affare con il Paris FC - Calciomercato",
       "source": "Calciomercato",
-      "published": "2026-12-29T15:20:01+00:00"
+      "published": "2026-12-29T21:33:09+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Lazio, Gattuso resta imbattuto e Lotito blinda i big: Dortmund su Belahyane, Isaksen verso il rinnovo - Virgilio",
-      "source": "Virgilio",
-      "published": "2026-12-29T15:00:00+00:00"
+      "title": "Calciomercato Napoli, Neres e il Palmeiras: perché l’offerta conta più dell’interesse - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-29T20:29:36+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato LIVE, tutte le notizie dal 28 dicembre al 3 gennaio - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-29T20:11:57+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Como, Yuri Alberto: perché il 5 gennaio cambia la natura dell’operazione - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-29T20:09:34+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "VIDEO. Pogba: 'In Italia c'è razzismo. Due settimane fa in un Autogrill mi hanno detto...' - Sky Sport",
+      "title": "Il Manchester City allunga a 19 partite la serie utile in Premier League contro l'Everton - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-29T22:10:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Premier League: Manchester City bloccato sullo 0-0 a Everton: solo un tiro in porta - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-29T22:08:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Southampton 0-3 West Ham: doppietta Souček e gol di Castellanos - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-29T22:08:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Nestrasil segna due gol, la Cechia batte 4-1 la Svizzera e resta imbattuta - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-29T22:03:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Six Kings Slam 2026: Musetti-Djokovic la finale. L'azzurro insegue la rivincita - RaiNews",
+      "source": "RaiNews",
+      "published": "2026-12-29T22:23:04+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Everton-Manchester City, super parata di Rulli su Alcaraz - Sky Sport",
       "source": "Sky Sport",
-      "published": "2026-12-29T16:29:33+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Psg, il 2025 è l'anno migliore del decennio: sei trofei, 5-0 all'Inter e il Pallone d'Oro di Dembélé - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-29T16:09:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "Boca Juniors vicino a Francisco Álvarez: il River aveva offerto 3 milioni di dollari per il 50% - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-29T16:09:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "I 49ers restano primi nei power ranking NFL nonostante il 20-9 con i Chiefs - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-29T16:09:00+00:00"
+      "published": "2026-12-29T22:08:51+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Il 2026 della racchetta azzurra: dalla Davis ai trionfi e dolori di Sinner, Italia sempre protagonista - LaPresse",
-      "source": "LaPresse",
-      "published": "2026-12-29T16:16:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Tennis, Six Kings Slam: Musetti a 2,17 su Lottomatica - www.agimeg.it",
-      "source": "www.agimeg.it",
-      "published": "2026-12-29T16:09:23+00:00"
-    },
-    {
-      "type": "news",
-      "category": "TENNIS",
-      "title": "Carlos Bernardes: \"La sedia non mi manca neanche un po'. E sul ruolo che hanno oggi gli arbitri dico...\" [ESCLUSIVA] - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-29T16:07:43+00:00"
+      "title": "SportMediaset: A soli 5 anni gioca a tennis con Djokovic Video - Mediaset Infinity",
+      "source": "Mediaset Infinity",
+      "published": "2026-12-29T20:37:03+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Islands Series 2027 – Corsica e Sardegna lanciano la loro Coppa Davis di padel - Padel Magazine",
+      "title": "\"Sei troppo basso per arrivare in cima\": così Chingotto ha zittito tutti - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-29T14:00:00+00:00"
+      "published": "2026-12-29T18:03:55+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Le Padel Spa e benessere: nove piste da sci e una futura spa panoramica a Val-d'Oise - Padel Magazine",
+      "title": "Da 300 a 800 euro per i giovani talenti francesi del padel: dove vanno a finire i soldi? Padel Premi Quest? - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-29T13:49:36+00:00"
+      "published": "2026-12-29T17:15:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "FIP oltre il 2027: il circuito amatoriale mondiale raddoppia le sue dimensioni, ma la Francia resta assente - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-29T13:23:31+00:00"
+      "title": "E se il padel fosse lo sport ideale per una serie Netflix? - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-29T16:45:31+00:00"
     }
   ],
   "sources_ok": 5,
