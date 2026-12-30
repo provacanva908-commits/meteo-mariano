@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-30T10:31:32.973182+00:00",
+  "updated_at": "2026-12-30T17:58:44.065103+00:00",
   "local_date": "2026-12-30",
   "articles": [
-    {
-      "type": "match",
-      "category": "CALCIO",
-      "competition": "Premier League",
-      "home": "Man United",
-      "away": "Sunderland",
-      "time": "20:30",
-      "status": "TIMED",
-      "status_label": "In programma",
-      "home_score": null,
-      "away_score": null,
-      "is_live": false,
-      "local_date": "2026-12-30"
-    },
     {
       "type": "match",
       "category": "CALCIO",
@@ -34,9 +20,9 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "time": "21:15",
+      "home": "Man United",
+      "away": "Sunderland",
+      "time": "20:30",
       "status": "TIMED",
       "status_label": "In programma",
       "home_score": null,
@@ -59,102 +45,116 @@
       "local_date": "2026-12-30"
     },
     {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «CALHANOGLU DICE SI ALL'INTER! RINNOVO IMMINENTE: DETTAGLI E CIFRE - agenzia giornalistica opinione",
-      "source": "agenzia giornalistica opinione",
-      "published": "2026-12-30T09:55:47+00:00"
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "time": "21:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-30"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Inter, piace Diego Coppola: possibile scambio con Luis Henrique al Paris FC | DAZN News Italia - DAZN",
-      "source": "DAZN",
-      "published": "2026-12-30T09:29:30+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «THURAM VERSO UN BIVIO: RINNOVO O ADDIO, QUANDO ARRIVERÀ LA DECISIONE DEL 9 DELL'INTER - agenzia giornalistica opinione",
-      "source": "agenzia giornalistica opinione",
-      "published": "2026-12-30T09:20:41+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A, il valzer degli attaccanti: tutte le trattative - Tuttosport",
+      "title": "Roma, ufficiale il rinnovo di Hermoso: i dettagli del nuovo contratto - Tuttosport",
       "source": "Tuttosport",
-      "published": "2026-12-30T09:15:15+00:00"
+      "published": "2026-12-30T17:43:30+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Roma, Hermoso rinnova il contratto: lo annuncia il club - 365Scores",
+      "source": "365Scores",
+      "published": "2026-12-30T17:20:49+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "TRIBUNA.COM * SERIE A: «MOURINHO, GUARDA PITARCH! LA CESSIONE DEL CLASSE 2007 DEL REAL MADRID RIDÀ SPERANZA A ENDRICK E MILAN - www.agenziagiornalisticaopinione.it",
+      "source": "www.agenziagiornalisticaopinione.it",
+      "published": "2026-12-30T16:55:26+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "L'ex Lazio Felipe Anderson sul mercato: l'intreccio tra il Palmeiras e la Serie A - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2026-12-30T16:26:21+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Lotito prepara il primo colpo di gennaio: 10 milioni per blindare Frattesi e far felice Gattuso - Football-Magazine.it",
-      "source": "Football-Magazine.it",
-      "published": "2026-12-30T10:13:09+00:00"
+      "title": "Benfica B vs Sporting CP B in diretta streaming: dove vederla gratis in HD (Liga Portugal 2) | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-30T17:43:37+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Inter, occhi puntati su Madrid: Le Normand è il grande obiettivo per blindare la difesa di Chivu - www.football-magazine.it",
-      "source": "www.football-magazine.it",
-      "published": "2026-12-30T10:11:13+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIO",
-      "title": "La Premier League non va in vacanza: Arsenal per l'allungo, Liverpool e Chelsea a caccia di punti pesanti - Virgilio",
+      "title": "Varela, Ausilio prepara lo sgambetto a Inter, Napoli e Juventus: il Tottenham all’assalto della rivelazione della serie A - Virgilio",
       "source": "Virgilio",
-      "published": "2026-12-30T09:27:00+00:00"
+      "published": "2026-12-30T16:35:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Red Bull interessata al Torino, valutato tra 250 e 300 milioni - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2026-12-30T08:55:29+00:00"
+      "title": "Al-Faisaly vs Al-Salt in diretta streaming: dove vederla gratis in HD (Campionato giordano) | All Football - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Mastantuono, futuro in bilico a Firenze: il Napoli torna alla carica - Football-Magazine.it",
+      "source": "Football-Magazine.it",
+      "published": "2026-12-30T15:37:12+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Musetti quando gioca la finale al Six Kings Slam contro Djokovic: orario, dove vederla e quanto guadagna se vince - Il Messaggero",
-      "source": "Il Messaggero",
-      "published": "2026-12-30T10:21:11+00:00"
+      "title": "Carlos Alcaraz lascia appena 4 game a Zverev nella finale per terzo posto al Six Kings Slam - OA Sport",
+      "source": "OA Sport",
+      "published": "2026-12-30T17:54:58+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Mouratoglou rivela come ha scoperto Tsitsipas: \"Lo vidi su YouTube\" - Il Tennis Italiano",
-      "source": "Il Tennis Italiano",
-      "published": "2026-12-30T10:04:03+00:00"
+      "title": "Six Kings Slam 2026: Alcaraz batte Zverev nella finale per il terzo posto - Spazio Tennis",
+      "source": "Spazio Tennis",
+      "published": "2026-12-30T17:54:25+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Tennis: Andrea Vavassori è arrivato in Australia per preparare il primo Slam del 2027 - L'Eco del Chisone",
-      "source": "L'Eco del Chisone",
-      "published": "2026-12-30T10:02:26+00:00"
+      "title": "Djokovic parla di Sinner con Alcaraz? \"Dopo una lunga pausa è difficile rientrare...\" - Adnkronos",
+      "source": "Adnkronos",
+      "published": "2026-12-30T17:53:49+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Retrospettiva 2026 – Numero 1 a pari merito: Agustín Tapia, il genio ha imparato anche ad essere paziente - padel-magazine.it",
-      "source": "padel-magazine.it",
-      "published": "2026-12-30T10:25:47+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Godallier, Touly, Mansart, Orsi… Bandol schiera i suoi migliori giocatori per difendere il titolo di campione di Francia - Padel Magazine",
+      "title": "Retrospettiva 2026 – N. 2: Delfi Brea, 82 partite giocate nel dolore e il primo posto mantenuto con Triay - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-30T09:20:00+00:00"
+      "published": "2026-12-30T17:27:26+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Debelmas / Dessenis (4PADEL): \"Il futuro del mercato del padel sarà caratterizzato dalla parità di genere\" - Padel Magazine",
+      "title": "Galán, Lebrón, Augsburger… Il miglior giocatore di padel è necessariamente il migliore anche nel singolo? - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-30T07:00:00+00:00"
+      "published": "2026-12-30T15:25:57+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Javi Leal spiega la sua scelta di Maxi Arce: \"Mi aiuterà a invadere meno lo spazio della mia compagna\" - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2026-12-30T14:22:45+00:00"
     }
   ],
   "sources_ok": 5,
