@@ -1,125 +1,146 @@
 {
-  "updated_at": "2026-12-29T22:28:21.772171+00:00",
-  "local_date": "2026-12-29",
+  "updated_at": "2026-12-30T02:57:26.228997+00:00",
+  "local_date": "2026-12-30",
   "articles": [
     {
       "type": "match",
       "category": "CALCIO",
-      "competition": "Primeira Liga",
-      "home": "SL Benfica",
-      "away": "Sporting CP",
-      "time": "21:45",
-      "status": "IN_PLAY",
-      "status_label": "LIVE",
-      "home_score": 2,
-      "away_score": 1,
-      "is_live": true,
-      "local_date": "2026-12-29"
-    },
-    {
-      "type": "match",
-      "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Tottenham",
-      "away": "Brighton Hove",
+      "home": "Man United",
+      "away": "Sunderland",
       "time": "20:30",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 1,
-      "away_score": 1,
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-29"
+      "local_date": "2026-12-30"
     },
     {
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Everton",
-      "away": "Man City",
-      "time": "21:15",
-      "status": "FINISHED",
-      "status_label": "Finale",
-      "home_score": 0,
-      "away_score": 0,
+      "home": "Fulham",
+      "away": "Arsenal",
+      "time": "20:30",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
       "is_live": false,
-      "local_date": "2026-12-29"
+      "local_date": "2026-12-30"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "time": "21:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-30"
+    },
+    {
+      "type": "match",
+      "category": "CALCIO",
+      "competition": "Premier League",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "time": "21:15",
+      "status": "TIMED",
+      "status_label": "In programma",
+      "home_score": null,
+      "away_score": null,
+      "is_live": false,
+      "local_date": "2026-12-30"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Gazzetta - Inter, c'è anche Coppola per la difesa: ipotesi Luis Henrique nell'affare con il Paris FC - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-29T21:33:09+00:00"
+      "title": "Calciomercato LIVE: tutte le trattative da Lucca a Rüdiger - Sportitalia",
+      "source": "Sportitalia",
+      "published": "2026-12-30T02:10:06+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
       "title": "Calciomercato Napoli, Neres e il Palmeiras: perché l’offerta conta più dell’interesse - DiariodelWeb.it",
       "source": "DiariodelWeb.it",
-      "published": "2026-12-29T20:29:36+00:00"
+      "published": "2026-12-29T23:08:54+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato LIVE, tutte le notizie dal 28 dicembre al 3 gennaio - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-29T20:11:57+00:00"
+      "title": "Calciomercato Napoli, De Bruyne vuole solo il Psv: i dettagli - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-29T22:54:25+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Como, Yuri Alberto: perché il 5 gennaio cambia la natura dell’operazione - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-29T20:09:34+00:00"
+      "title": "Calciomercato 2027, tutti gli acquisti ufficiali all'estero - Sky Sport",
+      "source": "Sky Sport",
+      "published": "2026-12-29T22:49:05+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Il Manchester City allunga a 19 partite la serie utile in Premier League contro l'Everton - 懂球帝",
+      "title": "Santos in diretta oggi – Santos-Guarani FC SP in streaming gratis HD (10 gen) · Classifica #7 (56 Pt) - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-29T22:10:00+00:00"
+      "published": "2026-12-30T02:48:30+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Premier League: Manchester City bloccato sullo 0-0 a Everton: solo un tiro in porta - 懂球帝",
+      "title": "Baloyi: \"Mosimane non ha un sistema\" - serve un direttore tecnico per il Sudafrica - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-29T22:08:00+00:00"
+      "published": "2026-12-30T01:47:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Southampton 0-3 West Ham: doppietta Souček e gol di Castellanos - 懂球帝",
+      "title": "Sporting, 19 gol subiti in 16 gare: è la peggior difesa del club da oltre 20 anni - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-29T22:08:00+00:00"
+      "published": "2026-12-30T01:34:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Nestrasil segna due gol, la Cechia batte 4-1 la Svizzera e resta imbattuta - 懂球帝",
+      "title": "L'Algeciras di Colunga rischia il 42% di retrocessione secondo l'IA di Besoccer - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-29T22:03:00+00:00"
+      "published": "2026-12-30T01:18:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "TENNIS",
+      "title": "Musetti-Djokovic, finale Six Kings Slam: orario e dove vederla. Serve Netflix? - UniversiNet Magazine",
+      "source": "UniversiNet Magazine",
+      "published": "2026-12-30T01:04:42+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
       "title": "Six Kings Slam 2026: Musetti-Djokovic la finale. L'azzurro insegue la rivincita - RaiNews",
       "source": "RaiNews",
-      "published": "2026-12-29T22:23:04+00:00"
+      "published": "2026-12-29T23:10:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Everton-Manchester City, super parata di Rulli su Alcaraz - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-29T22:08:51+00:00"
+      "title": "Sinner svela il suo segreto: \"Pressione? Ecco come la gestisco\" - Planetwin365 news",
+      "source": "Planetwin365 news",
+      "published": "2026-12-29T22:29:22+00:00"
     },
     {
       "type": "news",
-      "category": "TENNIS",
-      "title": "SportMediaset: A soli 5 anni gioca a tennis con Djokovic Video - Mediaset Infinity",
-      "source": "Mediaset Infinity",
-      "published": "2026-12-29T20:37:03+00:00"
+      "category": "PADEL",
+      "title": "Chingotto con 20 cm in più di altezza? \"Probabilmente non avrei vinto nemmeno la metà dei miei titoli.\" - padel-magazine.it",
+      "source": "padel-magazine.it",
+      "published": "2026-12-29T22:29:11+00:00"
     },
     {
       "type": "news",
@@ -134,13 +155,6 @@
       "title": "Da 300 a 800 euro per i giovani talenti francesi del padel: dove vanno a finire i soldi? Padel Premi Quest? - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-29T17:15:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "E se il padel fosse lo sport ideale per una serie Netflix? - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-29T16:45:31+00:00"
     }
   ],
   "sources_ok": 5,
