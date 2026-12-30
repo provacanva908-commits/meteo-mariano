@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:57:26.228997+00:00",
+  "updated_at": "2026-12-30T10:31:32.973182+00:00",
   "local_date": "2026-12-30",
   "articles": [
     {
@@ -34,8 +34,8 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
+      "home": "Aston Villa",
+      "away": "Liverpool",
       "time": "21:15",
       "status": "TIMED",
       "status_label": "In programma",
@@ -48,8 +48,8 @@
       "type": "match",
       "category": "CALCIO",
       "competition": "Premier League",
-      "home": "Aston Villa",
-      "away": "Liverpool",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
       "time": "21:15",
       "status": "TIMED",
       "status_label": "In programma",
@@ -61,100 +61,100 @@
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato LIVE: tutte le trattative da Lucca a Rüdiger - Sportitalia",
-      "source": "Sportitalia",
-      "published": "2026-12-30T02:10:06+00:00"
+      "title": "TRIBUNA.COM * SERIE A: «CALHANOGLU DICE SI ALL'INTER! RINNOVO IMMINENTE: DETTAGLI E CIFRE - agenzia giornalistica opinione",
+      "source": "agenzia giornalistica opinione",
+      "published": "2026-12-30T09:55:47+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, Neres e il Palmeiras: perché l’offerta conta più dell’interesse - DiariodelWeb.it",
-      "source": "DiariodelWeb.it",
-      "published": "2026-12-29T23:08:54+00:00"
+      "title": "Calciomercato Inter, piace Diego Coppola: possibile scambio con Luis Henrique al Paris FC | DAZN News Italia - DAZN",
+      "source": "DAZN",
+      "published": "2026-12-30T09:29:30+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato Napoli, De Bruyne vuole solo il Psv: i dettagli - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-29T22:54:25+00:00"
+      "title": "TRIBUNA.COM * SERIE A: «THURAM VERSO UN BIVIO: RINNOVO O ADDIO, QUANDO ARRIVERÀ LA DECISIONE DEL 9 DELL'INTER - agenzia giornalistica opinione",
+      "source": "agenzia giornalistica opinione",
+      "published": "2026-12-30T09:20:41+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Calciomercato 2027, tutti gli acquisti ufficiali all'estero - Sky Sport",
-      "source": "Sky Sport",
-      "published": "2026-12-29T22:49:05+00:00"
+      "title": "Calciomercato Serie A, il valzer degli attaccanti: tutte le trattative - Tuttosport",
+      "source": "Tuttosport",
+      "published": "2026-12-30T09:15:15+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Santos in diretta oggi – Santos-Guarani FC SP in streaming gratis HD (10 gen) · Classifica #7 (56 Pt) - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-30T02:48:30+00:00"
+      "title": "Lotito prepara il primo colpo di gennaio: 10 milioni per blindare Frattesi e far felice Gattuso - Football-Magazine.it",
+      "source": "Football-Magazine.it",
+      "published": "2026-12-30T10:13:09+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Baloyi: \"Mosimane non ha un sistema\" - serve un direttore tecnico per il Sudafrica - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-30T01:47:00+00:00"
+      "title": "Inter, occhi puntati su Madrid: Le Normand è il grande obiettivo per blindare la difesa di Chivu - www.football-magazine.it",
+      "source": "www.football-magazine.it",
+      "published": "2026-12-30T10:11:13+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Sporting, 19 gol subiti in 16 gare: è la peggior difesa del club da oltre 20 anni - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-30T01:34:00+00:00"
+      "title": "La Premier League non va in vacanza: Arsenal per l'allungo, Liverpool e Chelsea a caccia di punti pesanti - Virgilio",
+      "source": "Virgilio",
+      "published": "2026-12-30T09:27:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "L'Algeciras di Colunga rischia il 42% di retrocessione secondo l'IA di Besoccer - 懂球帝",
-      "source": "懂球帝",
-      "published": "2026-12-30T01:18:00+00:00"
+      "title": "Red Bull interessata al Torino, valutato tra 250 e 300 milioni - Tu Futbolero",
+      "source": "Tu Futbolero",
+      "published": "2026-12-30T08:55:29+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Musetti-Djokovic, finale Six Kings Slam: orario e dove vederla. Serve Netflix? - UniversiNet Magazine",
-      "source": "UniversiNet Magazine",
-      "published": "2026-12-30T01:04:42+00:00"
+      "title": "Musetti quando gioca la finale al Six Kings Slam contro Djokovic: orario, dove vederla e quanto guadagna se vince - Il Messaggero",
+      "source": "Il Messaggero",
+      "published": "2026-12-30T10:21:11+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Six Kings Slam 2026: Musetti-Djokovic la finale. L'azzurro insegue la rivincita - RaiNews",
-      "source": "RaiNews",
-      "published": "2026-12-29T23:10:00+00:00"
+      "title": "Mouratoglou rivela come ha scoperto Tsitsipas: \"Lo vidi su YouTube\" - Il Tennis Italiano",
+      "source": "Il Tennis Italiano",
+      "published": "2026-12-30T10:04:03+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sinner svela il suo segreto: \"Pressione? Ecco come la gestisco\" - Planetwin365 news",
-      "source": "Planetwin365 news",
-      "published": "2026-12-29T22:29:22+00:00"
+      "title": "Tennis: Andrea Vavassori è arrivato in Australia per preparare il primo Slam del 2027 - L'Eco del Chisone",
+      "source": "L'Eco del Chisone",
+      "published": "2026-12-30T10:02:26+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Chingotto con 20 cm in più di altezza? \"Probabilmente non avrei vinto nemmeno la metà dei miei titoli.\" - padel-magazine.it",
+      "title": "Retrospettiva 2026 – Numero 1 a pari merito: Agustín Tapia, il genio ha imparato anche ad essere paziente - padel-magazine.it",
       "source": "padel-magazine.it",
-      "published": "2026-12-29T22:29:11+00:00"
+      "published": "2026-12-30T10:25:47+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "\"Sei troppo basso per arrivare in cima\": così Chingotto ha zittito tutti - Padel Magazine",
+      "title": "Godallier, Touly, Mansart, Orsi… Bandol schiera i suoi migliori giocatori per difendere il titolo di campione di Francia - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-29T18:03:55+00:00"
+      "published": "2026-12-30T09:20:00+00:00"
     },
     {
       "type": "news",
       "category": "PADEL",
-      "title": "Da 300 a 800 euro per i giovani talenti francesi del padel: dove vanno a finire i soldi? Padel Premi Quest? - Padel Magazine",
+      "title": "Debelmas / Dessenis (4PADEL): \"Il futuro del mercato del padel sarà caratterizzato dalla parità di genere\" - Padel Magazine",
       "source": "Padel Magazine",
-      "published": "2026-12-29T17:15:00+00:00"
+      "published": "2026-12-30T07:00:00+00:00"
     }
   ],
   "sources_ok": 5,
