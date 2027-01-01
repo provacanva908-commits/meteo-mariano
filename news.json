@@ -1,83 +1,90 @@
 {
-  "updated_at": "2026-12-31T19:28:00.050166+00:00",
-  "local_date": "2026-12-31",
+  "updated_at": "2027-01-01T00:53:48.177258+00:00",
+  "local_date": "2027-01-01",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
       "title": "Calciomercato Roma, Koulierakis: da Atene arriva la smentita sul Panathinaikos - DiariodelWeb.it",
       "source": "DiariodelWeb.it",
-      "published": "2026-12-31T19:23:28+00:00"
+      "published": "2026-12-31T23:26:15+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Napoli, André è ufficiale: perché l’acquisto non garantisce il debutto immediato - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-31T20:32:01+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Como, Albini e Cassano fino al 2029: il significato dei due rinnovi - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2026-12-31T20:09:36+00:00"
     },
     {
       "type": "news",
       "category": "CALCIOMERCATO",
       "title": "Calciomercato Inter, Leoni torna in Premier League: cosa cambia per l’ipotesi prestito - DiariodelWeb.it",
       "source": "DiariodelWeb.it",
-      "published": "2026-12-31T19:17:26+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Calciomercato Serie A, news e trattative di oggi 31 dicembre: André al Napoli ufficiale, Vitinha al Cagliari quasi - Calciomercato",
-      "source": "Calciomercato",
-      "published": "2026-12-31T19:14:35+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "TRIBUNA.COM * SERIE A: «RINNOVO DI THURAM CON L'INTER A RISCHIO? LA RICHIESTA DEL FRANCESE METTE IN DIFFICOLTÀ OAKTREE - agenzia giornalistica opinione",
-      "source": "agenzia giornalistica opinione",
-      "published": "2026-12-31T18:05:13+00:00"
+      "published": "2026-12-31T19:39:23+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Stampa coreana: sfuma il sogno di Min-jae Kim al Manchester United, i Red Devils puntano su Schlotterbeck - 懂球帝",
+      "title": "Brighton vs Manchester United in diretta streaming: dove vederla gratis in HD (Premier League) | All Football - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-31T18:48:00+00:00"
+      "published": "2027-01-01T00:34:42+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "L'esperto italiano: il paragone tra Yıldız e Zidane è romantico, non realistico - 懂球帝",
+      "title": "Saudi Pro League, addio ai veterani: Mahrez e Brozovic fuori, Salah rifiutato - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-31T18:47:00+00:00"
+      "published": "2027-01-01T00:17:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Hamdallah segna all'ex club e diventa miglior marcatore di sempre della Saudi Professional League con 162 - 懂球帝",
+      "title": "Premier League: Manchester United, i tre propositi per il nuovo anno: difesa, veterani e Old Trafford fortino - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-31T18:37:00+00:00"
+      "published": "2027-01-01T00:16:00+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Sassuolo, 42 punti nel 2026: media punti giù da 1,29 a 0,94 tra Grosso e D'Aversa - 懂球帝",
+      "title": "Inter vs Sassuolo precedenti: 16 volte almeno tre gol - 懂球帝",
       "source": "懂球帝",
-      "published": "2026-12-31T18:33:00+00:00"
+      "published": "2027-01-01T00:16:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Gonzo Tennis – Lorenzo Musetti Re in Arabia Saudita (VIDEO) - Tennis Magazine Italia",
-      "source": "Tennis Magazine Italia",
-      "published": "2026-12-31T19:06:56+00:00"
+      "title": "Tabellone qualificazioni WTA Brisbane 2027, Bronzetti unica italiana al via: esordio a Capodanno - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2026-12-31T23:44:33+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Una dinastia in campo: Cristiana Ferrando è il nuovo Tecnico Nazionale FITP - Liguriasport",
-      "source": "Liguriasport",
-      "published": "2026-12-31T19:04:12+00:00"
+      "title": "Sinner ‘paparazzato’ (ancora) sulla neve, Jannik si gode le vacanze in montagna - Spot and Web",
+      "source": "Spot and Web",
+      "published": "2026-12-31T23:28:46+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Jacopo Bilardo: se dieci titoli di doppio in un anno vi sembrano pochi - Ubitennis",
-      "source": "Ubitennis",
-      "published": "2026-12-31T18:59:11+00:00"
+      "title": "Sinner, il ritorno in campo a Indian Wells 2027? La risposta del direttore Haas toglie ogni dubbio - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2026-12-31T21:06:30+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Soldado, dal flop al Tottenham all'oro nel padel: «A volte più pressione che nel calcio» - 懂球帝",
+      "source": "懂球帝",
+      "published": "2026-12-31T23:02:00+00:00"
     },
     {
       "type": "news",
@@ -92,13 +99,6 @@
       "title": "\"Ci manca un quarto\"... Nel 2027, organizzeremo ancora le nostre partite di padel su WhatsApp? - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2026-12-31T16:17:47+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Retrospettiva 2026 – Numero 1 a pari merito: Agustín Tapia, il genio ha imparato anche ad essere paziente - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2026-12-31T15:23:23+00:00"
     }
   ],
   "sources_ok": 5,
