@@ -1,83 +1,97 @@
 {
-  "updated_at": "2027-01-01T16:32:21.740535+00:00",
+  "updated_at": "2027-01-01T22:25:57.198997+00:00",
   "local_date": "2027-01-01",
   "articles": [
     {
       "type": "news",
       "category": "CALCIOMERCATO",
-      "title": "Rassegna: calciomercato, il Napoli ufficializza un acquisto. Serie A, domani si torna in campo. Il programma completo - www.art-news.it",
-      "source": "www.art-news.it",
-      "published": "2027-01-01T16:06:29+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Lloyd Kelly, la Juventus apre alla cessione del difensore - Tu Futbolero",
-      "source": "Tu Futbolero",
-      "published": "2027-01-01T15:57:22+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Inter, il futuro di Bastoni diventa un caso di mercato: il nodo che può cambiare tutto - Football-Magazine.it",
-      "source": "Football-Magazine.it",
-      "published": "2027-01-01T15:50:28+00:00"
-    },
-    {
-      "type": "news",
-      "category": "CALCIOMERCATO",
-      "title": "Mercato Juve, il piano per l'esterno: Ait-Nouri subito e Bernasconi a giugno - Calciomercato",
+      "title": "Calciomercato Serie A, news e trattative di oggi 1° gennaio: Diallo e Stones Milano-Manchester, i colpi del Parma - Calciomercato",
       "source": "Calciomercato",
-      "published": "2027-01-01T15:24:51+00:00"
+      "published": "2027-01-01T21:43:42+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Milan, Amorim non si nasconde più: il messaggio che infiamma i tifosi - www.football-magazine.it",
-      "source": "www.football-magazine.it",
-      "published": "2027-01-01T16:17:35+00:00"
+      "category": "CALCIOMERCATO",
+      "title": "Calciomercato Napoli, Rrahmani e il Beşiktaş: perché la prima offerta non chiude il dossier - DiariodelWeb.it",
+      "source": "DiariodelWeb.it",
+      "published": "2027-01-01T21:11:15+00:00"
     },
     {
       "type": "news",
-      "category": "CALCIO",
-      "title": "Süper Lig: Galatasaray, oltre 600mila euro per la guardia del corpo di Rafael Leão - 懂球帝",
+      "category": "CALCIOMERCATO",
+      "title": "Vocalelli: \"Lautaro è il vero acquisto di gennaio dell'Inter, Chivu ritrova ottimismo\" - 懂球帝",
       "source": "懂球帝",
-      "published": "2027-01-01T16:11:00+00:00"
+      "published": "2027-01-01T21:10:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIOMERCATO",
+      "title": "SportMediaset – Lukaku sogna il ritorno in Italia già a gennaio: chi può prenderlo - Calciomercato",
+      "source": "Calciomercato",
+      "published": "2027-01-01T21:07:03+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Napoli, Allegri: «Non possiamo comprare 6 giocatori per la lista Champions» - 懂球帝",
+      "title": "Gordon (Barcellona): 9 gol, 6 assist in questa stagione · Barcellona 3-0 Real Sociedad - 懂球帝",
       "source": "懂球帝",
-      "published": "2027-01-01T16:05:00+00:00"
+      "published": "2027-01-01T22:24:36+00:00"
     },
     {
       "type": "news",
       "category": "CALCIO",
-      "title": "Pogba non si arrende: video di allenamento sui social e voglia di tornare in campo - 懂球帝",
+      "title": "Parma, il 4-1 del Sassuolo cancella il successo sulla Fiorentina: crociati ultimi in Serie A - 懂球帝",
       "source": "懂球帝",
-      "published": "2027-01-01T16:05:00+00:00"
+      "published": "2027-01-01T22:02:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Olé: River Plate sfiderà il Boca il 4 aprile, nel 2027 fino a 63 partite ufficiali - 懂球帝",
+      "source": "懂球帝",
+      "published": "2027-01-01T22:02:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "CALCIO",
+      "title": "Man Utd, trattativa con l'Inter per Pavard: il francese preferisce restare a Milano - 懂球帝",
+      "source": "懂球帝",
+      "published": "2027-01-01T22:02:00+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Haas, direttore di Indian Wells: \"Sinner? Difficilmente giocherà il nostro torneo\" - Spazio Tennis",
-      "source": "Spazio Tennis",
-      "published": "2027-01-01T16:18:19+00:00"
+      "title": "Tabellone qualificazioni WTA Auckland 2027, Pigato testa di serie n. 1: esordio con Sorribes Tormo - Lottomatica.Sport",
+      "source": "Lottomatica.Sport",
+      "published": "2027-01-01T22:03:33+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "Sarà l'unica sede in Piemonte: la Federazione Tennis sceglie una località del Mondolè - Unione Monregalese",
-      "source": "Unione Monregalese",
-      "published": "2027-01-01T16:12:01+00:00"
+      "title": "\"Per un torneo, se hai Alcaraz e Sinner, vuoi sempre vederli in finale\" - Punto de Break",
+      "source": "Punto de Break",
+      "published": "2027-01-01T21:17:46+00:00"
     },
     {
       "type": "news",
       "category": "TENNIS",
-      "title": "101 volte Italia, il tennis azzurro non smette più di vincere. Da Sinner a Brancaccio e Sacco: anche Napoli brilla - Il Mattino",
-      "source": "Il Mattino",
-      "published": "2027-01-01T16:10:15+00:00"
+      "title": "Giorgi, in tacchi a spillo verso il ritorno in campo: l'11 gennaio a Monastir. \"Conto i giorni...\" - La Gazzetta dello Sport",
+      "source": "La Gazzetta dello Sport",
+      "published": "2027-01-01T21:16:53+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "P500 nel 2027: qual è il punteggio minimo richiesto per l'iscrizione? - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2027-01-01T16:18:00+00:00"
+    },
+    {
+      "type": "news",
+      "category": "PADEL",
+      "title": "Sette ore di carte con Paquito, due spaventi con Tello… Le confessioni di Fede Chingotto - Padel Magazine",
+      "source": "Padel Magazine",
+      "published": "2027-01-01T15:43:13+00:00"
     },
     {
       "type": "news",
@@ -85,20 +99,6 @@
       "title": "I tre campi da padel rivolti verso la Torre Eiffel dovrebbero rimanere al loro posto anche nel 2027. - Padel Magazine",
       "source": "Padel Magazine",
       "published": "2027-01-01T15:42:00+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Riusciranno Lebrón/Augsburger a diventare i principali rivali di Coello/Tapia nel 2027? - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2027-01-01T13:14:39+00:00"
-    },
-    {
-      "type": "news",
-      "category": "PADEL",
-      "title": "Campionati Europei 2027: un calendario che potrebbe penalizzare i giocatori della nazionale francese - Padel Magazine",
-      "source": "Padel Magazine",
-      "published": "2027-01-01T10:52:58+00:00"
     }
   ],
   "sources_ok": 5,
